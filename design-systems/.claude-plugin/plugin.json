@@ -4,6 +4,6 @@
   "description": "Build, document, and maintain scalable design systems — from tokens and components to accessibility and theming.",
   "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
   "keywords": ["design-systems", "tokens", "components", "accessibility", "theming"],
-  "homepage": "https://github.com/Owl-Listener/designer-skills",
+  "homepage": "https://github.com/ChinaCarlos/designer-skills",
   "license": "MIT"
 }

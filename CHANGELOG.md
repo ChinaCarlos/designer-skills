@@ -8,7 +8,7 @@
 
 ### 修复
 
-- 为命令 YAML 前置信息中的 `argument-hint` 值添加引号，使 Copilot CLI ≥ 1.0.65 能正确解析并加载全部技能（[#28](https://github.com/Owl-Listener/designer-skills/pull/28)）。
+- 为命令 YAML 前置信息中的 `argument-hint` 值添加引号，使 Copilot CLI ≥ 1.0.65 能正确解析并加载全部技能（[修复提交 440e222](https://github.com/ChinaCarlos/designer-skills/commit/440e222184ca0c67a8d01aefd24fa65f0d17c06c)）。
 
 ---
 

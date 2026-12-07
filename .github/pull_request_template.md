@@ -2,7 +2,7 @@
 
 <!-- Bug 修复和文字修正可以不关联 Issue。
      新增技能、命令或结构性改动，应先提交 Issue；在下方关联。
-     上游要求先讨论再提交，否则可能直接关闭 PR，详见 CONTRIBUTING.md。 -->
+     贡献流程详见本仓库的 CONTRIBUTING.md。 -->
 
 Closes #
 

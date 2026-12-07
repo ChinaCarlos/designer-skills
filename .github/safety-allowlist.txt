@@ -12,6 +12,7 @@
 # over github.com/<owner>, and a single file over a folder.
 
 # --- This project and its sibling collections
+link: github.com/chinacarlos/designer-skills
 link: github.com/owl-listener
 link: marieclairedean.substack.com
 

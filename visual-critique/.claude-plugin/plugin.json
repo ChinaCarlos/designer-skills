@@ -4,6 +4,6 @@
   "description": "Visual critique skills for designers: analyse hierarchy, brand consistency, composition, typography, colour, affordance, and information density — then compile a prioritised fix list.",
   "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
   "keywords": ["critique", "visual-hierarchy", "brand", "composition", "typography", "colour", "affordance", "information-density", "review"],
-  "homepage": "https://github.com/Owl-Listener/designer-skills",
+  "homepage": "https://github.com/ChinaCarlos/designer-skills",
   "license": "MIT"
 }

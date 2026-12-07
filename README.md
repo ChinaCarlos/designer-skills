@@ -2,7 +2,7 @@
 
 把设计知识、判断方法和工作流程写成 AI 智能体可以使用的技能，覆盖从用户研究到界面、交互、评审和交付的设计过程。
 
-上游技能市场汇集五个系列，合计 **273 个技能、76 个命令、33 个插件**，支持以下工具：
+本项目的技能市场汇集五个系列，合计 **273 个技能、76 个命令、33 个插件**，支持以下工具：
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli)
@@ -13,27 +13,27 @@
 
 ## 中文说明与英文指令
 
-本分支将给人阅读的说明文档改为简体中文。供 AI 执行的技能提示词、命令工作流、技能选择描述、Gemini 指令和代码保持英文；插件名、技能名、文件名及命令标识也保持不变。
+本项目提供简体中文使用文档。供 AI 执行的技能提示词、命令工作流、技能选择描述、Gemini 指令和代码保持英文；插件名、技能名、文件名及命令标识也保持不变。
 
 文档中的代码块和提示词示例保留英文，方便直接复制使用。中文展示文案单独维护在 `scripts/docs-zh-CN.json`，不会替换 AI 实际加载的指令。
 
 ## 快速开始
 
-这些技能需要在 AI 编程助手中运行。以下是上游提供的 Claude Code 安装流程；安装命令仍指向上游仓库。
+在 Claude Code 中添加本项目的技能市场，即可按任务安装插件。
 
 **1. 准备 Claude Code。** 安装并登录 Claude Code，具体可用方式和账户要求以官方说明为准。
 
 **2. 添加技能市场。** 在 Claude Code 中输入：
 
 ```
-/plugin marketplace add Owl-Listener/designer-skills
+/plugin marketplace add ChinaCarlos/designer-skills
 ```
 
 这一步只添加技能来源，尚未安装插件。
 
 **3. 按需安装插件。** 输入 `/plugin`，进入 **Discover** 标签页，选择需要的插件并安装。支持键盘选择的界面中，可以使用方向键移动、空格勾选、回车确认。
 
-**4. 不确定从哪里开始时，使用任务向导。** 输入 `/designer-toolkit:start-here` 并说明当前任务。它会推荐现在运行的一个命令、后续两个命令，以及可以跳过的阶段。
+**4. 不确定从哪里开始时，使用任务向导。** 安装 `designer-toolkit` 后，输入 `/designer-toolkit:start-here` 并说明当前任务。它会推荐现在运行的一个命令、后续两个命令，以及可以跳过的阶段。
 
 ### 只安装设计实践相关插件
 
@@ -41,20 +41,20 @@
 
 ### 只使用某个系列
 
-每个系列都有独立入口。例如，只使用包容性设计系列时，先添加：
+添加技能市场后，可以只安装需要的插件。例如，要检查页面文案是否适合屏幕阅读器，在 Claude Code 中输入
 
 ```
-/plugin marketplace add Owl-Listener/inclusive-design-skills
+/plugin install accessible-content@designer-skills
 ```
 
-然后按同样方式选择并安装插件。
+其他插件的用途见[扩展系列目录](./docs/collections.md)。
 
 ### 使用 Gemini CLI
 
-每个插件也提供 Gemini CLI 扩展。在项目根目录执行：
+本仓库的九个设计实践插件也提供 Gemini CLI 扩展。在需要使用扩展的项目根目录执行
 
 ```
-git clone https://github.com/Owl-Listener/designer-skills /tmp/designer-skills
+git clone https://github.com/ChinaCarlos/designer-skills /tmp/designer-skills
 mkdir -p .gemini/extensions
 cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 ```
@@ -63,11 +63,11 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 
 | 系列 | 插件数 | 覆盖范围 |
 | --- | --- | --- |
-| 设计实践（本仓库） | 9 | 用户研究、设计系统、UX 策略、UI、交互、原型与测试、设计运营、设计师工具和视觉评审。 |
-| [AI 产品设计](https://github.com/Owl-Listener/ai-design-skills) | 6 | 模型交互、对齐推理、系统行为、评估、智能体协作和提示词架构。 |
-| [UX 项目管理](https://github.com/Owl-Listener/ux-pgm-skills) | 6 | 规划、相关方沟通、交付、跨职能协作、度量和流程设计。 |
-| [设计领导力](https://github.com/Owl-Listener/design-leadership-skills) | 6 | 人员管理、团队建设、战略、组织影响力、运作节奏和领导方法。 |
-| [包容性设计](https://github.com/Owl-Listener/inclusive-design-skills) | 6 | 认知无障碍、包容性交互、无障碍内容、包容性用户画像、自适应界面和无障碍决策。 |
+| [设计实践](#插件列表) | 9 | 用户研究、设计系统、UX 策略、UI、交互、原型与测试、设计运营、设计师工具和视觉评审。 |
+| [AI 产品设计](./docs/collections.md#ai-产品设计) | 6 | 模型交互、对齐推理、系统行为、评估、智能体协作和提示词架构。 |
+| [UX 项目管理](./docs/collections.md#ux-项目管理) | 6 | 规划、相关方沟通、交付、跨职能协作、度量和流程设计。 |
+| [设计领导力](./docs/collections.md#设计领导力) | 6 | 人员管理、团队建设、战略、组织影响力、运作节奏和领导方法。 |
+| [包容性设计](./docs/collections.md#包容性设计) | 6 | 认知无障碍、包容性交互、无障碍内容、包容性用户画像、自适应界面和无障碍决策。 |
 
 另外四个系列分别维护在独立仓库中。本仓库的技能市场配置同时提供它们的安装入口，但它们的文件并不包含在当前仓库中。
 
@@ -204,10 +204,10 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 
 ### 设计 AI 产品体验
 
-本系列主要覆盖常规产品设计。模型交互、对齐推理、错误表达风格和智能体协作等 AI 专项设计，可配合以下系列使用：
+要设计 AI 出错时的反馈，或者梳理用户何时接管任务，可以从模型交互插件开始。评估模型表现、设计智能体协作流程等任务见 [AI 产品设计目录](./docs/collections.md#ai-产品设计)。
 
 ```
-/plugin marketplace add Owl-Listener/ai-design-skills
+/plugin install model-interaction-design@designer-skills
 ```
 
 ## 推荐安装组合
@@ -242,7 +242,7 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 
 ## 参与贡献
 
-请向对应系列所在的仓库贡献。本仓库维护九个设计实践插件，包括 `ux-strategy`；另外四个系列在上表中的独立仓库维护。
+本仓库接受九个设计实践插件、中文文档和技能市场配置的改动。四个扩展系列的插件源码由各自的仓库维护，来源见[技能市场清单](./.claude-plugin/marketplace.json)。
 
 修复或补充技能时，同步更新相关插件清单。新增技能、命令或结构性改动，先提交 Issue 讨论，再提交 PR。具体规则见[贡献指南](./CONTRIBUTING.md)。
 
@@ -260,4 +260,4 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 
 采用 MIT 许可证，原始授权文本见 [LICENSE](./LICENSE)，[中文参考译文](./LICENSE.zh-CN.md)仅供阅读参考。
 
-原作者：MC Dean · [MC Percolates on Substack](https://marieclairedean.substack.com)
+原作者：MC Dean · [作者专栏 MC Percolates](https://marieclairedean.substack.com)
