@@ -1,30 +1,34 @@
 # ui-design
-Craft polished user interfaces with layout grids, color systems, typography scales, responsive patterns, and visual hierarchy.
-## Skills (19)
-- **aesthetic-usability** — Apply the Aesthetic-Usability Effect — polished, consistent interfaces are perceived as more usable and forgive minor friction. Use when justifying visual polish or diagnosing why a functional design tests badly. For emotional resonance specifically, use `interfaces-that-feel` (interaction-design).
-- **color-system** — Build a product colour system — tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding colour from scratch. For dark-mode adaptation use `dark-mode-design`; for chart palettes use `data-visualization`; for multi-brand token architecture use `theming-system` (design-systems).
-- **dark-mode-design** — Adapt an existing palette to dark mode — surface elevation, contrast rebalancing, and desaturation rules. Use when you already have a light palette to translate. For building the base palette first, use `color-system`.
-- **data-visualization** — Select chart types and design data encodings — marks, axes, labels, and accessible chart styling. Use when presenting data graphically. Owns chart selection and encoding only; the categorical colour ramp itself belongs to `color-system`.
-- **illustration-style** — Define an illustration style guide — visual language, colour usage, and application rules. Use when commissioning or standardising illustration. For icons, use `icon-system` (design-systems).
-- **law-of-closure** — Apply the Law of Closure — the eye completes implied shapes from partial forms. Use when reducing visual weight by dropping borders or letting negative space suggest structure. For explicit containers, use `law-of-common-region`.
-- **law-of-common-region** — Apply the Law of Common Region — a shared container, background, or border groups elements regardless of spacing. Use when grouping must survive a tight layout. For grouping by spacing alone, use `law-of-proximity`.
-- **law-of-continuity** — Apply the Law of Continuity — the eye follows alignment and unbroken paths. Use when sequencing steps, aligning content, or designing carousels and timelines. For grouping rather than sequencing, use `law-of-proximity`.
-- **law-of-figure-ground** — Apply the Law of Figure-Ground — establish which layer is foreground and actionable versus background. Use when designing modals, overlays, and depth. For emphasising one element among peers, use `von-restorff-effect`.
-- **law-of-proximity** — Apply the Law of Proximity — spatial closeness groups elements more strongly than any other cue. Use when spacing alone must carry grouping. For grouping via containers use `law-of-common-region`; via shared appearance use `law-of-similarity`.
-- **law-of-similarity** — Apply the Law of Similarity — shared colour, shape, or size signals that elements belong to one category. Use when signalling relationships across distance. For grouping by position, use `law-of-proximity`.
-- **layout-grid** — Define a responsive grid — columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. For the spacing scale inside components use `spacing-system`; for cross-device behaviour use `responsive-design`.
-- **platform-conventions** — Design to iOS and Android conventions — what each OS mandates, where they diverge, and when to unify. Use when shipping native apps. For breakpoint adaptation use `responsive-design`; for matching competitor patterns use `jakobs-law` (interaction-design).
-- **readable-measure** — Set line length and measure for comfortable reading across type sizes and breakpoints. Use when tuning body text. Covers measure only — for the full size and weight scale, use `typography-scale`.
-- **responsive-design** — Design layouts and interactions that adapt across screen sizes and input methods. Use when one design must serve many viewports. For the underlying column grid use `layout-grid`; for OS-specific patterns use `platform-conventions`.
-- **spacing-system** — Create a spacing scale from a base unit with rules for when each step applies. Use when standardising padding and margins. For page-level columns and gutters, use `layout-grid`.
-- **typography-scale** — Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structure. For line length only use `readable-measure`; for judging type on an existing screen use `critique-typography` (visual-critique).
-- **visual-hierarchy** — Establish hierarchy through size, weight, colour, spacing, and position so the eye lands in the intended order. Use when composing new work. For judging an existing screen, use `critique-visual-hierarchy` (visual-critique).
-- **von-restorff-effect** — Apply the Von Restorff Effect — the element that differs from its neighbours is the one remembered. Use when a single action must dominate. For overall ordering rather than single-element emphasis, use `visual-hierarchy`.
 
-## Commands (5)
-- `/color-palette` — Run the full colour workflow — tonal scales, semantic mapping, contrast checks, dark mode, and chart colours — and output a documented palette.
-- `/design-screen` — Design a complete screen layout from a description or requirements.
-- `/platform-audit` — Audit a design for iOS and Android convention compliance — navigation, controls, typography, and platform-specific gaps.
-- `/responsive-audit` — Audit a design's responsive behaviour across breakpoints — layout, touch targets, and content reflow.
-- `/type-system` — Build a typography system end to end — scale, weights, line heights, measure, and responsive behaviour.
+通过布局网格、色彩体系、字体层级、响应式布局和视觉层级，设计清晰一致的用户界面。
+
+## 技能（19）
+
+- **aesthetic-usability** — 运用审美可用性效应，讨论视觉质量如何影响易用性感知。改善情感共鸣使用 `interfaces-that-feel` (interaction-design)。
+- **color-system** — 建立色阶、语义角色和对比度规范。深色适配使用 `dark-mode-design`；图表配色使用 `data-visualization`；多品牌变量架构使用 `theming-system` (design-systems)。
+- **dark-mode-design** — 调整表面层级、对比度与饱和度，将已有配色适配深色模式。先建立基础配色使用 `color-system`。
+- **data-visualization** — 根据数据关系选择图表、视觉编码和配色。基础色阶体系使用 `color-system`。
+- **illustration-style** — 定义形状、色彩、线条、质感和使用规则。图标规范使用 `icon-system` (design-systems)。
+- **law-of-closure** — 运用闭合原则，让用户根据局部轮廓识别完整形状。显式容器分组使用 `law-of-common-region`。
+- **law-of-common-region** — 运用共同区域原则，通过卡片、边框或背景关联元素。仅靠间距分组使用 `law-of-proximity`。
+- **law-of-continuity** — 运用连续性原则，通过对齐和连贯路径引导视线。分组而非排序的问题使用 `law-of-proximity`。
+- **law-of-figure-ground** — 区分可操作的前景与背景。突出同层级中的某个元素使用 `von-restorff-effect`。
+- **law-of-proximity** — 运用接近原则，让相关元素靠近、无关元素分离。容器分组使用 `law-of-common-region`；通过一致外观分组使用 `law-of-similarity`。
+- **law-of-similarity** — 运用相似原则，通过色彩、形状和大小表示同类元素。间距分组使用 `law-of-proximity`。
+- **layout-grid** — 定义列数、栏间距、外边距及断点行为。组件内部间距使用 `spacing-system`；跨设备适配使用 `responsive-design`。
+- **platform-conventions** — 遵循 iOS 与 Android 的平台规范，明确差异及可统一之处。断点适配使用 `responsive-design`；沿用熟悉的产品模式使用 `jakobs-law` (interaction-design)。
+- **readable-measure** — 规划适合阅读的文本行长与容器宽度。字体大小和行高体系使用 `typography-scale`。
+- **responsive-design** — 设计适应不同屏幕尺寸和输入方式的布局与交互。列网格使用 `layout-grid`；平台专属模式使用 `platform-conventions`。
+- **spacing-system** — 建立基准单位、间距尺度及使用规则。页面列网格使用 `layout-grid`。
+- **typography-scale** — 建立字号、字重和行高的比例关系。只调整行长使用 `readable-measure`；评审已有页面字体使用 `critique-typography` (visual-critique)。
+- **visual-hierarchy** — 通过大小、字重、颜色、间距和位置引导注意力。评审已有页面使用 `critique-visual-hierarchy` (visual-critique)。
+- **von-restorff-effect** — 运用冯·雷斯托夫效应，让与周围不同的元素更容易被记住。整体视觉优先级使用 `visual-hierarchy`。
+
+## 命令（5）
+
+- `/color-palette` — 定义色阶、语义映射、对比度、深色模式和图表颜色，输出带说明的配色方案。
+- `/design-screen` — 根据描述或需求设计完整页面布局。
+- `/platform-audit` — 检查设计是否符合 iOS 和 Android 的导航、控件、字体与平台规范。
+- `/responsive-audit` — 检查各断点下的布局、触摸目标和内容重排。
+- `/type-system` — 建立字号、字重、行高、行长和响应式字体体系。
 

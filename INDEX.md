@@ -1,235 +1,237 @@
-# Skill Index
+# 技能索引
 
-**111 skills**, arranged by the situation you're in rather than the folder they live in.
+共 **111 个技能**，按实际工作场景组织，方便选择。
 
-Three ways to use this page: read **Start here** if you know your situation but not the vocabulary, check **Frequently confused** if two skills look interchangeable, or search the full tables at the bottom with Ctrl-F.
+知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
-Or skip the reading: `/designer-toolkit:start-here` asks what you're working on and routes you to one command, the two that follow it, and the stages you can skip.
+还可以直接运行 `/designer-toolkit:start-here`，让向导推荐一个起始命令、后续两个命令和可以跳过的阶段。
 
-Skills are knowledge — you don't invoke them, the agent pulls them in when the work calls for it. Commands are workflows you type, written plugin-then-verb like `/design-research:discover`. Naming a skill in your prompt works fine too: "use `form-design`".
+技能是领域知识，由 AI 按任务调用；命令是可输入的工作流，格式为“斜杠 + 插件名 + 冒号 + 命令名”，例如 `/design-research:discover`。也可以在提示词中直接指定技能：
 
-## Start here
+```
+Use the form-design skill.
+```
 
-**I'm starting something from nothing.**
-`design-brief` to frame it, then `/design-research:discover` for personas and journeys. If you're arguing about what the product is *for*, `north-star-vision` first.
+本索引中的中文仅供阅读；AI 加载的技能和命令指令保持英文。
 
-**I've been handed a dashboard and asked why people drop off.**
-`behavioural-analytics` to read the shape and rule out tracking artefacts first. If the numbers and your research disagree, that's `qual-quant-triangulation`.
+## 从这里开始
 
-**I have research I haven't made sense of.**
-One session, `summarize-interview`. Many sessions at once, `affinity-diagram`. Looking for the motivation underneath, `jobs-to-be-done`.
+**从零开始一个项目。**
+先用 `design-brief` 明确范围，再用 `/design-research:discover` 梳理用户画像和旅程。如果对产品长期目标还有分歧，先用 `north-star-vision`。
 
-**A screen is wrong and I can't say why.**
-`/visual-critique:critique-screen` gives you a prioritised fix list from a screenshot. If it's technically fine but lands cold, that's `interfaces-that-feel`.
+**拿到数据看板，需要解释用户为什么流失。**
+用 `behavioural-analytics` 分析数据形态，先排除埋点或统计口径问题。数据与用户研究不一致时，使用 `qual-quant-triangulation`。
 
-**People drop out partway through.**
-`form-design` if it's a form, `onboarding-design` if it's first-run, `error-handling-ux` if they're hitting errors. `hicks-law` and `millers-law` explain *why* a step is too heavy.
+**已有研究资料，但尚未提炼结论。**
+单场访谈用 `summarize-interview`；多场研究用 `affinity-diagram`；分析深层动机用 `jobs-to-be-done`。
 
-**I need to pick colour.**
-`color-system` to build one from scratch. `dark-mode-design` to adapt an existing one. `data-visualization` for chart palettes. `theming-system` for multi-brand.
+**页面看着不对，却说不清原因。**
+使用 `/visual-critique:critique-screen`，根据截图获得按优先级排列的修改清单。功能正常但缺少情感温度时，使用 `interfaces-that-feel`。
 
-**Accessibility is on my plate.**
-`accessibility-audit` to assess what already exists. `accessibility-test-plan` to schedule sessions with assistive-technology users. Contrast specifically is `critique-color`.
+**用户在流程中途退出。**
+表单用 `form-design`；首次使用流程用 `onboarding-design`；遭遇错误用 `error-handling-ux`。`hicks-law` 与 `millers-law` 帮助解释决策和记忆负担。
 
-**The same argument keeps happening.**
-`design-principles` to settle trade-offs, `design-token` to settle values, `component-spec` to settle behaviour, `design-system-governance` to settle who decides.
+**需要确定配色。**
+从头建立体系用 `color-system`；深色适配用 `dark-mode-design`；图表配色用 `data-visualization`；多品牌主题用 `theming-system`。
 
-**I'm handing off to engineering.**
-`handoff-spec` for the document they build from, `design-qa-checklist` for what you check afterwards.
+**需要处理无障碍问题。**
+评估已有界面用 `accessibility-audit`；安排辅助技术用户测试用 `accessibility-test-plan`；只检查色彩对比度用 `critique-color`。
 
-**I have to defend this work.**
-`design-rationale` to write the reasoning down, `design-negotiation` for the conversation itself, `business-design` for the commercial vocabulary, `design-impact-reporting` to show what it earned.
+**团队反复争论同样的设计问题。**
+用 `design-principles` 指导取舍，用 `design-token` 统一数值，用 `component-spec` 明确行为，用 `design-system-governance` 确定决策职责。
 
-**I only have one idea and I don't trust it.**
-`parallel-concepts` to build a spread that differs in what the user actually does, `concept-selection` to close it out on criteria you fixed beforehand. `/prototyping-testing:explore-options` runs both ends.
+**需要交付研发。**
+用 `handoff-spec` 编写实现规格，用 `design-qa-checklist` 验收开发结果。
 
-## Frequently confused
+**需要解释和争取设计方案。**
+书面依据用 `design-rationale`；现场沟通用 `design-negotiation`；商业表达用 `business-design`；成果汇报用 `design-impact-reporting`。
 
-The pairs most likely to fire in each other's place. Every skill's own description carries these boundaries too — this is just the collision list in one view.
+**只有一个方案，想先探索其他可能。**
+用 `parallel-concepts` 生成用户行为上有差异的方案，再用 `concept-selection` 根据事先约定的标准做选择。`/prototyping-testing:explore-options` 可以串联完成两步。
 
-| These look alike | Reach for the first when | Reach for the second when |
+## 容易混淆的技能
+
+下表说明相近技能的边界；每个技能自身的英文描述也保留了这些区分。
+
+| 相近技能或命令 | 何时使用前者 | 何时使用后者 |
 | --- | --- | --- |
-| `color-system` / `/ui-design:color-palette` | You want the reasoning — scales, semantic roles, contrast rules | You want the workflow run end to end and a palette out of it |
-| `accessibility-audit` / `accessibility-test-plan` | You have a design or build to assess now | You're scheduling sessions with real AT users |
-| `data-visualization` / `color-system` | Choosing chart types and encodings | Defining the colour ramp those charts draw from |
-| `visual-hierarchy` / `critique-visual-hierarchy` | Composing new work | Judging a screen that already exists |
-| `design-token` / `design-token-audit` | Establishing the token layer | Tokens exist and you suspect they're bypassed |
-| `journey-map` / `experience-map` | One persona, one linear end-to-end path | The experience spans more than one product or channel |
-| `experience-map` / `service-blueprint` | Only the customer-visible layer | Staff and backstage operations are part of it |
-| `usability-test-plan` / `test-scenario` | Designing the study as a whole | You have a study and need the tasks inside it |
-| `form-design` / `error-handling-ux` | The artifact is a form | You need a product-wide error strategy |
-| `design-brief` / `north-star-vision` | Kickoff for one specific project | Long-horizon aspiration across many projects |
-| `design-critique` / `heuristic-evaluation` | Running a session with people in the room | One expert evaluating against known heuristics |
-| `parallel-concepts` / `prototype-strategy` | Deciding how many directions to carry and how they differ | Deciding the fidelity and method for building one |
-| `concept-selection` / `opportunity-framework` | Choosing between solutions to the same problem | Choosing which problem is worth solving at all |
-| `concept-selection` / `a-b-test-design` | Deciding before build, on criteria you set in advance | The change can ship and production traffic can decide |
-| `behavioural-analytics` / `metrics-definition` | Reading data someone already collected | Choosing what to measure before anything is collected |
-| `behavioural-analytics` / `a-b-test-design` | Finding where the problem is in data you have | Proving a specific change causes an effect |
-| `behavioural-analytics` / `design-impact-reporting` | Working out what the numbers mean | Telling stakeholders what they meant |
-| `qual-quant-triangulation` / `affinity-diagram` | Two sources disagree and one must win | Synthesising qualitative material on its own |
-| `qual-quant-triangulation` / `behavioural-analytics` | The conflict is between data and research | The question is only about the data |
+| `color-system` / `/ui-design:color-palette` | 理解色阶、语义角色和对比度规则 | 完整执行配色流程并输出方案 |
+| `accessibility-audit` / `accessibility-test-plan` | 评估已有设计或实现 | 安排真实辅助技术用户参与测试 |
+| `data-visualization` / `color-system` | 选择图表类型和信息编码 | 定义图表使用的基础色阶 |
+| `visual-hierarchy` / `critique-visual-hierarchy` | 组织新设计的视觉层级 | 评审已有页面 |
+| `design-token` / `design-token-audit` | 建立设计变量体系 | 检查已有变量是否被绕过 |
+| `journey-map` / `experience-map` | 描述一类用户的一条完整路径 | 梳理跨产品或跨渠道体验 |
+| `experience-map` / `service-blueprint` | 只描述用户可见层 | 同时涉及员工和后台运营 |
+| `usability-test-plan` / `test-scenario` | 规划整体研究 | 编写研究中的具体任务 |
+| `form-design` / `error-handling-ux` | 设计一个表单 | 规划产品级错误策略 |
+| `design-brief` / `north-star-vision` | 启动某个具体项目 | 确定跨项目的长期愿景 |
+| `design-critique` / `heuristic-evaluation` | 组织多人设计评审 | 专家依据启发式原则独立评估 |
+| `parallel-concepts` / `prototype-strategy` | 确定探索多少方向、方向如何不同 | 确定原型保真度和制作方法 |
+| `concept-selection` / `opportunity-framework` | 在同一问题的多个方案间选择 | 选择值得解决的问题 |
+| `concept-selection` / `a-b-test-design` | 制作前按预设标准做选择 | 通过线上流量验证可发布改动 |
+| `behavioural-analytics` / `metrics-definition` | 解读已有数据 | 在采集前决定衡量什么 |
+| `behavioural-analytics` / `a-b-test-design` | 从数据中定位问题 | 验证具体改动是否产生因果效果 |
+| `behavioural-analytics` / `design-impact-reporting` | 理解数据含义 | 向相关方说明结果 |
+| `qual-quant-triangulation` / `affinity-diagram` | 处理数据与研究证据的冲突 | 单独综合定性资料 |
+| `qual-quant-triangulation` / `behavioural-analytics` | 数据和研究结论冲突 | 只需解读数据 |
 
-## Every skill by phase
+## 按阶段查找全部技能
 
-Sorted by name within each phase, so which plugin a skill belongs to never changes where you look for it.
+每个阶段内按英文技能标识排序。保留英文名称，方便直接定位文件和调用技能。
 
 <!-- BEGIN GENERATED INDEX -->
 
-### Discover (14)
+### 发现 (14)
 
-Understand users, context, and the problem as it actually is.
+理解用户、使用场景和真实问题。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When synthesising across multiple sessions or sources | `affinity-diagram` | design-research |
-| When handed product data you did not design and asked why people drop off | `behavioural-analytics` | design-research |
-| After running a sort study | `card-sort-analysis` | design-research |
-| When behaviour unfolds over days or weeks | `diary-study-plan` | design-research |
-| When sharing user understanding quickly | `empathy-map` | design-research |
-| Before running interviews | `interview-script` | design-research |
-| When reframing decisions around motivation rather than features | `jobs-to-be-done` | design-research |
-| When improving an existing experience | `journey-map` | design-research |
-| When behavioural data and research findings point different ways | `qual-quant-triangulation` | design-research |
-| When the same research keeps getting redone | `research-repository` | design-research |
-| Immediately after a session | `summarize-interview` | design-research |
-| When you need quantitative breadth | `survey-design` | design-research |
-| When planning the study as a whole | `usability-test-plan` | design-research |
-| When decisions need a consistent user reference | `user-persona` | design-research |
+| 需要综合多次研究或多个来源 | `affinity-diagram` | design-research |
+| 接手已有产品数据，需要解释用户流失 | `behavioural-analytics` | design-research |
+| 已经完成卡片分类研究 | `card-sort-analysis` | design-research |
+| 需要观察持续数天或数周的行为 | `diary-study-plan` | design-research |
+| 需要快速共享对用户的理解 | `empathy-map` | design-research |
+| 即将开展用户访谈 | `interview-script` | design-research |
+| 需要围绕用户动机重新思考功能 | `jobs-to-be-done` | design-research |
+| 需要改善已有用户体验 | `journey-map` | design-research |
+| 行为数据与用户研究结论不一致 | `qual-quant-triangulation` | design-research |
+| 相同研究被反复开展 | `research-repository` | design-research |
+| 刚结束一场访谈 | `summarize-interview` | design-research |
+| 需要较大范围的定量调研 | `survey-design` | design-research |
+| 需要规划完整的可用性研究 | `usability-test-plan` | design-research |
+| 设计决策需要统一的用户参照 | `user-persona` | design-research |
 
-### Define (12)
+### 定义 (12)
 
-Frame the problem, set direction, and decide what matters.
+明确问题、确立方向，并确定优先事项。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When defending design to commercial stakeholders | `business-design` | ux-strategy |
-| When you need to know what others actually do | `competitive-analysis` | ux-strategy |
-| When content itself is the problem | `content-strategy` | ux-strategy |
-| At kickoff for one specific project | `design-brief` | ux-strategy |
-| When the same decisions keep getting relitigated | `design-principles` | ux-strategy |
-| When the experience spans more than one product | `experience-map` | ux-strategy |
-| When organising what exists | `information-architecture` | ux-strategy |
-| When choosing what to measure | `metrics-definition` | ux-strategy |
-| When direction is contested or absent | `north-star-vision` | ux-strategy |
-| When there are more ideas than capacity | `opportunity-framework` | ux-strategy |
-| When staff and operations are part of the experience | `service-blueprint` | ux-strategy |
-| When unclear ownership stalls decisions | `stakeholder-alignment` | ux-strategy |
+| 需要与业务相关方沟通设计价值 | `business-design` | ux-strategy |
+| 需要了解其他产品的实际做法 | `competitive-analysis` | ux-strategy |
+| 问题主要在内容本身 | `content-strategy` | ux-strategy |
+| 需要启动某个具体项目 | `design-brief` | ux-strategy |
+| 相同设计取舍被反复争论 | `design-principles` | ux-strategy |
+| 体验跨越多个产品或渠道 | `experience-map` | ux-strategy |
+| 需要整理已有内容结构 | `information-architecture` | ux-strategy |
+| 需要决定衡量什么 | `metrics-definition` | ux-strategy |
+| 长期方向缺失或存在争议 | `north-star-vision` | ux-strategy |
+| 想法多于可投入的资源 | `opportunity-framework` | ux-strategy |
+| 体验涉及员工协作或后台运营 | `service-blueprint` | ux-strategy |
+| 需要协调不同相关方的目标 | `stakeholder-alignment` | ux-strategy |
 
-### Design (41)
+### 设计 (41)
 
-Make the thing — layout, behaviour, motion, and copy.
+设计布局、交互、动效和文案。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When justifying visual polish or diagnosing why a functional design tests badly | `aesthetic-usability` | ui-design |
-| When tuning how an animation feels | `animation-principles` | interaction-design |
-| When defining or rebuilding colour from scratch | `color-system` | ui-design |
-| When the interface speaks and listens rather than being tapped | `conversational-ux` | interaction-design |
-| When you already have a light palette to translate | `dark-mode-design` | ui-design |
-| When presenting data graphically | `data-visualization` | ui-design |
-| When diagnosing perceived slowness or setting a performance budget | `doherty-threshold` | interaction-design |
-| When errors span multiple flows | `error-handling-ux` | interaction-design |
-| When the system must acknowledge success or change | `feedback-patterns` | interaction-design |
-| When sizing and positioning controls, especially for touch | `fitts-law` | interaction-design |
-| When the artifact is a form | `form-design` | interaction-design |
-| When input is gestural | `gesture-patterns` | interaction-design |
-| When a screen offers too many options at once | `hicks-law` | interaction-design |
-| When commissioning or standardising illustration | `illustration-style` | ui-design |
-| When a design tests fine but lands cold | `interfaces-that-feel` | interaction-design |
-| When deciding whether to innovate on a familiar pattern | `jakobs-law` | interaction-design |
-| When reducing visual weight by dropping borders or letting negative space suggest structure | `law-of-closure` | ui-design |
-| When grouping must survive a tight layout | `law-of-common-region` | ui-design |
-| When sequencing steps, aligning content, or designing carousels and timelines | `law-of-continuity` | ui-design |
-| When designing modals, overlays, and depth | `law-of-figure-ground` | ui-design |
-| When spacing alone must carry grouping | `law-of-proximity` | ui-design |
-| When signalling relationships across distance | `law-of-similarity` | ui-design |
-| When establishing page structure | `layout-grid` | ui-design |
-| When content takes time to arrive | `loading-states` | interaction-design |
-| When handing a single interaction to engineering | `micro-interaction-spec` | interaction-design |
-| When grouping fields, menu items, or steps | `millers-law` | interaction-design |
-| When choosing how users move between sections | `navigation-patterns` | interaction-design |
-| For a user's very first session | `onboarding-design` | interaction-design |
-| When designing completion, celebration, or cancellation moments | `peak-end-rule` | interaction-design |
-| When shipping native apps | `platform-conventions` | ui-design |
-| When tuning body text | `readable-measure` | ui-design |
-| When one design must serve many viewports | `responsive-design` | ui-design |
-| When users retrieve rather than browse | `search-ux` | interaction-design |
-| When ordering menus, lists, and steps | `serial-position-effect` | interaction-design |
-| When standardising padding and margins | `spacing-system` | ui-design |
-| When a component has many interacting states that must be exhaustive | `state-machine` | interaction-design |
-| When deciding whether the product or the user carries it | `teslers-law` | interaction-design |
-| When establishing typographic structure | `typography-scale` | ui-design |
-| When composing new work | `visual-hierarchy` | ui-design |
-| When a single action must dominate | `von-restorff-effect` | ui-design |
-| When designing progress indicators, saved drafts, and return hooks | `zeigarnik-effect` | interaction-design |
+| 需要解释外观与感知易用性的关系 | `aesthetic-usability` | ui-design |
+| 需要调整具体动画的表现 | `animation-principles` | interaction-design |
+| 需要建立完整配色体系 | `color-system` | ui-design |
+| 通过语音或对话进行交互 | `conversational-ux` | interaction-design |
+| 已有浅色配色，需要适配深色模式 | `dark-mode-design` | ui-design |
+| 需要选择图表及信息编码方式 | `data-visualization` | ui-design |
+| 需要排查迟缓感或制定性能预算 | `doherty-threshold` | interaction-design |
+| 需要处理多个流程中的错误体验 | `error-handling-ux` | interaction-design |
+| 系统需要确认操作成功或状态变化 | `feedback-patterns` | interaction-design |
+| 需要确定控件尺寸和位置，尤其是触摸操作 | `fitts-law` | interaction-design |
+| 需要设计一个完整表单 | `form-design` | interaction-design |
+| 操作依赖滑动、拖拽或长按等手势 | `gesture-patterns` | interaction-design |
+| 页面同时呈现过多选项 | `hicks-law` | interaction-design |
+| 需要统一插画风格 | `illustration-style` | ui-design |
+| 设计功能合格，但体验缺乏情感温度 | `interfaces-that-feel` | interaction-design |
+| 需要判断是否改变用户熟悉的交互模式 | `jakobs-law` | interaction-design |
+| 需要减少边框或通过留白暗示结构 | `law-of-closure` | ui-design |
+| 需要通过容器边界表达分组 | `law-of-common-region` | ui-design |
+| 需要组织步骤、对齐内容或设计轮播和时间轴 | `law-of-continuity` | ui-design |
+| 需要设计弹窗、遮罩或层次深度 | `law-of-figure-ground` | ui-design |
+| 需要仅通过间距表达分组 | `law-of-proximity` | ui-design |
+| 需要通过一致外观表达关联 | `law-of-similarity` | ui-design |
+| 需要建立页面结构 | `layout-grid` | ui-design |
+| 内容或操作结果需要等待 | `loading-states` | interaction-design |
+| 需要向研发交付单项交互 | `micro-interaction-spec` | interaction-design |
+| 需要给字段、菜单或步骤分组 | `millers-law` | interaction-design |
+| 需要决定用户如何在各部分之间移动 | `navigation-patterns` | interaction-design |
+| 需要设计用户首次使用体验 | `onboarding-design` | interaction-design |
+| 需要设计完成、庆祝或取消的时刻 | `peak-end-rule` | interaction-design |
+| 需要交付原生移动应用 | `platform-conventions` | ui-design |
+| 需要调整正文行长和阅读舒适度 | `readable-measure` | ui-design |
+| 需要适配多个屏幕尺寸 | `responsive-design` | ui-design |
+| 用户需要检索，而非浏览内容 | `search-ux` | interaction-design |
+| 需要安排菜单、列表或步骤的顺序 | `serial-position-effect` | interaction-design |
+| 需要统一组件内部和组件之间的间距 | `spacing-system` | ui-design |
+| 组件有多个相互关联且需穷尽的状态 | `state-machine` | interaction-design |
+| 需要决定由系统还是用户承担复杂性 | `teslers-law` | interaction-design |
+| 需要建立字体层级体系 | `typography-scale` | ui-design |
+| 需要组织新页面的视觉优先级 | `visual-hierarchy` | ui-design |
+| 需要突出一个主要操作 | `von-restorff-effect` | ui-design |
+| 需要设计进度、草稿保存或回访提示 | `zeigarnik-effect` | interaction-design |
 
-### Systematise (11)
+### 系统化 (11)
 
-Turn repeated decisions into components, tokens, and rules.
+把重复的设计决策沉淀为组件、设计变量（Token）和规范。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When you have a design or build to assess now | `accessibility-audit` | design-systems |
-| When defining a library component | `component-spec` | design-systems |
-| When multiple teams contribute | `design-system-governance` | design-systems |
-| When establishing the token layer | `design-token` | design-systems |
-| When standardising how the system is documented | `documentation-template` | design-systems |
-| When standardising iconography | `icon-system` | design-systems |
-| When shipping beyond one locale | `localization-design` | design-systems |
-| When standardising motion across a system | `motion-system` | design-systems |
-| When names are inconsistent or being set | `naming-convention` | design-systems |
-| When documenting a recurring solution rather than a component | `pattern-library` | design-systems |
-| When one system must serve multiple themes | `theming-system` | design-systems |
+| 需要评估现有设计或实现的无障碍表现 | `accessibility-audit` | design-systems |
+| 需要定义组件库中的单个组件 | `component-spec` | design-systems |
+| 多个团队共同维护设计系统 | `design-system-governance` | design-systems |
+| 需要建立设计变量体系 | `design-token` | design-systems |
+| 需要统一设计系统文档结构 | `documentation-template` | design-systems |
+| 需要统一图标规范 | `icon-system` | design-systems |
+| 产品需要面向多种语言或地区 | `localization-design` | design-systems |
+| 需要统一产品动效规范 | `motion-system` | design-systems |
+| 命名不一致，或需要从头制定规则 | `naming-convention` | design-systems |
+| 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
+| 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### Validate (17)
+### 验证 (17)
 
-Check it works — with users, against heuristics, and by eye.
+通过用户测试、启发式评估和视觉评审检查设计效果。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When a change can be measured quantitatively at scale | `a-b-test-design` | prototyping-testing |
-| When scheduling testing with real AT users | `accessibility-test-plan` | prototyping-testing |
-| When testing whether people can locate something | `click-test-plan` | prototyping-testing |
-| When several directions are alive and one has to win | `concept-selection` | prototyping-testing |
-| When reviewing an existing screen | `critique-affordance` | visual-critique |
-| When those brand files exist and you are checking compliance | `critique-brand-consistency` | visual-critique |
-| When reviewing one screen | `critique-color` | visual-critique |
-| When a layout feels off but hierarchy is fine | `critique-composition` | visual-critique |
-| When a screen feels overwhelming | `critique-information-density` | visual-critique |
-| When reviewing type on a screen | `critique-typography` | visual-critique |
-| When attention lands in the wrong place | `critique-visual-hierarchy` | visual-critique |
-| When you need findings without recruiting participants | `heuristic-evaluation` | prototyping-testing |
-| When one direction is on the table and the team is about to refine it by default | `parallel-concepts` | prototyping-testing |
-| Before building a prototype | `prototype-strategy` | prototyping-testing |
-| When you have a study and need the tasks | `test-scenario` | prototyping-testing |
-| When specifying how a feature is traversed | `user-flow-diagram` | prototyping-testing |
-| When defining structure before visual design | `wireframe-spec` | prototyping-testing |
+| 改动可以通过较大规模的定量数据衡量 | `a-b-test-design` | prototyping-testing |
+| 需要邀请真实辅助技术用户参与测试 | `accessibility-test-plan` | prototyping-testing |
+| 需要验证用户是否能找到入口 | `click-test-plan` | prototyping-testing |
+| 需要在同一问题的多个方案中做选择 | `concept-selection` | prototyping-testing |
+| 需要检查现有页面的操作是否易发现 | `critique-affordance` | visual-critique |
+| 已有品牌文件，需要检查页面是否符合规范 | `critique-brand-consistency` | visual-critique |
+| 需要评审单个页面的配色 | `critique-color` | visual-critique |
+| 视觉层级合理，但布局仍不协调 | `critique-composition` | visual-critique |
+| 页面信息过载，难以理解 | `critique-information-density` | visual-critique |
+| 需要检查页面字体排版 | `critique-typography` | visual-critique |
+| 用户注意力落在了错误位置 | `critique-visual-hierarchy` | visual-critique |
+| 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
+| 团队只有一个方向，正准备直接细化 | `parallel-concepts` | prototyping-testing |
+| 即将制作原型 | `prototype-strategy` | prototyping-testing |
+| 已有研究计划，需要编写具体测试任务 | `test-scenario` | prototyping-testing |
+| 需要绘制页面级路径和分支 | `user-flow-diagram` | prototyping-testing |
+| 需要在视觉细化前明确页面结构 | `wireframe-spec` | prototyping-testing |
 
-### Ship and advocate (16)
+### 交付与沟通 (16)
 
-Hand off, measure, and make the case for the work.
+交付设计、衡量成果，并说明设计价值。
 
-| Reach for it | Skill | Plugin |
+| 适用场景 | 技能 | 插件 |
 | --- | --- | --- |
-| When telling a project's story to an external audience | `case-study` | designer-toolkit |
-| When running a session with people in the room | `design-critique` | design-ops |
-| When drift has built up over time | `design-debt-audit` | design-ops |
-| When reporting results upward | `design-impact-reporting` | design-ops |
-| In the conversation itself | `design-negotiation` | designer-toolkit |
-| At implementation review | `design-qa-checklist` | design-ops |
-| When a decision needs defending in writing | `design-rationale` | designer-toolkit |
-| When work ships without consistent review | `design-review-process` | design-ops |
-| When compressing discovery into days | `design-sprint-plan` | design-ops |
-| When the system exists but teams ignore it | `design-system-adoption` | designer-toolkit |
-| When tokens exist and you suspect they are being bypassed | `design-token-audit` | designer-toolkit |
-| When engineering picks up the work | `handoff-spec` | design-ops |
-| When presenting internally | `presentation-deck` | designer-toolkit |
-| When the day-to-day cadence needs structure | `team-workflow` | design-ops |
-| When the words are the deliverable | `ux-writing` | designer-toolkit |
-| When file history is chaotic | `version-control-strategy` | design-ops |
+| 需要向外部读者讲述项目成果 | `case-study` | designer-toolkit |
+| 需要组织团队设计评审 | `design-critique` | design-ops |
+| 长期积累了设计不一致问题 | `design-debt-audit` | design-ops |
+| 需要向管理层汇报设计成果 | `design-impact-reporting` | design-ops |
+| 需要与伙伴或领导讨论设计取舍 | `design-negotiation` | designer-toolkit |
+| 需要验收开发实现 | `design-qa-checklist` | design-ops |
+| 需要书面解释设计决策 | `design-rationale` | designer-toolkit |
+| 交付过程缺少一致的评审机制 | `design-review-process` | design-ops |
+| 需要在数天内完成集中探索 | `design-sprint-plan` | design-ops |
+| 已有设计系统，但团队使用不足 | `design-system-adoption` | designer-toolkit |
+| 已有设计变量，但怀疑实现绕过了它们 | `design-token-audit` | designer-toolkit |
+| 需要向研发交付设计 | `handoff-spec` | design-ops |
+| 需要进行内部设计汇报 | `presentation-deck` | designer-toolkit |
+| 需要规范日常协作节奏 | `team-workflow` | design-ops |
+| 需要交付界面文案 | `ux-writing` | designer-toolkit |
+| 设计文件历史与版本管理混乱 | `version-control-strategy` | design-ops |
 
 <!-- END GENERATED INDEX -->
-
----
-
-Counts and tables below the marker are generated by `scripts/generate-index.py` from the skills themselves. To change a row, edit that skill's description frontmatter rather than this file, then run the script. See [CONTRIBUTING.md](./CONTRIBUTING.md).

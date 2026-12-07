@@ -32,8 +32,17 @@ for plugin in "${plugins[@]}"; do
   mkdir -p "$ext_dir"
   output="$ext_dir/GEMINI.md"
 
-  # Extract the one-line description that follows the heading in the plugin README
-  description=$(awk '/^# /{found=1; next} found && NF{print; exit}' "$plugin_dir/README.md" 2>/dev/null || true)
+  # Human READMEs are Chinese. Keep the original English runtime summary separate
+  # so rebuilding this AI context never pulls translated display text into prompts.
+  description=$(python3 - "$REPO_ROOT/scripts/docs-zh-CN.json" "$plugin" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+print(data["plugins"][sys.argv[2]]["runtime_summary"])
+PY
+)
 
   {
     echo "# $plugin"

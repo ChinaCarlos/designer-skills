@@ -1,20 +1,20 @@
 ---
-name: Bug report
-about: A skill or command behaves incorrectly or is missing expected content
+name: 问题反馈
+about: 技能或命令行为不符合预期，或缺少应有内容
 labels: bug
 ---
 
-## What's broken
+## 问题描述
 
-<!-- Which skill or command, and what goes wrong? -->
+<!-- 哪个技能或命令出现了什么问题？ -->
 
-## Steps to reproduce
+## 复现步骤
 
 1. 
 2. 
 
-## Expected behaviour
+## 预期行为
 
-## Actual behaviour
+## 实际行为
 
-<!-- A diff or screenshot helps if you have one. -->
+<!-- 如有条件，请补充差异对比或截图。 -->

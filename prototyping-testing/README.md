@@ -1,21 +1,25 @@
 # prototyping-testing
-Plan and execute design validation through prototyping strategies, usability testing, heuristic evaluation, and A/B experiments.
-## Skills (10)
-- **a-b-test-design** — Design an A/B experiment — hypothesis, variants, primary metric, and sample size. Use when a change can be measured quantitatively at scale. For observing behaviour qualitatively, use `test-scenario`.
-- **accessibility-test-plan** — Plan accessibility testing — assistive technologies, participant criteria, WCAG coverage, and session protocol. Use when scheduling testing with real AT users. Not for evaluating a design yourself — use `accessibility-audit` (design-systems).
-- **click-test-plan** — Design first-click and click tests for findability and navigation. Use when testing whether people can locate something. For full task-based observation, use `test-scenario`.
-- **concept-selection** — Choose between competing concepts against criteria fixed in advance, and record what each rejected concept was testing. Use when several directions are alive and one has to win. For picking which problem to work on, use `opportunity-framework` (ux-strategy); for deciding by production traffic, use `a-b-test-design`.
-- **heuristic-evaluation** — Run an expert review against Nielsen's heuristics and domain criteria, with severity ratings. Use when you need findings without recruiting participants. For a facilitated team feedback session, use `design-critique` (design-ops).
-- **parallel-concepts** — Build several genuinely different solutions to the same problem at once, spread across what the user does rather than how it looks. Use when one direction is on the table and the team is about to refine it by default. For choosing between the concepts afterwards, use `concept-selection`.
-- **prototype-strategy** — Choose prototype fidelity and method to match the design question and the decision at stake. Use before building a prototype. For what to test once it exists, use `test-scenario`.
-- **test-scenario** — Write realistic usability task scenarios with success criteria and facilitation notes. Use when you have a study and need the tasks. For the surrounding study design, use `usability-test-plan` (design-research).
-- **user-flow-diagram** — Diagram screen-level paths, decision points, and branch logic. Use when specifying how a feature is traversed. For the emotional end-to-end arc, use `journey-map` (design-research).
-- **wireframe-spec** — Specify wireframe layout — content priority, component placement, and annotation. Use when defining structure before visual design. For grid mechanics, use `layout-grid` (ui-design).
 
-## Commands (5)
-- `/evaluate` — Run a heuristic evaluation end to end — expert review against heuristics with severity ratings and recommended fixes.
-- `/experiment` — Design an A/B experiment end to end — hypothesis, variants, primary metric, and sample size.
-- `/explore-options` — Run a parallel exploration end to end — frame the decision, build a spread of behaviourally distinct concepts, pressure-test each, and converge with a decision record.
-- `/prototype-plan` — Create a prototyping and testing plan for a design initiative.
-- `/test-plan` — Choose a testing method and build the plan around it — method selection, task scenarios, click tests, and accessibility coverage.
+通过原型策略、可用性测试、启发式评估和 A/B 实验，规划并验证设计方案。
+
+## 技能（10）
+
+- **a-b-test-design** — 制定 A/B 实验的假设、变体、主要指标和样本量。定性观察行为使用 `test-scenario`。
+- **accessibility-test-plan** — 规划辅助技术、参与者标准、WCAG 覆盖和测试流程。专家自行评估设计使用 `accessibility-audit` (design-systems)。
+- **click-test-plan** — 规划点击测试，包括截图、任务、成功区域和指标。完整的主持式研究使用 `test-scenario`。
+- **concept-selection** — 依据预先确定的标准比较、筛选方案并记录取舍。决定解决哪个问题使用 `opportunity-framework` (ux-strategy)；线上实验使用 `a-b-test-design`。
+- **heuristic-evaluation** — 根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。
+- **parallel-concepts** — 针对同一问题并行探索多种方案，让差异体现在用户行动而非仅换视觉风格。后续方案选择使用 `concept-selection`。
+- **prototype-strategy** — 根据设计问题和待定决策选择原型保真度与制作方法。原型完成后的测试任务使用 `test-scenario`。
+- **test-scenario** — 编写场景、任务、成功标准和观察要点。整体研究规划使用 `usability-test-plan` (design-research)。
+- **user-flow-diagram** — 绘制入口、操作、决策节点和结果组成的用户流程。更广泛的用户情绪和触点使用 `journey-map` (design-research)。
+- **wireframe-spec** — 编写页面布局、内容优先级和关键交互的线框规格。完整视觉设计使用 `layout-grid` (ui-design) 等技能。
+
+## 命令（5）
+
+- `/evaluate` — 依据启发式原则开展专家评估，输出严重程度和修复建议。
+- `/experiment` — 制定 A/B 实验的假设、变体、主要指标和样本量。
+- `/explore-options` — 明确决策问题，探索行为上不同的多个方案，逐一检验并记录最终取舍。
+- `/prototype-plan` — 为设计项目制定原型制作与测试计划。
+- `/test-plan` — 选择测试方法，并规划任务场景、点击测试和无障碍覆盖。
 

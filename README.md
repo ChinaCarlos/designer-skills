@@ -1,46 +1,57 @@
-# The Designer Skills Pack
+# 设计师技能包（Designer Skills Pack）
 
-Design skills for the agent era, written so an AI agent can actually use them.
+把设计知识、判断方法和工作流程写成 AI 智能体可以使用的技能，覆盖从用户研究到界面、交互、评审和交付的设计过程。
 
-**273 skills and 76 commands across 33 plugins, in five collections**, for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and [Gemini CLI](https://github.com/google-gemini/gemini-cli).
+上游技能市场汇集五个系列，合计 **273 个技能、76 个命令、33 个插件**，支持以下工具：
 
-**Not sure which skill you need? Start with the [skill index](./INDEX.md)** — every skill in this repo arranged by the situation you're in, plus the pairs most often mistaken for each other.
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli)
 
-## Getting started (no coding needed)
+总数包含另外四个仓库；本仓库内的数量见下文。
 
-These skills run inside an AI coding assistant. The easiest place to use them is Claude Code, and it takes three steps. No terminal required.
+**不知道该用哪个技能？先看[技能索引](./INDEX.md)。** 索引按实际任务组织，并列出了容易混淆的技能。
 
-**1. Get Claude Code.** It's a free app from Anthropic (claude.com). Download it, sign in, and open it. You only do this once.
+## 中文说明与英文指令
 
-**2. Add the suite.** In Claude Code, type this and press enter:
+本分支将给人阅读的说明文档改为简体中文。供 AI 执行的技能提示词、命令工作流、技能选择描述、Gemini 指令和代码保持英文；插件名、技能名、文件名及命令标识也保持不变。
+
+文档中的代码块和提示词示例保留英文，方便直接复制使用。中文展示文案单独维护在 `scripts/docs-zh-CN.json`，不会替换 AI 实际加载的指令。
+
+## 快速开始
+
+这些技能需要在 AI 编程助手中运行。以下是上游提供的 Claude Code 安装流程；安装命令仍指向上游仓库。
+
+**1. 准备 Claude Code。** 安装并登录 Claude Code，具体可用方式和账户要求以官方说明为准。
+
+**2. 添加技能市场。** 在 Claude Code 中输入：
 
 ```
 /plugin marketplace add Owl-Listener/designer-skills
 ```
 
-This just tells Claude where the skills live. Nothing installs yet.
+这一步只添加技能来源，尚未安装插件。
 
-**3. Pick what you want.** Type `/plugin` and press enter, then open the **Discover** tab. You'll see all the collections. Move with the arrow keys, press space to tick the ones you want, and enter to install. That's it.
+**3. 按需安装插件。** 输入 `/plugin`，进入 **Discover** 标签页，选择需要的插件并安装。支持键盘选择的界面中，可以使用方向键移动、空格勾选、回车确认。
 
-**4. Don't know which skill you need?** Type `/designer-toolkit:start-here` and say what you're working on. It names the stage you're at, gives you one command to run now and the two that follow it, and tells you what you can skip. Use it whenever you're unsure where a piece of work begins.
+**4. 不确定从哪里开始时，使用任务向导。** 输入 `/designer-toolkit:start-here` 并说明当前任务。它会推荐现在运行的一个命令、后续两个命令，以及可以跳过的阶段。
 
-### I only want the design skills, not everything
+### 只安装设计实践相关插件
 
-Same three steps. On the Discover list in step 3, just tick the design ones, design-research, design-systems, ui-design, interaction-design, and so on, and leave the rest. Install as few or as many as you like, and come back for more any time.
+在 Discover 列表中只选择 design-research、design-systems、ui-design、interaction-design 等设计插件。无需一次安装全部内容，可以随时补充。
 
-### I only want one specific collection
+### 只使用某个系列
 
-Each collection also has its own door. Swap the command in step 2 for the one you want, for example:
+每个系列都有独立入口。例如，只使用包容性设计系列时，先添加：
 
 ```
 /plugin marketplace add Owl-Listener/inclusive-design-skills
 ```
 
-Then do step 3 the same way.
+然后按同样方式选择并安装插件。
 
-### Prefer Gemini CLI?
+### 使用 Gemini CLI
 
-Each plugin is also a Gemini CLI extension. From your project root:
+每个插件也提供 Gemini CLI 扩展。在项目根目录执行：
 
 ```
 git clone https://github.com/Owl-Listener/designer-skills /tmp/designer-skills
@@ -48,164 +59,160 @@ mkdir -p .gemini/extensions
 cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 ```
 
-## The five collections
+## 五个技能系列
 
-| Collection | Plugins | What it covers |
+| 系列 | 插件数 | 覆盖范围 |
 | --- | --- | --- |
-| Design practice (this repo) | 9 | Research, systems, UX strategy, UI, interaction, prototyping & testing, design ops, the designer's toolkit, visual critique. |
-| [AI product design](https://github.com/Owl-Listener/ai-design-skills) | 6 | Designing agentic experiences: model interaction, alignment reasoning, system behaviour, evaluation, agent orchestration, prompt architecture. |
-| [UX program management](https://github.com/Owl-Listener/ux-pgm-skills) | 6 | Running design programs: planning, stakeholder comms, delivery, alignment, measurement, process design. |
-| [Design leadership](https://github.com/Owl-Listener/design-leadership-skills) | 6 | Leading design: people, teams, strategy, org influence, operating cadence, leadership craft. |
-| [Inclusive design](https://github.com/Owl-Listener/inclusive-design-skills) | 6 | Accessible by default: cognitive accessibility, inclusive interaction, accessible content, inclusive personas, adaptive interfaces, accessibility decisions. |
+| 设计实践（本仓库） | 9 | 用户研究、设计系统、UX 策略、UI、交互、原型与测试、设计运营、设计师工具和视觉评审。 |
+| [AI 产品设计](https://github.com/Owl-Listener/ai-design-skills) | 6 | 模型交互、对齐推理、系统行为、评估、智能体协作和提示词架构。 |
+| [UX 项目管理](https://github.com/Owl-Listener/ux-pgm-skills) | 6 | 规划、相关方沟通、交付、跨职能协作、度量和流程设计。 |
+| [设计领导力](https://github.com/Owl-Listener/design-leadership-skills) | 6 | 人员管理、团队建设、战略、组织影响力、运作节奏和领导方法。 |
+| [包容性设计](https://github.com/Owl-Listener/inclusive-design-skills) | 6 | 认知无障碍、包容性交互、无障碍内容、包容性用户画像、自适应界面和无障碍决策。 |
 
-The other four collections each live in their own repo, with their own stars and full detail, and this marketplace pulls their plugins in for you — so the one install above covers all five. This repo is the front door, and the home of the design-practice collection below.
+另外四个系列分别维护在独立仓库中。本仓库的技能市场配置同时提供它们的安装入口，但它们的文件并不包含在当前仓库中。
 
 ---
 
-## Design practice (this repo)
+## 设计实践（本仓库）
 
-Agentic skills, commands, and plugins for design, from research to systems, UI, interaction, and delivery. **111 skills and 34 commands across 9 plugins.**
+覆盖研究、策略、UI、交互、设计系统和交付。**本仓库包含 111 个技能、34 个命令，分属 9 个插件。**
 
-### Plugins
+### 插件列表
 
-| Plugin | Skills | Commands | Description |
+| 插件 | 技能数 | 命令数 | 说明 |
 | --- | --- | --- | --- |
-| design-research | 14 | 4 | User research, qualitative and quantitative: personas, empathy maps, journey maps, interviews, usability testing, card sorting, surveys, behavioural analytics, and qual-quant triangulation. |
-| design-systems | 11 | 3 | Build and maintain design systems: tokens, components, accessibility, theming, motion, governance, and localization. |
-| ux-strategy | 12 | 3 | Shape product direction: competitive analysis, design principles, experience mapping, information architecture, content strategy, and service blueprints. |
-| ui-design | 19 | 5 | Craft polished interfaces: layout grids, color systems, typography, responsive design, data viz, Gestalt/perceptual principles, and platform conventions. |
-| interaction-design | 22 | 5 | Design meaningful interactions: micro-animations, state machines, gestures, feedback, cognitive laws, forms, onboarding, navigation, search, and conversational UX. |
-| prototyping-testing | 10 | 5 | Validate designs: prototyping strategies, usability testing, heuristic evaluation, and A/B experiments. |
-| design-ops | 9 | 3 | Streamline operations: critique frameworks, handoff specs, sprint planning, team workflows, design debt, and impact reporting. |
-| designer-toolkit | 7 | 4 | Essential utilities: design rationale, presentations, case studies, UX writing, system adoption, and design negotiation. |
-| visual-critique | 7 | 2 | Visual critique: hierarchy, brand consistency, composition, typography, colour, affordance, and information density. |
+| design-research | 14 | 4 | 定性与定量用户研究，包括画像、同理心地图、旅程、访谈、可用性测试、卡片分类、问卷、行为分析与交叉验证。 |
+| design-systems | 11 | 3 | 设计变量（Token）、组件、无障碍、主题、动效、治理和本地化。 |
+| ux-strategy | 12 | 3 | 竞品分析、设计原则、体验地图、信息架构、内容策略和服务蓝图。 |
+| ui-design | 19 | 5 | 布局网格、色彩、字体排版、响应式、数据可视化、视觉感知原则和平台规范。 |
+| interaction-design | 22 | 5 | 微动效、状态机、手势、反馈、认知规律、表单、新手引导、导航、搜索和对话体验。 |
+| prototyping-testing | 10 | 5 | 原型策略、可用性测试、启发式评估和 A/B 实验。 |
+| design-ops | 9 | 3 | 设计评审、交付规格、冲刺计划、团队流程、设计债务和成果汇报。 |
+| designer-toolkit | 7 | 4 | 设计依据、演示汇报、案例、界面文案、设计系统推广和设计协商。 |
+| visual-critique | 7 | 2 | 视觉层级、品牌一致性、构图、字体排版、色彩、操作暗示和信息密度评审。 |
 
-These nine plugins ship from **this** repo — none of them has a separate repo, and there is nothing to clone. After adding the marketplace, install one by name:
+这九个插件都位于本仓库中，没有单独的仓库。添加技能市场后，可以按名称安装，例如：
 
 ```
 /plugin install ux-strategy@designer-skills
 ```
 
-### All commands
+### 全部命令
 
-| Command | Plugin | Description |
+| 命令 | 插件 | 说明 |
 | --- | --- | --- |
-| `/design-ops:handoff` | design-ops | Run the full handoff workflow — specs, measurements, assets, states, and a QA checklist — and output a developer-ready package. |
-| `/design-ops:plan-sprint` | design-ops | Run a design sprint end to end — challenge framing, schedule, exercises, and prototype test plan. |
-| `/design-ops:setup-workflow` | design-ops | Set up a team's operating rhythm end to end — rituals, task flow, tooling, review gates, and version control. |
-| `/design-research:discover` | design-research | Run a full user research cycle — persona creation, empathy mapping, and journey mapping for a product or feature. |
-| `/design-research:interview` | design-research | Prepare an interview script or summarize an interview transcript into structured insights. |
-| `/design-research:synthesize` | design-research | Synthesize research data into affinity diagrams, themes, and actionable insights. |
-| `/design-research:test-plan` | design-research | Run the full usability study workflow — research questions, participant criteria, tasks, metrics, and facilitation guide. |
-| `/design-systems:audit-system` | design-systems | Run a comprehensive audit of an existing design system for consistency, completeness, and accessibility. |
-| `/design-systems:create-component` | design-systems | Scaffold a full component specification end to end — props, states, variants, accessibility, and documentation. |
-| `/design-systems:tokenize` | design-systems | Extract tokens from an existing design or stylesheet and organise them — naming, structure, and theme mapping. |
-| `/designer-toolkit:build-presentation` | designer-toolkit | Build a design presentation end to end — audience framing, narrative structure, and supporting rationale. |
-| `/designer-toolkit:start-here` | designer-toolkit | Find where to start in the collection — name what you're working on and get routed to one command, the two that follow it, and the stages you can skip. |
-| `/designer-toolkit:write-case-study` | designer-toolkit | Build a portfolio case study end to end — project framing, process narrative, outcomes, and visuals. |
-| `/designer-toolkit:write-rationale` | designer-toolkit | Write design rationale for a set of decisions, linking each to user needs, business goals, and principles. |
-| `/interaction-design:design-form` | interaction-design | Design a form end to end — structure, decision points, chunking, validation, errors, and completion. |
-| `/interaction-design:design-interaction` | interaction-design | Design a complete interaction flow for a feature or component. |
-| `/interaction-design:design-onboarding` | interaction-design | Design a first-run experience end to end — activation path, progressive disclosure, and time to first value. |
-| `/interaction-design:error-flow` | interaction-design | Design an error flow end to end — prevention, detection, messaging, and recovery paths. |
-| `/interaction-design:map-states` | interaction-design | Model a component's states and transitions end to end — states, events, guards, and edge cases. |
-| `/prototyping-testing:evaluate` | prototyping-testing | Run a heuristic evaluation end to end — expert review against heuristics with severity ratings and recommended fixes. |
-| `/prototyping-testing:experiment` | prototyping-testing | Design an A/B experiment end to end — hypothesis, variants, primary metric, and sample size. |
-| `/prototyping-testing:explore-options` | prototyping-testing | Run a parallel exploration end to end — frame the decision, build a spread of behaviourally distinct concepts, pressure-test each, and converge with a decision record. |
-| `/prototyping-testing:prototype-plan` | prototyping-testing | Create a prototyping and testing plan for a design initiative. |
-| `/prototyping-testing:test-plan` | prototyping-testing | Choose a testing method and build the plan around it — method selection, task scenarios, click tests, and accessibility coverage. |
-| `/ui-design:color-palette` | ui-design | Run the full colour workflow — tonal scales, semantic mapping, contrast checks, dark mode, and chart colours — and output a documented palette. |
-| `/ui-design:design-screen` | ui-design | Design a complete screen layout from a description or requirements. |
-| `/ui-design:platform-audit` | ui-design | Audit a design for iOS and Android convention compliance — navigation, controls, typography, and platform-specific gaps. |
-| `/ui-design:responsive-audit` | ui-design | Audit a design's responsive behaviour across breakpoints — layout, touch targets, and content reflow. |
-| `/ui-design:type-system` | ui-design | Build a typography system end to end — scale, weights, line heights, measure, and responsive behaviour. |
-| `/ux-strategy:benchmark` | ux-strategy | Run a competitive benchmark across a set of products — pattern comparison, gap analysis, and opportunity callouts. |
-| `/ux-strategy:frame-problem` | ux-strategy | Structure an ambiguous design challenge into a clear problem definition with constraints and criteria. |
-| `/ux-strategy:strategize` | ux-strategy | Develop a complete UX strategy for a product or feature area. |
-| `/visual-critique:critique-screen` | visual-critique | Run all seven visual critiques on a screen and output a prioritised fix list. |
-| `/visual-critique:critique-ux` | visual-critique | Run a focused UX critique on a screen — affordances, information density, and hierarchy — and output a prioritised fix list. |
+| `/design-ops:handoff` | design-ops | 完成设计交付流程，整理规格、尺寸、素材、状态和 QA 清单，形成研发可用的交付包。 |
+| `/design-ops:plan-sprint` | design-ops | 完成从问题界定、日程与练习安排到原型测试计划的设计冲刺规划。 |
+| `/design-ops:setup-workflow` | design-ops | 建立团队工作机制，涵盖协作节奏、任务流、工具、评审节点和版本管理。 |
+| `/design-research:discover` | design-research | 围绕产品或功能完成用户画像、同理心地图和旅程地图，形成完整的探索研究。 |
+| `/design-research:interview` | design-research | 准备访谈提纲，或将访谈记录整理为结构化洞察。 |
+| `/design-research:synthesize` | design-research | 将研究资料整理为亲和图、主题和可执行洞察。 |
+| `/design-research:test-plan` | design-research | 制定完整可用性研究计划，包括研究问题、参与者标准、任务、指标和主持指南。 |
+| `/design-systems:audit-system` | design-systems | 全面检查已有设计系统的一致性、完整性和无障碍表现。 |
+| `/design-systems:create-component` | design-systems | 编写完整组件规格，涵盖属性、状态、变体、无障碍和文档。 |
+| `/design-systems:tokenize` | design-systems | 从已有设计或样式表提取设计变量（Token），整理命名、结构和主题映射。 |
+| `/designer-toolkit:build-presentation` | designer-toolkit | 规划设计汇报的受众、叙事结构及论证依据。 |
+| `/designer-toolkit:start-here` | designer-toolkit | 根据当前任务推荐一个起始命令、后续两个命令，以及可以跳过的阶段。 |
+| `/designer-toolkit:write-case-study` | designer-toolkit | 编写作品集案例，涵盖项目背景、过程、成果和配图。 |
+| `/designer-toolkit:write-rationale` | designer-toolkit | 说明设计决策与用户需求、业务目标和设计原则之间的关系。 |
+| `/interaction-design:design-form` | interaction-design | 完整设计表单的结构、决策点、分组、校验、错误处理及完成流程。 |
+| `/interaction-design:design-interaction` | interaction-design | 为功能或组件设计完整交互流程。 |
+| `/interaction-design:design-onboarding` | interaction-design | 设计首次使用体验，包括激活路径、渐进式展示和首次获得价值的时机。 |
+| `/interaction-design:error-flow` | interaction-design | 规划错误预防、发现、提示及恢复路径。 |
+| `/interaction-design:map-states` | interaction-design | 梳理组件状态、事件、转换条件和边界情况。 |
+| `/prototyping-testing:evaluate` | prototyping-testing | 依据启发式原则开展专家评估，输出严重程度和修复建议。 |
+| `/prototyping-testing:experiment` | prototyping-testing | 制定 A/B 实验的假设、变体、主要指标和样本量。 |
+| `/prototyping-testing:explore-options` | prototyping-testing | 明确决策问题，探索行为上不同的多个方案，逐一检验并记录最终取舍。 |
+| `/prototyping-testing:prototype-plan` | prototyping-testing | 为设计项目制定原型制作与测试计划。 |
+| `/prototyping-testing:test-plan` | prototyping-testing | 选择测试方法，并规划任务场景、点击测试和无障碍覆盖。 |
+| `/ui-design:color-palette` | ui-design | 定义色阶、语义映射、对比度、深色模式和图表颜色，输出带说明的配色方案。 |
+| `/ui-design:design-screen` | ui-design | 根据描述或需求设计完整页面布局。 |
+| `/ui-design:platform-audit` | ui-design | 检查设计是否符合 iOS 和 Android 的导航、控件、字体与平台规范。 |
+| `/ui-design:responsive-audit` | ui-design | 检查各断点下的布局、触摸目标和内容重排。 |
+| `/ui-design:type-system` | ui-design | 建立字号、字重、行高、行长和响应式字体体系。 |
+| `/ux-strategy:benchmark` | ux-strategy | 比较多个竞品的设计模式，分析差距和机会。 |
+| `/ux-strategy:frame-problem` | ux-strategy | 将模糊的设计挑战转化为明确的问题、约束和判断标准。 |
+| `/ux-strategy:strategize` | ux-strategy | 为产品或功能领域制定完整 UX 策略。 |
+| `/visual-critique:critique-screen` | visual-critique | 从七个维度完整评审页面，输出按优先级排列的修改清单。 |
+| `/visual-critique:critique-ux` | visual-critique | 聚焦操作暗示、信息密度和视觉层级开展 UX 评审，输出修改优先级。 |
 
-## What are skills and commands?
+## 技能与命令有什么区别？
 
-**Skills** are domain knowledge units — nouns. They teach Claude about a design topic: how to create a user persona, how to define design tokens, how to write a non-leading interview question.
+**技能（Skill）** 是领域知识单元，通常使用名词命名，告诉 AI 如何处理某一设计问题，例如创建用户画像、定义设计变量或编写不带诱导性的访谈问题。
 
-**Commands** are workflows — verbs. They chain skills together to do a complete job: `/design-research:discover` runs personas, empathy map, and journey map in one go.
+**命令（Command）** 是工作流程，通常使用动词命名，将多个技能串联完成一项任务。例如，`/design-research:discover` 会组织用户画像、同理心地图和旅程地图。
 
-You'll mostly reach for commands. The skills run underneath them.
+日常使用通常从命令开始，由命令调用相应技能。也可以在提示词中直接指定技能。
 
-## Pick your starting point
+## 根据任务选择起点
 
-### I'm starting a new product from scratch
+### 从零开始设计新产品
 
-Start with research, even if you think you know the users.
+先开展研究，验证对用户和问题的理解：
 
 ```
 /design-research:discover
 ```
 
-Tell Claude: what you're building, who you think the users are, and what problem you're solving. It will run a full discovery cycle — personas, empathy map, journey map — and surface the gaps in your assumptions.
+说明要做的产品、目标用户和待解决的问题。AI 会帮助组织研究，并指出尚未验证的假设；真实的用户证据仍需由研究提供。
 
-From there, move in sequence:
+之后可依次使用：
 
-- `/ux-strategy:frame-problem` — structure the design challenge before you start designing
-- `/ui-design:design-screen` — when you're ready to build
-- `/interaction-design:design-interaction` — for any flows that have meaningful state or motion
-- `/design-systems:create-component` — when patterns start repeating and you need to systemise them
+- `/ux-strategy:frame-problem`：明确设计问题、约束和判断标准。
+- `/ui-design:design-screen`：设计页面布局。
+- `/interaction-design:design-interaction`：补充交互流程、状态和动效。
+- `/design-systems:create-component`：把重复模式整理成组件规范。
 
-**Minimum install for this path:** design-research, ux-strategy, ui-design, interaction-design
+**建议至少安装：** design-research、ux-strategy、ui-design、interaction-design。
 
-### I'm working on an existing product
+### 优化已有产品
 
-Start with a critique, not new work.
+先评审当前页面：
 
 ```
 /visual-critique:critique-screen
 ```
 
-Drop a screenshot. Get a prioritised fix list covering hierarchy, brand consistency, composition, and typography. This tells you what's actually broken before you add anything new.
+提供页面截图，获得按优先级整理的视觉层级、品牌、构图、字体等问题清单，再决定改进范围。
 
-Then:
+按需要继续：
 
-- `/prototyping-testing:evaluate` — run a heuristic evaluation if you want a fuller audit
-- `/design-ops:handoff` — if you're in a delivery phase and need specs
-- `/design-systems:audit-system` — if you suspect system debt is the root cause
+- `/prototyping-testing:evaluate`：进行更全面的启发式评估。
+- `/design-ops:handoff`：整理研发交付规格。
+- `/design-systems:audit-system`：检查设计系统中的一致性和历史问题。
 
-**Minimum install for this path:** visual-critique, prototyping-testing, design-ops
+**建议至少安装：** visual-critique、prototyping-testing、design-ops。
 
-### I have a specific deliverable to produce
+### 只需要某个交付物
 
-Go directly to the plugin that covers it. You don't need everything.
-
-| What you need to produce | Plugin | Command |
+| 交付物 | 插件 | 命令 |
 | --- | --- | --- |
-| User personas | design-research | — |
-| Interview script | design-research | `/design-research:interview` |
-| Journey map | design-research | — |
-| Competitive analysis | ux-strategy | `/ux-strategy:benchmark` |
-| Colour palette | ui-design | `/ui-design:color-palette` |
-| Typography system | ui-design | `/ui-design:type-system` |
-| Component spec | design-systems | `/design-systems:create-component` |
-| Design tokens | design-systems | `/design-systems:tokenize` |
-| Usability test plan | prototyping-testing | `/prototyping-testing:test-plan` |
-| Developer handoff | design-ops | `/design-ops:handoff` |
-| Design rationale | designer-toolkit | `/designer-toolkit:write-rationale` |
-| Case study | designer-toolkit | `/designer-toolkit:write-case-study` |
+| 用户画像 | design-research | — |
+| 访谈提纲 | design-research | `/design-research:interview` |
+| 用户旅程地图 | design-research | — |
+| 竞品分析 | ux-strategy | `/ux-strategy:benchmark` |
+| 配色方案 | ui-design | `/ui-design:color-palette` |
+| 字体体系 | ui-design | `/ui-design:type-system` |
+| 组件规格 | design-systems | `/design-systems:create-component` |
+| 设计变量 | design-systems | `/design-systems:tokenize` |
+| 可用性测试计划 | prototyping-testing | `/prototyping-testing:test-plan` |
+| 研发交付文档 | design-ops | `/design-ops:handoff` |
+| 设计依据 | designer-toolkit | `/designer-toolkit:write-rationale` |
+| 作品集案例 | designer-toolkit | `/designer-toolkit:write-case-study` |
 
-That covers the most common asks. For all 107 skills — including the ones without a command in front of them — see the [skill index](./INDEX.md).
+完整技能列表见[技能索引](./INDEX.md)，其中也包括没有独立命令入口的技能。
 
-### I'm building with AI and need to design the AI experience
+### 设计 AI 产品体验
 
-This collection covers conventional design. For designing AI products specifically — model interaction, alignment reasoning, error personality, agent orchestration — use the companion collection:
+本系列主要覆盖常规产品设计。模型交互、对齐推理、错误表达风格和智能体协作等 AI 专项设计，可配合以下系列使用：
 
 ```
 /plugin marketplace add Owl-Listener/ai-design-skills
 ```
 
-The two collections are designed to work alongside each other.
+## 推荐安装组合
 
-## Recommended install for most designers
-
-If you're not sure where to start, install these five and you'll have coverage across the full design cycle, plus the router that tells you where to begin:
+希望覆盖完整设计过程时，可以先安装以下五个插件：
 
 ```
 /plugin install design-research@designer-skills
@@ -215,41 +222,42 @@ If you're not sure where to start, install these five and you'll have coverage a
 /plugin install designer-toolkit@designer-skills
 ```
 
-`designer-toolkit` is the one carrying `/start-here`, so install it even if you want nothing else from it.
+`designer-toolkit` 提供 `/start-here` 任务向导。不确定使用哪个命令时，可以从它开始；其他插件按任务补充。
 
-Add others as you need them. The plugins are lightweight — installing more doesn't slow things down.
+## 推荐使用顺序
 
-## A note on sequence
-
-The plugins aren't a strict pipeline, but there's a natural grain to them:
+这些插件可以独立使用，常见顺序为：
 
 **design-research → ux-strategy → ui-design / interaction-design → design-systems → design-ops**
 
-Research informs strategy. Strategy shapes UI decisions. Patterns in UI become system components. Systems flow into ops. Working against this grain is fine — but if something feels hard, it's often because a step earlier in the sequence was skipped.
+研究支撑策略，策略指导界面，重复的界面模式沉淀为组件，再进入交付与协作。如果某个阶段推进困难，可以回看前一阶段的信息是否充分。
 
-## Why this exists
+## 为什么做这个项目？
 
-Most design knowledge is written for humans to read and interpret. An agent gets none of that nuance. It reads what we wrote literally, and guesses where we left the meaning out, and the guesses pile up into something hollow. This suite writes the judgment down: what a thing is for, when to use it, and what to never do. Taste, made legible.
+面向人的设计知识往往依赖背景和经验。这个技能包尝试把设计判断写清楚：解决什么问题、何时适用、与相近方法有什么区别，以及应避免哪些错误，帮助 AI 更有依据地开展设计工作。
 
-## Questions?
+## 问题反馈
 
-Open an issue. If something isn't working the way you expected, or if a skill output feels wrong for your context, that's signal worth capturing.
+使用不符合预期，或输出不适合实际场景时，请提交 Issue，并尽可能提供使用场景和示例。
 
-## Contributing
+## 参与贡献
 
-Contribute to a collection in the repo that hosts it. The nine design-practice plugins live here, so skills and fixes for them — `ux-strategy` included — are PRs against this repo. The other four collections take contributions in their own repos, linked in the table above. Add a skill, ship its plugin manifest in the same commit, and open a PR.
-PRs for new skills or structural changes without a corresponding open issue will be closed without review.
+请向对应系列所在的仓库贡献。本仓库维护九个设计实践插件，包括 `ux-strategy`；另外四个系列在上表中的独立仓库维护。
 
-## Community Integrations
+修复或补充技能时，同步更新相关插件清单。新增技能、命令或结构性改动，先提交 Issue 讨论，再提交 PR。具体规则见[贡献指南](./CONTRIBUTING.md)。
 
-Tools and plugins built on top of designer-skills:
+## 社区集成
 
-IntegrationDescriptionMaintainerdesign-library-pluginClaude Code plugin exposing designer-skills via /design-process, with keyword activation across wireframe, prototype, user research, design sprint, and handoff workflows@zeta92
+基于 designer-skills 构建的工具和插件：
 
-If you've built something on top of this collection and want it listed here, open an issue.
+| 集成 | 说明 | 维护者 |
+| --- | --- | --- |
+| design-library-plugin | Claude Code 插件，通过 `/design-process` 使用本技能包，并根据线框图、原型、用户研究、设计冲刺和交付等关键词触发相应流程。 | @zeta92 |
 
-## License
+如果希望补充自己的集成，请提交 Issue。
 
-MIT.
+## 许可证与作者
 
-By MC Dean · [MC Percolates on Substack](https://marieclairedean.substack.com)
+采用 MIT 许可证，原始授权文本见 [LICENSE](./LICENSE)，[中文参考译文](./LICENSE.zh-CN.md)仅供阅读参考。
+
+原作者：MC Dean · [MC Percolates on Substack](https://marieclairedean.substack.com)

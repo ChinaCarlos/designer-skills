@@ -1,36 +1,36 @@
-## Linked issue
+## 关联 Issue
 
-<!-- Bug fixes and typos can skip this line.
-     New skills, commands, or structural changes require an open issue first —
-     link it here or this PR will be closed without review (see CONTRIBUTING.md). -->
+<!-- Bug 修复和文字修正可以不关联 Issue。
+     新增技能、命令或结构性改动，应先提交 Issue；在下方关联。
+     上游要求先讨论再提交，否则可能直接关闭 PR，详见 CONTRIBUTING.md。 -->
 
 Closes #
 
-## Change type
+## 改动类型
 
-- [ ] Bug fix or typo (no issue required)
-- [ ] New skill
-- [ ] New command
-- [ ] Structural / other (new plugin, directory change, etc.)
+- [ ] Bug 修复或文字修正（无需先提交 Issue）
+- [ ] 新技能
+- [ ] 新命令
+- [ ] 结构或其他改动（新插件、目录调整等）
 
-## Disclosure
+## 利益关系披露
 
-<!-- Required. If this change names, links to, or depends on any product, service,
-     company, or publication, list each one and say whether you work for it, are
-     paid by it, or otherwise benefit from it. If none, write "None". -->
+<!-- 必填。如果改动提及、链接或依赖某个产品、服务、公司或出版物，
+     请逐一列出，并说明是否受雇、收取报酬或以其他方式获益。
+     如无相关利益关系，请写“无”。 -->
 
-Products or services this change mentions:
+涉及的产品或服务：
 
-My connection to them:
+我与它们的关系：
 
-## Checklist
+## 检查清单
 
-- [ ] This change does not promote a product or service, and I have disclosed any connection above
-- [ ] It adds no install steps, remote scripts, tool servers, hooks, or hidden instructions
-- [ ] I have not edited `.github/`, the safety check, or its allowlist
-
-- [ ] Every `SKILL.md` has `name` and `description` in its frontmatter
-- [ ] Each skill's `name` value matches its directory name exactly
-- [ ] Every command file has `description` and `argument-hint` in its frontmatter
-- [ ] No command references skills from another plugin
-- [ ] This PR contains one focused change
+- [ ] 不包含产品或服务推广，已披露相关利益关系
+- [ ] 未增加安装步骤、远程脚本、工具服务器、钩子或隐藏指令
+- [ ] 未修改 `.github/`、安全检查或允许清单以放宽规则
+- [ ] 每个 `SKILL.md` 的 YAML 前置信息包含 `name` 和 `description`
+- [ ] 技能的 `name` 与其目录名完全一致
+- [ ] 每个命令包含 `description` 和 `argument-hint`
+- [ ] 命令没有引用其他插件中的技能
+- [ ] 已同步中文展示文案，AI 指令与代码保持英文
+- [ ] 本 PR 聚焦一项改动

@@ -1,0 +1,522 @@
+{
+  "plugins": {
+    "design-ops": {
+      "summary": "通过设计评审、交付规范、冲刺计划和团队流程，提高设计协作与交付效率。",
+      "runtime_summary": "Streamline design operations with critique frameworks, handoff specs, sprint planning, review processes, and team workflows."
+    },
+    "design-research": {
+      "summary": "面向设计师的用户研究技能：用户画像、同理心地图、用户旅程、访谈、可用性测试、卡片分类、行为分析，以及定性与定量研究交叉验证。",
+      "runtime_summary": "User research skills for designers: personas, empathy maps, journey maps, interview scripts, usability testing, card sorting, behavioural analytics, and reconciling data with research."
+    },
+    "design-systems": {
+      "summary": "构建、记录并维护可扩展的设计系统，涵盖设计变量（Token）、组件、无障碍和主题。",
+      "runtime_summary": "Build, document, and maintain scalable design systems — from tokens and components to accessibility and theming."
+    },
+    "designer-toolkit": {
+      "summary": "设计师常用工具：设计依据、汇报演示、作品集案例、界面文案，以及设计系统推广。",
+      "runtime_summary": "Essential designer utilities for writing rationale, building presentations, crafting case studies, UX writing, and driving adoption."
+    },
+    "interaction-design": {
+      "summary": "设计微动效、状态机、手势、错误处理和反馈，让交互清晰、连贯且易于理解。",
+      "runtime_summary": "Design meaningful interactions with micro-animations, state machines, gestures, error handling, and feedback patterns."
+    },
+    "prototyping-testing": {
+      "summary": "通过原型策略、可用性测试、启发式评估和 A/B 实验，规划并验证设计方案。",
+      "runtime_summary": "Plan and execute design validation through prototyping strategies, usability testing, heuristic evaluation, and A/B experiments."
+    },
+    "ui-design": {
+      "summary": "通过布局网格、色彩体系、字体层级、响应式布局和视觉层级，设计清晰一致的用户界面。",
+      "runtime_summary": "Craft polished user interfaces with layout grids, color systems, typography scales, responsive patterns, and visual hierarchy."
+    },
+    "ux-strategy": {
+      "summary": "通过竞品分析、设计原则、体验地图和战略对齐，明确产品方向。",
+      "runtime_summary": "Shape product direction through competitive analysis, design principles, experience mapping, and strategic alignment."
+    },
+    "visual-critique": {
+      "summary": "从视觉层级、品牌一致性、构图、字体排版、色彩、操作暗示和信息密度七个维度评审页面，输出按优先级排列的修改清单。",
+      "runtime_summary": "Visual critique skills for designers. Analyse a screen across seven dimensions — hierarchy, brand consistency, composition, typography, colour, affordance, and information density — then compile a prioritised fix list."
+    }
+  },
+  "skills": {
+    "design-ops/design-critique": {
+      "description": "组织结构化的团队设计评审，明确讨论范围、反馈规则和可执行结论。适合多人参与的评审会议；个人专家评估使用 `heuristic-evaluation` (prototyping-testing)。",
+      "situation": "需要组织团队设计评审"
+    },
+    "design-ops/design-debt-audit": {
+      "description": "盘点产品中积累的设计不一致问题并确定修复优先级。设计变量覆盖检查使用 `design-token-audit` (designer-toolkit)；WCAG 问题使用 `accessibility-audit` (design-systems)。",
+      "situation": "长期积累了设计不一致问题"
+    },
+    "design-ops/design-impact-reporting": {
+      "description": "用业务相关方能理解的语言，说明设计对业务和用户体验的贡献。若要先确定衡量指标，使用 `metrics-definition` (ux-strategy)。",
+      "situation": "需要向管理层汇报设计成果"
+    },
+    "design-ops/design-qa-checklist": {
+      "description": "制定检查清单，验证实现是否符合设计。开发前的交付规格使用 `handoff-spec`。",
+      "situation": "需要验收开发实现"
+    },
+    "design-ops/design-review-process": {
+      "description": "建立评审标准、检查节点和审批流程。若只需组织一次评审会议，使用 `design-critique`。",
+      "situation": "交付过程缺少一致的评审机制"
+    },
+    "design-ops/design-sprint-plan": {
+      "description": "规划从问题界定到原型测试的设计冲刺。持续性的团队工作节奏使用 `team-workflow`。",
+      "situation": "需要在数天内完成集中探索"
+    },
+    "design-ops/handoff-spec": {
+      "description": "编写尺寸、行为、素材、状态及边界情况等交付规格。实现验收使用 `design-qa-checklist`；通用组件库规格使用 `component-spec` (design-systems)。",
+      "situation": "需要向研发交付设计"
+    },
+    "design-ops/team-workflow": {
+      "description": "设计任务管理、协作机制和工具使用流程。限时设计冲刺使用 `design-sprint-plan`。",
+      "situation": "需要规范日常协作节奏"
+    },
+    "design-ops/version-control-strategy": {
+      "description": "制定设计文件、组件和资源库的分支、命名及发布规则。设计系统的贡献规则使用 `design-system-governance` (design-systems)。",
+      "situation": "设计文件历史与版本管理混乱"
+    },
+    "design-research/affinity-diagram": {
+      "description": "把定性资料聚类为主题和洞察。单份访谈记录使用 `summarize-interview`；单个用户群的心理状态使用 `empathy-map`。",
+      "situation": "需要综合多次研究或多个来源"
+    },
+    "design-research/behavioural-analytics": {
+      "description": "分析漏斗、留存曲线和事件数据，区分设计问题与埋点或统计口径问题。确定衡量指标使用 `metrics-definition` (ux-strategy)；受控实验使用 `a-b-test-design` (prototyping-testing)。",
+      "situation": "接手已有产品数据，需要解释用户流失"
+    },
+    "design-research/card-sort-analysis": {
+      "description": "分析开放式或封闭式卡片分类结果，提出分组和命名建议。将证据转化为完整内容结构使用 `information-architecture` (ux-strategy)。",
+      "situation": "已经完成卡片分类研究"
+    },
+    "design-research/diary-study-plan": {
+      "description": "制定日记研究的记录提示、频率、周期、参与者标准及分析框架。单次研究使用 `usability-test-plan`。",
+      "situation": "需要观察持续数天或数周的行为"
+    },
+    "design-research/empathy-map": {
+      "description": "围绕用户说什么、想什么、做什么和感受什么，构建同理心地图。综合用户原型使用 `user-persona`；跨研究主题整理使用 `affinity-diagram`。",
+      "situation": "需要快速共享对用户的理解"
+    },
+    "design-research/interview-script": {
+      "description": "编写包含热身、核心探索和收尾的结构化访谈提纲。访谈结果分析使用 `summarize-interview`。",
+      "situation": "即将开展用户访谈"
+    },
+    "design-research/jobs-to-be-done": {
+      "description": "梳理用户的功能、情感与社交任务，以及预期成果。描述用户是谁使用 `user-persona`。",
+      "situation": "需要围绕用户动机重新思考功能"
+    },
+    "design-research/journey-map": {
+      "description": "绘制某类用户从开始到结束的阶段、触点、情绪和痛点。跨渠道体验使用 `experience-map` (ux-strategy)；页面级流程使用 `user-flow-diagram` (prototyping-testing)。",
+      "situation": "需要改善已有用户体验"
+    },
+    "design-research/qual-quant-triangulation": {
+      "description": "对照数据与用户反馈，设计能验证分歧的研究，而非重复陈述结论。单独分析数据使用 `behavioural-analytics`；单独综合访谈使用 `affinity-diagram`。",
+      "situation": "行为数据与用户研究结论不一致"
+    },
+    "design-research/research-repository": {
+      "description": "建立可检索、复用并跨团队积累研究成果的知识库。单项研究综合使用 `affinity-diagram`。",
+      "situation": "相同研究被反复开展"
+    },
+    "design-research/summarize-interview": {
+      "description": "将单份访谈记录整理为主题、佐证引语和行动项。综合多场访谈使用 `affinity-diagram`。",
+      "situation": "刚结束一场访谈"
+    },
+    "design-research/survey-design": {
+      "description": "设计减少偏差的问卷措辞、量表和抽样方案，用于衡量用户态度。行为实验使用 `a-b-test-design` (prototyping-testing)。",
+      "situation": "需要较大范围的定量调研"
+    },
+    "design-research/usability-test-plan": {
+      "description": "明确研究问题、方法、参与者标准、指标及主持指南。编写研究中的具体任务使用 `test-scenario` (prototyping-testing)。",
+      "situation": "需要规划完整的可用性研究"
+    },
+    "design-research/user-persona": {
+      "description": "依据真实研究，构建包含目标、痛点和行为模式的用户画像。某次研究的情绪快照使用 `empathy-map`；用户动机使用 `jobs-to-be-done`。",
+      "situation": "设计决策需要统一的用户参照"
+    },
+    "design-systems/accessibility-audit": {
+      "description": "依据 WCAG 评估界面，输出问题严重程度和整改建议。与辅助技术用户开展测试的计划使用 `accessibility-test-plan` (prototyping-testing)。",
+      "situation": "需要评估现有设计或实现的无障碍表现"
+    },
+    "design-systems/component-spec": {
+      "description": "明确组件属性、状态、变体、无障碍和使用规则。通用文档模板使用 `documentation-template`；重复问题的解决模式使用 `pattern-library`。",
+      "situation": "需要定义组件库中的单个组件"
+    },
+    "design-systems/design-system-governance": {
+      "description": "定义贡献、版本、弃用和变更管理机制。推广使用 `design-system-adoption` (designer-toolkit)；设计文件历史管理使用 `version-control-strategy` (design-ops)。",
+      "situation": "多个团队共同维护设计系统"
+    },
+    "design-systems/design-token": {
+      "description": "定义颜色、间距、字体和层级等设计变量（Token），制定命名与使用规则。检查已有使用情况使用 `design-token-audit` (designer-toolkit)；多品牌映射使用 `theming-system`。",
+      "situation": "需要建立设计变量体系"
+    },
+    "design-systems/documentation-template": {
+      "description": "为组件、模式和规范建立可复用的文档框架。编写单个组件的具体规格使用 `component-spec`。",
+      "situation": "需要统一设计系统文档结构"
+    },
+    "design-systems/icon-system": {
+      "description": "明确图标网格、尺寸、线条粗细、命名、分类及实现方式。更广泛的插画风格使用 `illustration-style` (ui-design)。",
+      "situation": "需要统一图标规范"
+    },
+    "design-systems/localization-design": {
+      "description": "处理文本膨胀、从右向左排版（RTL）、地区格式和文化差异。具体界面文案使用 `ux-writing` (designer-toolkit)。",
+      "situation": "产品需要面向多种语言或地区"
+    },
+    "design-systems/motion-system": {
+      "description": "定义时长、缓动及减少动态效果等动效变量。制作具体动画使用 `animation-principles` (interaction-design)。",
+      "situation": "需要统一产品动效规范"
+    },
+    "design-systems/naming-convention": {
+      "description": "通过规则和示例统一组件、设计变量和图层的命名。设计变量的具体内容使用 `design-token`。",
+      "situation": "命名不一致，或需要从头制定规则"
+    },
+    "design-systems/pattern-library": {
+      "description": "编写包含问题背景、解决方案、示例和相关模式的条目。单个组件的 API 规格使用 `component-spec`。",
+      "situation": "需要记录反复出现的解决方案"
+    },
+    "design-systems/theming-system": {
+      "description": "通过设计变量分层组织多品牌、深色和高对比度主题。单一配色使用 `color-system` (ui-design)；深色模式细节使用 `dark-mode-design` (ui-design)。",
+      "situation": "同一设计系统需要支持多个主题"
+    },
+    "designer-toolkit/case-study": {
+      "description": "制作包含叙事、过程证据和成果的作品集案例。内部汇报使用 `presentation-deck`。",
+      "situation": "需要向外部读者讲述项目成果"
+    },
+    "designer-toolkit/design-negotiation": {
+      "description": "基于证据和共同目标，沟通设计质量、范围及排期。商业表达背景使用 `business-design` (ux-strategy)。",
+      "situation": "需要与伙伴或领导讨论设计取舍"
+    },
+    "designer-toolkit/design-rationale": {
+      "description": "说明决策与用户需求、业务目标和设计原则的关系。现场讨论使用 `design-negotiation`。",
+      "situation": "需要书面解释设计决策"
+    },
+    "designer-toolkit/design-system-adoption": {
+      "description": "制定推广策略和支持材料，推动团队采用设计系统。贡献与版本规则使用 `design-system-governance` (design-systems)。",
+      "situation": "已有设计系统，但团队使用不足"
+    },
+    "designer-toolkit/design-token-audit": {
+      "description": "检查设计变量覆盖、不一致及硬编码值。从头定义变量使用 `design-token` (design-systems)。",
+      "situation": "已有设计变量，但怀疑实现绕过了它们"
+    },
+    "designer-toolkit/presentation-deck": {
+      "description": "根据受众和待定决策组织汇报。作品集叙事使用 `case-study`；书面论证使用 `design-rationale`。",
+      "situation": "需要进行内部设计汇报"
+    },
+    "designer-toolkit/ux-writing": {
+      "description": "编写微文案、错误提示、空状态和行动按钮文案。内容结构与维护职责使用 `content-strategy` (ux-strategy)。",
+      "situation": "需要交付界面文案"
+    },
+    "interaction-design/animation-principles": {
+      "description": "运用缓动、分阶段呈现及跟随动作等动画原则。全产品动效变量使用 `motion-system` (design-systems)；完整交互规格使用 `micro-interaction-spec`。",
+      "situation": "需要调整具体动画的表现"
+    },
+    "interaction-design/conversational-ux": {
+      "description": "设计对话流程、错误恢复和角色风格。图形界面的信息输入使用 `form-design`。",
+      "situation": "通过语音或对话进行交互"
+    },
+    "interaction-design/doherty-threshold": {
+      "description": "运用多赫蒂阈值，将系统响应控制在 400 毫秒以内以维持操作流畅。无法避免等待时的呈现使用 `loading-states`。",
+      "situation": "需要排查迟缓感或制定性能预算"
+    },
+    "interaction-design/error-handling-ux": {
+      "description": "设计错误预防、检测和恢复，包括提示内容、位置和退出路径。单个表单的校验使用 `form-design`。",
+      "situation": "需要处理多个流程中的错误体验"
+    },
+    "interaction-design/feedback-patterns": {
+      "description": "设计确认、状态更新和通知，让用户知道操作已被响应。等待状态使用 `loading-states`；失败状态使用 `error-handling-ux`。",
+      "situation": "系统需要确认操作成功或状态变化"
+    },
+    "interaction-design/fitts-law": {
+      "description": "运用菲茨定律，根据目标大小和距离优化操作。控制同时呈现的选项数量使用 `hicks-law`。",
+      "situation": "需要确定控件尺寸和位置，尤其是触摸操作"
+    },
+    "interaction-design/form-design": {
+      "description": "规划字段顺序、分组、校验和完成流程。产品级错误策略使用 `error-handling-ux`；首次注册体验使用 `onboarding-design`。",
+      "situation": "需要设计一个完整表单"
+    },
+    "interaction-design/gesture-patterns": {
+      "description": "设计触摸和指针手势，并考虑用户如何发现这些操作。iOS 与 Android 标准手势使用 `platform-conventions` (ui-design)。",
+      "situation": "操作依赖滑动、拖拽或长按等手势"
+    },
+    "interaction-design/hicks-law": {
+      "description": "运用希克定律，减少选项数量带来的决策负担。工作记忆的信息容量使用 `millers-law`。",
+      "situation": "页面同时呈现过多选项"
+    },
+    "interaction-design/interfaces-that-feel": {
+      "description": "从文案、动效和交互层面改善情感共鸣。外观与感知易用性的关系使用 `aesthetic-usability` (ui-design)。",
+      "situation": "设计功能合格，但体验缺乏情感温度"
+    },
+    "interaction-design/jakobs-law": {
+      "description": "运用雅各布定律，考虑用户对其他产品的既有经验。操作系统的具体规范使用 `platform-conventions` (ui-design)。",
+      "situation": "需要判断是否改变用户熟悉的交互模式"
+    },
+    "interaction-design/loading-states": {
+      "description": "设计加载指示、骨架屏、乐观更新和逐步呈现。延迟预算使用 `doherty-threshold`；成功确认使用 `feedback-patterns`。",
+      "situation": "内容或操作结果需要等待"
+    },
+    "interaction-design/micro-interaction-spec": {
+      "description": "完整说明触发条件、规则、反馈、循环和模式。纯动画表现使用 `animation-principles`；多状态组件使用 `state-machine`。",
+      "situation": "需要向研发交付单项交互"
+    },
+    "interaction-design/millers-law": {
+      "description": "运用米勒定律，将信息组织为约四项一组，以适应工作记忆。减少可选项使用 `hicks-law`。",
+      "situation": "需要给字段、菜单或步骤分组"
+    },
+    "interaction-design/navigation-patterns": {
+      "description": "根据产品结构和用户任务选择标签页、抽屉、层级或枢纽导航。底层内容结构使用 `information-architecture` (ux-strategy)。",
+      "situation": "需要决定用户如何在各部分之间移动"
+    },
+    "interaction-design/onboarding-design": {
+      "description": "规划激活路径、渐进式展示和首次获得价值的时机。注册表单本身使用 `form-design`。",
+      "situation": "需要设计用户首次使用体验"
+    },
+    "interaction-design/peak-end-rule": {
+      "description": "运用峰终定律，关注最强烈的体验节点和结束时刻。维持流程中的参与感使用 `zeigarnik-effect`。",
+      "situation": "需要设计完成、庆祝或取消的时刻"
+    },
+    "interaction-design/search-ux": {
+      "description": "设计搜索输入、无结果、筛选和结果展示。浏览结构使用 `navigation-patterns`。",
+      "situation": "用户需要检索，而非浏览内容"
+    },
+    "interaction-design/serial-position-effect": {
+      "description": "运用序列位置效应，考虑首尾项目更容易被记住。突出某个项目使用 `von-restorff-effect` (ui-design)。",
+      "situation": "需要安排菜单、列表或步骤的顺序"
+    },
+    "interaction-design/state-machine": {
+      "description": "用状态、事件和转换建模组件行为。单项交互的反馈和感受使用 `micro-interaction-spec`。",
+      "situation": "组件有多个相互关联且需穷尽的状态"
+    },
+    "interaction-design/teslers-law": {
+      "description": "运用泰斯勒定律，识别流程中不可消除的复杂性及其承担方。减少表面上的选择负担使用 `hicks-law`。",
+      "situation": "需要决定由系统还是用户承担复杂性"
+    },
+    "interaction-design/zeigarnik-effect": {
+      "description": "运用蔡格尼克效应，考虑未完成任务在记忆中的持续影响。结束时刻的情感体验使用 `peak-end-rule`。",
+      "situation": "需要设计进度、草稿保存或回访提示"
+    },
+    "prototyping-testing/a-b-test-design": {
+      "description": "制定 A/B 实验的假设、变体、主要指标和样本量。定性观察行为使用 `test-scenario`。",
+      "situation": "改动可以通过较大规模的定量数据衡量"
+    },
+    "prototyping-testing/accessibility-test-plan": {
+      "description": "规划辅助技术、参与者标准、WCAG 覆盖和测试流程。专家自行评估设计使用 `accessibility-audit` (design-systems)。",
+      "situation": "需要邀请真实辅助技术用户参与测试"
+    },
+    "prototyping-testing/click-test-plan": {
+      "description": "规划点击测试，包括截图、任务、成功区域和指标。完整的主持式研究使用 `test-scenario`。",
+      "situation": "需要验证用户是否能找到入口"
+    },
+    "prototyping-testing/concept-selection": {
+      "description": "依据预先确定的标准比较、筛选方案并记录取舍。决定解决哪个问题使用 `opportunity-framework` (ux-strategy)；线上实验使用 `a-b-test-design`。",
+      "situation": "需要在同一问题的多个方案中做选择"
+    },
+    "prototyping-testing/heuristic-evaluation": {
+      "description": "根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。",
+      "situation": "需要专家依据通用原则评估界面"
+    },
+    "prototyping-testing/parallel-concepts": {
+      "description": "针对同一问题并行探索多种方案，让差异体现在用户行动而非仅换视觉风格。后续方案选择使用 `concept-selection`。",
+      "situation": "团队只有一个方向，正准备直接细化"
+    },
+    "prototyping-testing/prototype-strategy": {
+      "description": "根据设计问题和待定决策选择原型保真度与制作方法。原型完成后的测试任务使用 `test-scenario`。",
+      "situation": "即将制作原型"
+    },
+    "prototyping-testing/test-scenario": {
+      "description": "编写场景、任务、成功标准和观察要点。整体研究规划使用 `usability-test-plan` (design-research)。",
+      "situation": "已有研究计划，需要编写具体测试任务"
+    },
+    "prototyping-testing/user-flow-diagram": {
+      "description": "绘制入口、操作、决策节点和结果组成的用户流程。更广泛的用户情绪和触点使用 `journey-map` (design-research)。",
+      "situation": "需要绘制页面级路径和分支"
+    },
+    "prototyping-testing/wireframe-spec": {
+      "description": "编写页面布局、内容优先级和关键交互的线框规格。完整视觉设计使用 `layout-grid` (ui-design) 等技能。",
+      "situation": "需要在视觉细化前明确页面结构"
+    },
+    "ui-design/aesthetic-usability": {
+      "description": "运用审美可用性效应，讨论视觉质量如何影响易用性感知。改善情感共鸣使用 `interfaces-that-feel` (interaction-design)。",
+      "situation": "需要解释外观与感知易用性的关系"
+    },
+    "ui-design/color-system": {
+      "description": "建立色阶、语义角色和对比度规范。深色适配使用 `dark-mode-design`；图表配色使用 `data-visualization`；多品牌变量架构使用 `theming-system` (design-systems)。",
+      "situation": "需要建立完整配色体系"
+    },
+    "ui-design/dark-mode-design": {
+      "description": "调整表面层级、对比度与饱和度，将已有配色适配深色模式。先建立基础配色使用 `color-system`。",
+      "situation": "已有浅色配色，需要适配深色模式"
+    },
+    "ui-design/data-visualization": {
+      "description": "根据数据关系选择图表、视觉编码和配色。基础色阶体系使用 `color-system`。",
+      "situation": "需要选择图表及信息编码方式"
+    },
+    "ui-design/illustration-style": {
+      "description": "定义形状、色彩、线条、质感和使用规则。图标规范使用 `icon-system` (design-systems)。",
+      "situation": "需要统一插画风格"
+    },
+    "ui-design/law-of-closure": {
+      "description": "运用闭合原则，让用户根据局部轮廓识别完整形状。显式容器分组使用 `law-of-common-region`。",
+      "situation": "需要减少边框或通过留白暗示结构"
+    },
+    "ui-design/law-of-common-region": {
+      "description": "运用共同区域原则，通过卡片、边框或背景关联元素。仅靠间距分组使用 `law-of-proximity`。",
+      "situation": "需要通过容器边界表达分组"
+    },
+    "ui-design/law-of-continuity": {
+      "description": "运用连续性原则，通过对齐和连贯路径引导视线。分组而非排序的问题使用 `law-of-proximity`。",
+      "situation": "需要组织步骤、对齐内容或设计轮播和时间轴"
+    },
+    "ui-design/law-of-figure-ground": {
+      "description": "区分可操作的前景与背景。突出同层级中的某个元素使用 `von-restorff-effect`。",
+      "situation": "需要设计弹窗、遮罩或层次深度"
+    },
+    "ui-design/law-of-proximity": {
+      "description": "运用接近原则，让相关元素靠近、无关元素分离。容器分组使用 `law-of-common-region`；通过一致外观分组使用 `law-of-similarity`。",
+      "situation": "需要仅通过间距表达分组"
+    },
+    "ui-design/law-of-similarity": {
+      "description": "运用相似原则，通过色彩、形状和大小表示同类元素。间距分组使用 `law-of-proximity`。",
+      "situation": "需要通过一致外观表达关联"
+    },
+    "ui-design/layout-grid": {
+      "description": "定义列数、栏间距、外边距及断点行为。组件内部间距使用 `spacing-system`；跨设备适配使用 `responsive-design`。",
+      "situation": "需要建立页面结构"
+    },
+    "ui-design/platform-conventions": {
+      "description": "遵循 iOS 与 Android 的平台规范，明确差异及可统一之处。断点适配使用 `responsive-design`；沿用熟悉的产品模式使用 `jakobs-law` (interaction-design)。",
+      "situation": "需要交付原生移动应用"
+    },
+    "ui-design/readable-measure": {
+      "description": "规划适合阅读的文本行长与容器宽度。字体大小和行高体系使用 `typography-scale`。",
+      "situation": "需要调整正文行长和阅读舒适度"
+    },
+    "ui-design/responsive-design": {
+      "description": "设计适应不同屏幕尺寸和输入方式的布局与交互。列网格使用 `layout-grid`；平台专属模式使用 `platform-conventions`。",
+      "situation": "需要适配多个屏幕尺寸"
+    },
+    "ui-design/spacing-system": {
+      "description": "建立基准单位、间距尺度及使用规则。页面列网格使用 `layout-grid`。",
+      "situation": "需要统一组件内部和组件之间的间距"
+    },
+    "ui-design/typography-scale": {
+      "description": "建立字号、字重和行高的比例关系。只调整行长使用 `readable-measure`；评审已有页面字体使用 `critique-typography` (visual-critique)。",
+      "situation": "需要建立字体层级体系"
+    },
+    "ui-design/visual-hierarchy": {
+      "description": "通过大小、字重、颜色、间距和位置引导注意力。评审已有页面使用 `critique-visual-hierarchy` (visual-critique)。",
+      "situation": "需要组织新页面的视觉优先级"
+    },
+    "ui-design/von-restorff-effect": {
+      "description": "运用冯·雷斯托夫效应，让与周围不同的元素更容易被记住。整体视觉优先级使用 `visual-hierarchy`。",
+      "situation": "需要突出一个主要操作"
+    },
+    "ux-strategy/business-design": {
+      "description": "用商业模型、价值和成本等框架说明设计决策。现场协商使用 `design-negotiation` (designer-toolkit)。",
+      "situation": "需要与业务相关方沟通设计价值"
+    },
+    "ux-strategy/competitive-analysis": {
+      "description": "比较竞品的 UX 模式、功能、优势和差距。需要有意沿用其交互惯例时，使用 `jakobs-law` (interaction-design)。",
+      "situation": "需要了解其他产品的实际做法"
+    },
+    "ux-strategy/content-strategy": {
+      "description": "定义产品所需内容、组织方式和维护职责。具体界面文案使用 `ux-writing` (designer-toolkit)；内容层级使用 `information-architecture`。",
+      "situation": "问题主要在内容本身"
+    },
+    "ux-strategy/design-brief": {
+      "description": "编写项目简报，明确问题、约束、受众和成功标准。长期愿景使用 `north-star-vision`；可复用的决策规则使用 `design-principles`。",
+      "situation": "需要启动某个具体项目"
+    },
+    "ux-strategy/design-principles": {
+      "description": "制定能解决团队分歧和指导取舍的设计原则。单个项目的问题界定使用 `design-brief`。",
+      "situation": "相同设计取舍被反复争论"
+    },
+    "ux-strategy/experience-map": {
+      "description": "梳理跨产品、跨渠道的整体体验。单一用户路径使用 `journey-map` (design-research)；后台运营协作使用 `service-blueprint`。",
+      "situation": "体验跨越多个产品或渠道"
+    },
+    "ux-strategy/information-architecture": {
+      "description": "设计内容结构、层级、命名和导航模型。具体导航界面使用 `navigation-patterns` (interaction-design)；用户分组证据使用 `card-sort-analysis` (design-research)。",
+      "situation": "需要整理已有内容结构"
+    },
+    "ux-strategy/metrics-definition": {
+      "description": "定义 UX 指标与关键绩效指标，将设计决策和可衡量结果关联。后续成果汇报使用 `design-impact-reporting` (design-ops)。",
+      "situation": "需要决定衡量什么"
+    },
+    "ux-strategy/north-star-vision": {
+      "description": "描述未来体验及其战略方向，为多个项目提供共同目标。单个项目启动使用 `design-brief`。",
+      "situation": "长期方向缺失或存在争议"
+    },
+    "ux-strategy/opportunity-framework": {
+      "description": "根据影响和投入识别、评分并排序设计机会。确定所选问题的范围使用 `design-brief`。",
+      "situation": "想法多于可投入的资源"
+    },
+    "ux-strategy/service-blueprint": {
+      "description": "梳理用户行为、前台触点、后台流程与支持系统。只描述用户可见层使用 `experience-map`。",
+      "situation": "体验涉及员工协作或后台运营"
+    },
+    "ux-strategy/stakeholder-alignment": {
+      "description": "识别相关方、目标、影响力和决策职责，促成共同方向。具体协商使用 `design-negotiation` (designer-toolkit)。",
+      "situation": "需要协调不同相关方的目标"
+    },
+    "visual-critique/critique-affordance": {
+      "description": "评审可点击暗示、状态可见性和主要操作的清晰度。新设计中的目标尺寸与位置使用 `fitts-law` (interaction-design)。",
+      "situation": "需要检查现有页面的操作是否易发现"
+    },
+    "visual-critique/critique-brand-consistency": {
+      "description": "对照 mood.md、voice.md 和 tokens.md 评审页面。定义视觉语言使用 `illustration-style` (ui-design)。",
+      "situation": "已有品牌文件，需要检查页面是否符合规范"
+    },
+    "visual-critique/critique-color": {
+      "description": "检查对比度、配色一致性和语义颜色。产品级 WCAG 评估使用 `accessibility-audit` (design-systems)；构建配色使用 `color-system` (ui-design)。",
+      "situation": "需要评审单个页面的配色"
+    },
+    "visual-critique/critique-composition": {
+      "description": "评审平衡、留白、节奏和格式塔分组。注意力与视线路径使用 `critique-visual-hierarchy`。",
+      "situation": "视觉层级合理，但布局仍不协调"
+    },
+    "visual-critique/critique-information-density": {
+      "description": "检查认知负荷、内容优先级、浏览方式和渐进式展示。选项数量的理论依据使用 `hicks-law` (interaction-design)。",
+      "situation": "页面信息过载，难以理解"
+    },
+    "visual-critique/critique-typography": {
+      "description": "评审字体层级使用、可读性、一致性和设计变量合规性。定义字体体系使用 `typography-scale` (ui-design)。",
+      "situation": "需要检查页面字体排版"
+    },
+    "visual-critique/critique-visual-hierarchy": {
+      "description": "评审视线入口、浏览路径、视觉权重和强调方式。新设计建立层级使用 `visual-hierarchy` (ui-design)。",
+      "situation": "用户注意力落在了错误位置"
+    }
+  },
+  "commands": {
+    "design-ops/handoff": "完成设计交付流程，整理规格、尺寸、素材、状态和 QA 清单，形成研发可用的交付包。",
+    "design-ops/plan-sprint": "完成从问题界定、日程与练习安排到原型测试计划的设计冲刺规划。",
+    "design-ops/setup-workflow": "建立团队工作机制，涵盖协作节奏、任务流、工具、评审节点和版本管理。",
+    "design-research/discover": "围绕产品或功能完成用户画像、同理心地图和旅程地图，形成完整的探索研究。",
+    "design-research/interview": "准备访谈提纲，或将访谈记录整理为结构化洞察。",
+    "design-research/synthesize": "将研究资料整理为亲和图、主题和可执行洞察。",
+    "design-research/test-plan": "制定完整可用性研究计划，包括研究问题、参与者标准、任务、指标和主持指南。",
+    "design-systems/audit-system": "全面检查已有设计系统的一致性、完整性和无障碍表现。",
+    "design-systems/create-component": "编写完整组件规格，涵盖属性、状态、变体、无障碍和文档。",
+    "design-systems/tokenize": "从已有设计或样式表提取设计变量（Token），整理命名、结构和主题映射。",
+    "designer-toolkit/build-presentation": "规划设计汇报的受众、叙事结构及论证依据。",
+    "designer-toolkit/start-here": "根据当前任务推荐一个起始命令、后续两个命令，以及可以跳过的阶段。",
+    "designer-toolkit/write-case-study": "编写作品集案例，涵盖项目背景、过程、成果和配图。",
+    "designer-toolkit/write-rationale": "说明设计决策与用户需求、业务目标和设计原则之间的关系。",
+    "interaction-design/design-form": "完整设计表单的结构、决策点、分组、校验、错误处理及完成流程。",
+    "interaction-design/design-interaction": "为功能或组件设计完整交互流程。",
+    "interaction-design/design-onboarding": "设计首次使用体验，包括激活路径、渐进式展示和首次获得价值的时机。",
+    "interaction-design/error-flow": "规划错误预防、发现、提示及恢复路径。",
+    "interaction-design/map-states": "梳理组件状态、事件、转换条件和边界情况。",
+    "prototyping-testing/evaluate": "依据启发式原则开展专家评估，输出严重程度和修复建议。",
+    "prototyping-testing/experiment": "制定 A/B 实验的假设、变体、主要指标和样本量。",
+    "prototyping-testing/explore-options": "明确决策问题，探索行为上不同的多个方案，逐一检验并记录最终取舍。",
+    "prototyping-testing/prototype-plan": "为设计项目制定原型制作与测试计划。",
+    "prototyping-testing/test-plan": "选择测试方法，并规划任务场景、点击测试和无障碍覆盖。",
+    "ui-design/color-palette": "定义色阶、语义映射、对比度、深色模式和图表颜色，输出带说明的配色方案。",
+    "ui-design/design-screen": "根据描述或需求设计完整页面布局。",
+    "ui-design/platform-audit": "检查设计是否符合 iOS 和 Android 的导航、控件、字体与平台规范。",
+    "ui-design/responsive-audit": "检查各断点下的布局、触摸目标和内容重排。",
+    "ui-design/type-system": "建立字号、字重、行高、行长和响应式字体体系。",
+    "ux-strategy/benchmark": "比较多个竞品的设计模式，分析差距和机会。",
+    "ux-strategy/frame-problem": "将模糊的设计挑战转化为明确的问题、约束和判断标准。",
+    "ux-strategy/strategize": "为产品或功能领域制定完整 UX 策略。",
+    "visual-critique/critique-screen": "从七个维度完整评审页面，输出按优先级排列的修改清单。",
+    "visual-critique/critique-ux": "聚焦操作暗示、信息密度和视觉层级开展 UX 评审，输出修改优先级。"
+  }
+}

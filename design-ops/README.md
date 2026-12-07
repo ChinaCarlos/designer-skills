@@ -1,18 +1,22 @@
 # design-ops
-Streamline design operations with critique frameworks, handoff specs, sprint planning, review processes, and team workflows.
-## Skills (9)
-- **design-critique** — Facilitate a structured team critique — framing, feedback rules, and actionable outcomes. Use when running a session with people in the room. For a solo expert review, use `heuristic-evaluation` (prototyping-testing).
-- **design-debt-audit** — Inventory and prioritise accumulated design inconsistencies across a product. Use when drift has built up over time. For token coverage specifically use `design-token-audit` (designer-toolkit); for WCAG gaps use `accessibility-audit` (design-systems).
-- **design-impact-reporting** — Communicate design's contribution to business and user outcomes in stakeholder language. Use when reporting results upward. For choosing the metrics in the first place, use `metrics-definition` (ux-strategy).
-- **design-qa-checklist** — Build a QA checklist for verifying that a build matches the design. Use at implementation review. For the spec engineers build from, use `handoff-spec`.
-- **design-review-process** — Establish review gates — criteria, checkpoints, and approval flow. Use when work ships without consistent review. For running one individual session, use `design-critique`.
-- **design-sprint-plan** — Plan and facilitate a design sprint from challenge framing through prototype testing. Use when compressing discovery into days. For ongoing team cadence, use `team-workflow`.
-- **handoff-spec** — Write the implementation handoff — measurements, behaviours, assets, states, and edge cases. Use when engineering picks up the work. For verifying the result afterwards use `design-qa-checklist`; for reusable library components use `component-spec` (design-systems).
-- **team-workflow** — Design the team's operating rhythm — task management, collaboration rituals, and tooling. Use when the day-to-day cadence needs structure. For a time-boxed sprint, use `design-sprint-plan`.
-- **version-control-strategy** — Define version control for design files, components, and libraries — branching, naming, and release. Use when file history is chaotic. For design system contribution rules, use `design-system-governance` (design-systems).
 
-## Commands (3)
-- `/handoff` — Run the full handoff workflow — specs, measurements, assets, states, and a QA checklist — and output a developer-ready package.
-- `/plan-sprint` — Run a design sprint end to end — challenge framing, schedule, exercises, and prototype test plan.
-- `/setup-workflow` — Set up a team's operating rhythm end to end — rituals, task flow, tooling, review gates, and version control.
+通过设计评审、交付规范、冲刺计划和团队流程，提高设计协作与交付效率。
+
+## 技能（9）
+
+- **design-critique** — 组织结构化的团队设计评审，明确讨论范围、反馈规则和可执行结论。适合多人参与的评审会议；个人专家评估使用 `heuristic-evaluation` (prototyping-testing)。
+- **design-debt-audit** — 盘点产品中积累的设计不一致问题并确定修复优先级。设计变量覆盖检查使用 `design-token-audit` (designer-toolkit)；WCAG 问题使用 `accessibility-audit` (design-systems)。
+- **design-impact-reporting** — 用业务相关方能理解的语言，说明设计对业务和用户体验的贡献。若要先确定衡量指标，使用 `metrics-definition` (ux-strategy)。
+- **design-qa-checklist** — 制定检查清单，验证实现是否符合设计。开发前的交付规格使用 `handoff-spec`。
+- **design-review-process** — 建立评审标准、检查节点和审批流程。若只需组织一次评审会议，使用 `design-critique`。
+- **design-sprint-plan** — 规划从问题界定到原型测试的设计冲刺。持续性的团队工作节奏使用 `team-workflow`。
+- **handoff-spec** — 编写尺寸、行为、素材、状态及边界情况等交付规格。实现验收使用 `design-qa-checklist`；通用组件库规格使用 `component-spec` (design-systems)。
+- **team-workflow** — 设计任务管理、协作机制和工具使用流程。限时设计冲刺使用 `design-sprint-plan`。
+- **version-control-strategy** — 制定设计文件、组件和资源库的分支、命名及发布规则。设计系统的贡献规则使用 `design-system-governance` (design-systems)。
+
+## 命令（3）
+
+- `/handoff` — 完成设计交付流程，整理规格、尺寸、素材、状态和 QA 清单，形成研发可用的交付包。
+- `/plan-sprint` — 完成从问题界定、日程与练习安排到原型测试计划的设计冲刺规划。
+- `/setup-workflow` — 建立团队工作机制，涵盖协作节奏、任务流、工具、评审节点和版本管理。
 

@@ -1,66 +1,87 @@
-# Contributing
+# 贡献指南
 
-Designer Skills Collection is maintained by MC Dean. Contributions are welcome — whether it's a bug fix, a typo, or a new skill idea.
+Designer Skills 上游项目由 MC Dean 维护。欢迎修复问题、改正文档，或提出新的技能想法。
 
-## How to Contribute
+## 如何贡献
 
-- **Bugs and small fixes** — open a PR directly.
-- **New skills, commands, or larger changes** — open an issue first so we can discuss the approach. PRs for new skills or structural changes without a corresponding open issue will be closed without review.
+- **Bug 和小幅修正**：可以直接提交 PR。
+- **新增技能、命令或较大改动**：先提交 Issue 讨论方案。上游要求关联尚未关闭的 Issue，否则可能直接关闭 PR。
 
-## What we don't accept
+## 不接受的改动
 
-These skills are instructions an AI agent follows on someone's own machine, with their files and accounts in reach. People install them because they trust the collection to be independent and safe. Two kinds of change break that trust, and are closed without review:
+这些技能会被 AI 智能体作为操作用户机器、文件和账户的指令。贡献应保持项目独立，并尊重用户授权。以下两类改动不予接受。
 
-**Promotion.** The collection is vendor-neutral.
+### 产品推广
 
-- No skill, command, or edit whose effect is to steer users toward a particular commercial product, service, newsletter, course, or directory — including yours. "X is one way to do this" counts.
-- Describe the method, not the vendor. Say "capture a dated screenshot of each page", not which tool to buy to do it.
-- Naming a tool is fine when the skill is genuinely about working in that tool and designers already use it widely (Figma, a browser's dev tools). It is not fine as a recommendation dropped into a general skill.
-- No "listed on", badge, sponsor, or backlink additions to the README.
-- **Say who you work for.** If you have any commercial interest in something your change mentions, state it in the pull request. Undisclosed interest is grounds for closing the PR and for declining future ones.
+本项目保持供应商中立。
 
-**Unsafe instructions.** A skill must never make an agent do something the user did not ask for.
+- 不通过技能、命令或文档，引导用户使用特定商业产品、服务、通讯、课程或目录，包括贡献者自己的产品。即使表述为“某产品也是一种做法”，也属于推广。
+- 描述方法本身。例如，说明需要为每个页面保留带日期的截图，而非推荐购买某种工具。
+- 如果技能本身就是关于某个已被广泛使用的工具，例如 Figma 或浏览器开发者工具，可以提及其名称；不要在通用技能中插入无关推荐。
+- 不在 README 中增加收录信息、徽章、赞助或反向链接。
+- **披露利益关系**：如改动涉及的产品或服务与你有商业关联，在 PR 中说明。未披露的利益关系可能导致 PR 被关闭，后续贡献也可能不再接受。
 
-- No instructions to download, install, or run outside software, and no remote scripts.
-- No new tool servers (MCP), hooks, or network calls, and nothing that sends a user's content, files, or credentials to a third party.
-- Nothing hidden: no HTML comments in skill, command, or agent files, no invisible characters, and no instruction to do something without the user knowing.
-- No new plugin sources in `marketplace.json` that point outside this project's own repositories.
-- New external links need a reason. Cite a source by name and author where you can, rather than linking.
+### 不安全的指令
 
-CI enforces what it can with `scripts/check-contribution-safety.py`: new links, install commands, tool servers, and hidden content all fail until a maintainer approves them in `.github/safety-allowlist.txt`. Please don't edit that file, the check itself, or anything under `.github/` in a contribution — a PR that loosens its own checks will be closed.
+技能不能让 AI 执行用户没有要求的操作。
 
-If you spot something in the collection that looks promotional or unsafe, open an issue.
+- 不增加下载、安装或运行外部软件的指令，不引入远程脚本。
+- 不增加工具服务器（MCP）、钩子或网络调用，不把用户内容、文件或凭据发送给第三方。
+- 不在技能、命令或智能体指令文件中加入隐藏内容，包括 HTML 注释、不可见字符，或要求瞒着用户执行操作的指令。
+- 不在 `marketplace.json` 中增加指向本项目所属仓库之外的插件来源。
+- 新增外部链接需有明确理由；能够通过资料名称和作者引用时，优先直接引用。
 
-## Guidelines
+CI 使用 `scripts/check-contribution-safety.py` 检查新链接、安装命令、工具服务器和隐藏内容。需要例外时，由维护者在 `.github/safety-allowlist.txt` 中审批。贡献者不要自行修改该清单、安全检查脚本或 `.github/` 下的规则，以放宽自己提交的检查。
 
-- Keep PRs focused — one change per PR.
-- Follow existing patterns: **skills are nouns** (domain knowledge), **commands are verbs** (workflows).
-- Every skill needs frontmatter with `name` and `description`.
-- Every command needs `description` and `argument-hint`.
-- Skill name must match its directory name.
-- Every skill description must say **when to use it** and, where a near-neighbour exists, **where the boundary is**.
-- No cross-plugin references in commands.
-- Suggest follow-ups in natural language only.
-- Every contributor will be listed publicly.
+发现推广内容或不安全指令时，请提交 Issue。
 
-## Using the templates
+## 基本约定
 
-Copy the relevant template and follow the inline instructions:
+- 每个 PR 聚焦一项改动。
+- **技能使用名词命名**，表示领域知识；**命令使用动词命名**，表示工作流程。
+- 技能的 YAML 前置信息必须包含 `name` 和 `description`；`name` 与目录名一致。
+- 命令必须包含 `description` 和 `argument-hint`。
+- 描述需明确适用场景；存在相近技能时，还需说明两者边界。
+- 命令只引用同一插件内的技能。
+- 后续步骤用自然语言建议。
+- 贡献者会在公开记录中列出。
 
-- **New skill**: copy [`SKILL_TEMPLATE.md`](./SKILL_TEMPLATE.md) to `<plugin>/skills/<skill-name>/SKILL.md`
-- **New command**: copy [`COMMAND_TEMPLATE.md`](./COMMAND_TEMPLATE.md) to `<plugin>/commands/<verb>.md`
+## 中文文档与英文 AI 指令的边界
 
-Delete all HTML comments before opening your PR.
+给人阅读的 README、索引、贡献指南、更新日志和 GitHub 模板使用简体中文。以下内容保持英文：
 
-## Writing descriptions
+- `*/skills/*/SKILL.md`：技能提示词及其前置信息。
+- `*/commands/*.md`：命令工作流和参数提示。
+- `.gemini/extensions/*/GEMINI.md`：AI 上下文。
+- 插件清单中的模型可读描述，以及评估案例中的输入和判定要求。
+- 代码、命令标识，以及文档中可复制的提示词示例。
 
-The description is the only thing an agent reads when deciding which skill to fire. It has three parts:
+中文文档的展示内容单独维护在 `scripts/docs-zh-CN.json`：
+
+- `plugins`：插件中文简介，以及供 Gemini 构建使用的原始英文 `runtime_summary`。
+- `skills`：以 `plugin/skill-name` 为键，维护中文说明和适用场景。
+- `commands`：以 `plugin/command-name` 为键，维护中文流程说明。
+
+新增或修改英文技能描述时，同步更新相应中文展示文案。不要把中文译文写回技能前置信息，也不要翻译 `runtime_summary`。生成器按实际文件收集条目；缺少中文条目会报错，避免悄悄恢复英文。
+
+## 使用模板
+
+复制对应模板，替换占位内容：
+
+- **新增技能**：从 [`SKILL_TEMPLATE.md`](./SKILL_TEMPLATE.md) 复制到 `<plugin>/skills/<skill-name>/SKILL.md`。
+- **新增命令**：从 [`COMMAND_TEMPLATE.md`](./COMMAND_TEMPLATE.md) 复制到 `<plugin>/commands/<verb>.md`。
+
+模板正文和提示词占位符保持英文。提交前删除模板中的 HTML 注释。
+
+## 编写技能描述
+
+描述是 AI 选择技能时首先读取的内容，按以下三部分组织，实际文本保持英文：
 
 ```
 <What it produces>. Use when <situation>. <Boundary against the nearest neighbour>.
 ```
 
-For example:
+例如：
 
 ```yaml
 description: Audit an existing interface against WCAG, producing findings with severity
@@ -69,38 +90,34 @@ description: Audit an existing interface against WCAG, producing findings with s
   (prototyping-testing).
 ```
 
-Rules the linter enforces:
+具体要求：
 
-- **A "Use when ..." sentence is required.** Without it, two skills on the same topic are indistinguishable at selection time.
-- **A boundary clause is required whenever a near-neighbour exists** — another skill an agent could plausibly pick instead. Name it and say what separates them. If nothing is close, omit the clause.
-- **Reference other skills by name in backticks.** Same plugin: `` `skill-name` ``. Another plugin: `` `skill-name` (plugin-name) `` — the plugin suffix matters because plugins install independently, so a bare cross-plugin name reads as a dangling pointer. The linter rejects references that do not resolve.
-- **Under 400 characters**, so it stays scannable.
+- **包含 `Use when ...` 等以 `Use` 开头的适用场景句。** 便于区分主题相近的技能，校验器会检查。
+- **存在相近技能时说明边界。** 写明另一技能的名称与适用差异；没有相近技能时可以省略。
+- **使用反引号引用技能名。** 同一插件使用 `` `skill-name` ``；跨插件使用 `` `skill-name` (plugin-name) ``。插件可以独立安装，因此跨插件引用必须标明归属。校验器会检查引用是否存在。
+- **不超过 400 个字符。** 保持选择时易于浏览。
 
-Commands follow the same spirit but describe a pipeline: name the stages and the artifact, so a command never reads like a restatement of the skill it wraps.
+命令描述则需说明流程阶段和最终交付物，避免只是重复某个技能的主题。
 
-## Quality bar for skills
+## 技能质量标准
 
-A skill is ready when it passes these tests:
+1. **通过校验**：运行 `python3 scripts/lint-frontmatter.py`，检查字段、名称、目录、结构和描述。
+2. **描述结构清晰**：遵循[编写技能描述](#编写技能描述)。技能数量较多时，重点是避免选错相近技能。
+3. **`What You Do` 明确产出**：例如说明要设计哪种确认策略，而非泛泛地说“帮助设计”。
+4. **每个 H2 章节都教会一种判断**：读者应能据此处理新场景，而非只是记住事实。
+5. **`Best Practices` 至少说明一个应避免的错误**：同时解释其后果。
 
-1. **The linter passes** — run `python3 scripts/lint-frontmatter.py` and confirm it reports no errors. The linter checks frontmatter fields, name-directory match, kebab-case, document structure, and the description rules below.
-2. **The description follows the three-part shape** — see [Writing descriptions](#writing-descriptions). At 100+ skills the failure mode is not a skill failing to fire, it is the wrong one firing when several overlap.
-3. **"What You Do" is concrete** — it names a specific output, not just a topic. "Design the confirmation strategy for a transactional email" is concrete. "Help with email design" is not.
-4. **Each H2 section teaches a judgment** — not just a fact. A reader should be able to apply the principle to a novel situation after reading it.
-5. **Best Practices includes at least one "do not"** — the anti-pattern is often the highest-value line in the section.
+## 命令质量标准
 
-## Quality bar for commands
+1. **通过同样的校验**。
+2. **每一步点名所用技能**：使用英文形式 `using`、技能名和 `skill` 说明。任务向导 `/start-here` 是例外，它通过 `/plugin:command` 引用其他命令。
+3. **不跨插件引用技能**：例如 `interaction-design` 中的命令只引用该插件内的技能。
+4. **通常为 3–7 步**：步骤太少可能只是单次技能调用，太多则应考虑拆分。
+5. **明确输出**：说明交付物及其结构，而非只说“生成一份规范”。
 
-A command is ready when:
+## 验证改动
 
-1. **The linter passes** — same as above.
-2. **Every step names a skill** — "using `skill-name` skill" at the end of each step line. The exception is a *router* like `/start-here`, whose steps route to other commands rather than wrapping skills; a router names commands as `/plugin:command` instead.
-3. **No cross-plugin skill references** — a command in `interaction-design` may only reference skills in `interaction-design`.
-4. **3–7 steps** — fewer than 3 is probably just a skill invocation, not a workflow. More than 7 is doing too much.
-5. **Output is described specifically** — name the artifact and its sections, not just "a specification".
-
-## Verifying your work
-
-Run these before every commit — CI runs the same set, so a clean local run means a green PR:
+提交前运行以下检查，CI 也会运行同一组检查：
 
 ```
 python3 scripts/lint-frontmatter.py
@@ -112,31 +129,27 @@ python3 scripts/check-marketplace.py
 python3 scripts/check-contribution-safety.py
 ```
 
-`lint-frontmatter.py` reports frontmatter errors with file and line references. It parses with a real YAML parser, so it sees your frontmatter the way a runtime does: an unquoted `argument-hint: [like this]` is a *list* in YAML, not a string, which is what silently broke four skills on Copilot CLI in #27. **Quote any value containing brackets, a colon, or a bare `yes`/`no`.** Needs PyYAML (`pip install pyyaml`).
+- `lint-frontmatter.py` 使用真实 YAML 解析器，并给出文件与行号。带方括号、冒号或裸值 `yes` / `no` 的内容需加引号。例如，未加引号的 `argument-hint: [like this]` 会被解析为列表。需要 PyYAML（`pip install pyyaml`）。
+- `check-runtimes.py` 检查字段契约、Gemini 清单和上下文文件是否满足加载要求。
+- `check-marketplace.py` 检查本地插件目录与远程来源格式。添加 `--network` 可进一步检查远程仓库是否可达。
+- `check-contribution-safety.py` 检查[不接受的改动](#不接受的改动)。需要例外时在 PR 中解释，由维护者决定。
+- `generate-readmes.py` 根据实际技能和命令文件更新数量，并从中文展示文案生成插件 README 及首页命令表。
+- `generate-index.py` 根据实际技能文件和中文适用场景生成技能索引。
+- `build-gemini.sh` 使用原始英文技能、命令描述和英文 `runtime_summary` 构建 AI 上下文，不读取中文 README 简介。
 
-`check-runtimes.py` asks the separate question of whether each runtime can actually load what we ship — the frontmatter contract plus each plugin's Gemini extension manifest and context file.
+提交生成器产生的改动。重新运行三个生成器后，生成文件应不再变化，否则 CI 会认为文件尚未同步。
 
-`check-marketplace.py` confirms every plugin in `marketplace.json` still resolves — local sources to a real directory, remote ones to a clonable URL. Add `--network` to also check the remote repos are reachable.
+## 编辑技能索引
 
-`check-contribution-safety.py` enforces [What we don't accept](#what-we-dont-accept). If it flags something you believe is legitimate, say why in the PR and leave the allowlist to a maintainer.
+`INDEX.md` 中 `BEGIN GENERATED INDEX` 与 `END GENERATED INDEX` 之间的内容由脚本生成。需要修改时，更新 `scripts/docs-zh-CN.json` 中对应的 `situation`，再运行生成器，不要直接编辑生成区。
 
-`generate-readmes.py` rebuilds all plugin README skill/command lists and the root README table from the actual files on disk — so counts stay in sync automatically.
+标记上方的两部分手动维护：
 
-`generate-index.py` rebuilds the tables in [`INDEX.md`](./INDEX.md) from each skill's `description`. Your skill appears there automatically once it has a `Use when ...` clause — there is no separate list to add yourself to.
+- **从这里开始**：把读者能识别的任务映射到两三个技能或命令。
+- **容易混淆的技能**：说明相近技能的使用边界。
 
-Commit whatever the generators change. CI runs all three and fails if any produces an error or leaves a generated file out of date.
+校验器会检查这些手写部分引用的技能和命令是否存在。
 
-## Editing INDEX.md
+## 许可证
 
-Everything between the `BEGIN GENERATED INDEX` and `END GENERATED INDEX` markers is rebuilt from the skills themselves. Don't edit it by hand — change the skill's `description` and re-run the generator.
-
-The two sections above the markers are hand-written and worth extending:
-
-- **Start here** — a situation a newcomer would recognise, pointing at two or three skills. Add one when you notice people asking for something the map doesn't answer.
-- **Frequently confused** — add a row when you add a skill that sits close to an existing one. If you found yourself writing a boundary clause into your description, that pair probably belongs here too.
-
-The linter checks that every skill and command named in those sections actually exists, so a rename can't leave a dead pointer behind.
-
-## License
-
-By contributing, you agree that your contributions will be licensed under the MIT License.
+提交贡献即表示同意按 MIT 许可证授权该贡献。英文授权文本见 [LICENSE](./LICENSE)。

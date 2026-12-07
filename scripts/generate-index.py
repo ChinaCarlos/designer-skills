@@ -7,12 +7,10 @@ Run after adding, removing, or renaming any skill:
 In CI this runs and then `git diff --exit-code` fails when INDEX.md is out
 of sync with the actual skills — so the index can never go stale.
 
-The index is derived entirely from data the linter already enforces:
-  - the skill's `name` (must match its directory)
-  - the "Use ..." trigger sentence in its `description`
-
-Nothing is authored twice. A new skill appears in the index the moment
-someone runs this script; a renamed one moves; a deleted one disappears.
+Skill membership comes from the actual plugin directories. Human-facing
+situations come from docs-zh-CN.json, keeping runtime descriptions in English.
+New or renamed skills need a matching Chinese entry; missing entries fail
+rather than silently generating an English or empty situation.
 
 Only the region between the BEGIN/END markers is rewritten. Everything
 above it — the title and the "Start here" decision map — is hand-written
@@ -22,6 +20,8 @@ prose and is left untouched.
 import re
 import sys
 from pathlib import Path
+
+from docs_locale import situation
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "INDEX.md"
@@ -34,49 +34,25 @@ END = "<!-- END GENERATED INDEX -->"
 # not the reader's: someone choosing a grouping cue does not first decide
 # whether it is a "ui" or an "interaction" question.
 PHASES: list[tuple[str, str, tuple[str, ...]]] = [
-    ("Discover", "Understand users, context, and the problem as it actually is.",
+    ("发现", "理解用户、使用场景和真实问题。",
      ("design-research",)),
-    ("Define", "Frame the problem, set direction, and decide what matters.",
+    ("定义", "明确问题、确立方向，并确定优先事项。",
      ("ux-strategy",)),
-    ("Design", "Make the thing — layout, behaviour, motion, and copy.",
+    ("设计", "设计布局、交互、动效和文案。",
      ("ui-design", "interaction-design")),
-    ("Systematise", "Turn repeated decisions into components, tokens, and rules.",
+    ("系统化", "把重复的设计决策沉淀为组件、设计变量（Token）和规范。",
      ("design-systems",)),
-    ("Validate", "Check it works — with users, against heuristics, and by eye.",
+    ("验证", "通过用户测试、启发式评估和视觉评审检查设计效果。",
      ("prototyping-testing", "visual-critique")),
-    ("Ship and advocate", "Hand off, measure, and make the case for the work.",
+    ("交付与沟通", "交付设计、衡量成果，并说明设计价值。",
      ("design-ops", "designer-toolkit")),
 ]
-
-# Matches the trigger sentence the linter requires in every description:
-# a sentence beginning "Use ...", either at the start or after a full stop.
-_TRIGGER = re.compile(r"(?:^|\.\s)Use\s+(.*?)(?:\.\s|\.$|$)")
-
-
-def _description(path: Path) -> str:
-    m = re.search(r"^description:\s*(.*)$", path.read_text(encoding="utf-8"), re.M)
-    return m.group(1).strip() if m else ""
-
-
-def _situation(desc: str) -> str:
-    """Pull the trigger clause out of a description and sentence-case it.
-
-    "... Use when spacing alone must carry grouping. For ..."
-        -> "When spacing alone must carry grouping"
-    """
-    m = _TRIGGER.search(desc)
-    if not m:
-        return ""
-    clause = m.group(1).strip().rstrip(".")
-    return clause[:1].upper() + clause[1:] if clause else ""
-
 
 def _skills_in(plugin: str) -> list[tuple[str, str, str]]:
     """Return (name, situation, plugin) for every skill in a plugin."""
     rows = []
     for p in (ROOT / plugin / "skills").glob("*/SKILL.md"):
-        desc = _description(p)
-        rows.append((p.parent.name, _situation(desc), plugin))
+        rows.append((p.parent.name, situation(plugin, p.parent.name), plugin))
     return rows
 
 
@@ -102,7 +78,7 @@ def _build() -> tuple[str, int, list[str]]:
         total += len(rows)
 
         lines = [f"### {title} ({len(rows)})", "", blurb, "",
-                 "| Reach for it | Skill | Plugin |", "| --- | --- | --- |"]
+                 "| 适用场景 | 技能 | 插件 |", "| --- | --- | --- |"]
         for name, situation, plugin in rows:
             if not situation:
                 missing.append(f"{plugin}/{name}")
@@ -146,10 +122,10 @@ def main() -> None:
     )
 
     # The count in the intro line tracks the tables below it.
-    text = re.sub(r"\*\*\d+ skills\*\*", f"**{total} skills**", text)
+    text = re.sub(r"\*\*\d+ 个技能\*\*", f"**{total} 个技能**", text)
 
     if missing:
-        print(f"WARN: {len(missing)} skill(s) have no 'Use ...' trigger clause "
+        print(f"WARN: {len(missing)} skill(s) have no Chinese situation "
               f"and show as '—': {', '.join(missing)}", file=sys.stderr)
 
     if text == original:

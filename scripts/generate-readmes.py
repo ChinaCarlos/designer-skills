@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Regenerate plugin README skill/command lists and counts from files on disk.
 
+Membership and counts follow the English runtime source files; human-facing
+descriptions come from docs-zh-CN.json and never replace runtime frontmatter.
+
 Run after adding, removing, or renaming any skill or command:
     python3 scripts/generate-readmes.py
 
@@ -8,9 +11,9 @@ In CI this script runs and then `git diff --exit-code` fails when any
 README is out of sync with the actual files — so counts can never drift.
 
 What it updates:
-  - Each plugin's README.md: ## Skills (N) list and ## Commands (N) list
+  - Each plugin's README.md: Chinese skill and command lists
   - Root README.md: plugin table count columns and "All commands" table
-  - Root README.md: collection summary line (N skills and N commands)
+  - Root README.md: Chinese collection summary line
 
 What it intentionally does NOT touch:
   - Plugin table description column (human-maintained prose)
@@ -21,6 +24,8 @@ What it intentionally does NOT touch:
 import re
 import sys
 from pathlib import Path
+
+from docs_locale import description
 
 ROOT = Path(__file__).resolve().parent.parent
 _NON_PLUGIN = {".git", ".github", "__pycache__", "scripts"}
@@ -54,7 +59,8 @@ def _plugin_skills(plugin: str) -> list[tuple[str, str]]:
     rows = []
     for p in (ROOT / plugin / "skills").glob("*/SKILL.md"):
         fm = _frontmatter(p)
-        rows.append((fm.get("name", p.parent.name), fm.get("description", "")))
+        rows.append((fm.get("name", p.parent.name),
+                     description("skills", plugin, p.parent.name)))
     return sorted(rows)
 
 
@@ -64,8 +70,7 @@ def _plugin_commands(plugin: str) -> list[tuple[str, str]]:
         return []
     rows = []
     for p in cmd_dir.glob("*.md"):
-        fm = _frontmatter(p)
-        rows.append((p.stem, fm.get("description", "")))
+        rows.append((p.stem, description("commands", plugin, p.stem)))
     return sorted(rows)
 
 
@@ -82,10 +87,10 @@ def _update_plugin_readme(plugin: str, skills: list, commands: list) -> bool:
     original = text = path.read_text(encoding="utf-8")
 
     # Each block ends with \n so there is a blank line before the next ## section.
-    skills_block = f"## Skills ({len(skills)})\n" + "".join(
+    skills_block = f"## 技能（{len(skills)}）\n\n" + "".join(
         f"- **{n}** — {d}\n" for n, d in skills
     ) + "\n"
-    commands_block = f"## Commands ({len(commands)})\n" + "".join(
+    commands_block = f"## 命令（{len(commands)}）\n\n" + "".join(
         f"- `/{v}` — {d}\n" for v, d in commands
     ) + "\n"
 
@@ -93,13 +98,13 @@ def _update_plugin_readme(plugin: str, skills: list, commands: list) -> bool:
     # or end of file. Using DOTALL so .* crosses newlines; lazy so it stops at
     # the first ## boundary rather than consuming later sections.
     text = re.sub(
-        r"## Skills \(\d+\)\n.*?(?=## |\Z)",
+        r"## 技能（\d+）\n.*?(?=## |\Z)",
         skills_block,
         text,
         flags=re.DOTALL,
     )
     text = re.sub(
-        r"## Commands \(\d+\)\n.*?(?=## |\Z)",
+        r"## 命令（\d+）\n.*?(?=## |\Z)",
         commands_block,
         text,
         flags=re.DOTALL,
@@ -134,8 +139,8 @@ def _update_root_readme(counts: dict[str, tuple[int, int]]) -> bool:
     # plugin directories, never raw SKILL.md files: ai-design-skills mirrors
     # its 44 skills into three trees, so a naive find would treble them.
     text = re.sub(
-        r"\*\*\d+ skills and \d+ commands across \d+ plugins\.\*\*",
-        f"**{total_s} skills and {total_c} commands across {n_plugins} plugins.**",
+        r"\*\*本仓库包含 \d+ 个技能、\d+ 个命令，分属 \d+ 个插件。\*\*",
+        f"**本仓库包含 {total_s} 个技能、{total_c} 个命令，分属 {n_plugins} 个插件。**",
         text,
     )
 
@@ -155,7 +160,7 @@ def _update_root_readme(counts: dict[str, tuple[int, int]]) -> bool:
     table_body = "\n".join(rows) + "\n"
 
     text = re.sub(
-        r"(### All commands\n\n\| Command \| Plugin \| Description \|\n\| --- \| --- \| --- \|\n)"
+        r"(### 全部命令\n\n\| 命令 \| 插件 \| 说明 \|\n\| --- \| --- \| --- \|\n)"
         r".*?"
         r"(?=\n## )",
         lambda m: m.group(1) + table_body,

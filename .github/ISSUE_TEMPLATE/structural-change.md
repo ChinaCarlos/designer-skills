@@ -1,19 +1,19 @@
 ---
-name: Structural change
-about: New plugin, directory reorganisation, schema change, or other larger change
+name: 结构性改动提案
+about: 新插件、目录调整、数据结构变更或其他较大改动
 labels: discussion
 ---
 
-## What do you want to change?
+## 希望修改什么？
 
-## Why?
+## 修改原因
 
-<!-- What problem does the current structure cause? -->
+<!-- 当前结构造成了什么问题？ -->
 
-## Proposed approach
+## 建议方案
 
-<!-- Rough sketch is fine — we'll refine it together before any PR lands. -->
+<!-- 可以先给出大致思路，在提交 PR 前一起细化。 -->
 
-## What would break or need updating?
+## 影响范围
 
-<!-- Other files, the build script, the marketplace manifest, docs, etc. -->
+<!-- 哪些文件、构建脚本、技能市场配置或文档需要同步更新？ -->
