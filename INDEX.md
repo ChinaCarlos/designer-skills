@@ -1,6 +1,6 @@
 # 技能索引
 
-共 **111 个技能**，按实际工作场景组织，方便选择。
+共 **112 个技能**，按实际工作场景组织，方便选择。
 
 知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
@@ -24,6 +24,9 @@ Use the form-design skill.
 
 **已有研究资料，但尚未提炼结论。**
 单场访谈用 `summarize-interview`；多场研究用 `affinity-diagram`；分析深层动机用 `jobs-to-be-done`。
+
+**在 Figma 里画原型，需要看清每个按钮点完去哪。**
+用 `figma-flow-annotations` 随稿绘制跳转、弹窗和返回箭头。梳理业务分支时可先用 `user-flow-diagram`。[功能需求与春节 H5 示例](./docs/requirements/figma-flow-annotations.md)
 
 **页面看着不对，却说不清原因。**
 使用 `/visual-critique:critique-screen`，根据截图获得按优先级排列的修改清单。功能正常但缺少情感温度时，使用 `interfaces-that-feel`。
@@ -187,7 +190,7 @@ Use the form-design skill.
 | 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
 | 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### 验证 (17)
+### 验证 (18)
 
 通过用户测试、启发式评估和视觉评审检查设计效果。
 
@@ -204,6 +207,7 @@ Use the form-design skill.
 | 页面信息过载，难以理解 | `critique-information-density` | visual-critique |
 | 需要检查页面字体排版 | `critique-typography` | visual-critique |
 | 用户注意力落在了错误位置 | `critique-visual-hierarchy` | visual-critique |
+| 绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转 | `figma-flow-annotations` | prototyping-testing |
 | 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
 | 团队只有一个方向，正准备直接细化 | `parallel-concepts` | prototyping-testing |
 | 即将制作原型 | `prototype-strategy` | prototyping-testing |

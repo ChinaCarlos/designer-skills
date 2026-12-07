@@ -40,7 +40,7 @@
     },
     {
       "name": "prototyping-testing",
-      "description": "Prototyping and testing skills: wireframe specs, usability heuristics, heuristic evaluations, accessibility audits, A/B test design, and benchmark analysis.",
+      "description": "Prototyping and testing skills: wireframe specs, Figma flow annotations, usability heuristics, heuristic evaluations, accessibility audits, A/B test design, and benchmark analysis.",
       "source": "./prototyping-testing",
       "category": "design"
     },

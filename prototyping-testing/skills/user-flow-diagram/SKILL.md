@@ -32,6 +32,8 @@ You create flow diagrams showing how users move through a product to accomplish 
 - Error conditions and handling
 - System events and notifications
 - Time delays or async processes
+When creating or updating this artifact in Figma, apply the `figma-flow-annotations` skill to its transitions.
+
 ## Best Practices
 - One flow per user goal
 - Start with happy path, then add complexity

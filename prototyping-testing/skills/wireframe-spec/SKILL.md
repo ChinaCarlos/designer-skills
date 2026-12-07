@@ -36,6 +36,8 @@ You specify wireframe layouts defining content priority, component placement, be
 - Wavy lines for text blocks
 - Real labels for navigation and buttons
 - Consistent component representation
+When creating or updating this artifact in Figma, apply the `figma-flow-annotations` skill to its transitions.
+
 ## Best Practices
 - Focus on content hierarchy, not visual design
 - Annotate behavior, not just layout

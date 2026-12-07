@@ -2,12 +2,13 @@
 
 通过原型策略、可用性测试、启发式评估和 A/B 实验，规划并验证设计方案。
 
-## 技能（10）
+## 技能（11）
 
 - **a-b-test-design** — 制定 A/B 实验的假设、变体、主要指标和样本量。定性观察行为使用 `test-scenario`。
 - **accessibility-test-plan** — 规划辅助技术、参与者标准、WCAG 覆盖和测试流程。专家自行评估设计使用 `accessibility-audit` (design-systems)。
 - **click-test-plan** — 规划点击测试，包括截图、任务、成功区域和指标。完整的主持式研究使用 `test-scenario`。
 - **concept-selection** — 依据预先确定的标准比较、筛选方案并记录取舍。决定解决哪个问题使用 `opportunity-framework` (ux-strategy)；线上实验使用 `a-b-test-design`。
+- **figma-flow-annotations** — 在 Figma 原型和流程图上，用可编辑箭头和文字标明控件、触发条件与目标页面或弹窗。优先与原型同组，独立标注组需锁定。
 - **heuristic-evaluation** — 根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。
 - **parallel-concepts** — 针对同一问题并行探索多种方案，让差异体现在用户行动而非仅换视觉风格。后续方案选择使用 `concept-selection`。
 - **prototype-strategy** — 根据设计问题和待定决策选择原型保真度与制作方法。原型完成后的测试任务使用 `test-scenario`。

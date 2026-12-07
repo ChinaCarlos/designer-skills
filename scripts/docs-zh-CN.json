@@ -306,6 +306,10 @@
       "description": "依据预先确定的标准比较、筛选方案并记录取舍。决定解决哪个问题使用 `opportunity-framework` (ux-strategy)；线上实验使用 `a-b-test-design`。",
       "situation": "需要在同一问题的多个方案中做选择"
     },
+    "prototyping-testing/figma-flow-annotations": {
+      "description": "在 Figma 原型和流程图上，用可编辑箭头和文字标明控件、触发条件与目标页面或弹窗。优先与原型同组，独立标注组需锁定。",
+      "situation": "绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转"
+    },
     "prototyping-testing/heuristic-evaluation": {
       "description": "根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。",
       "situation": "需要专家依据通用原则评估界面"

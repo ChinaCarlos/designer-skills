@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Plan and execute design validation through prototyping strategies, usability testing, heuristic evaluation, and A/B experiments.",
   "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
-  "keywords": ["prototyping", "usability-testing", "heuristic-evaluation", "a-b-testing", "wireframes"],
+  "keywords": ["prototyping", "usability-testing", "heuristic-evaluation", "a-b-testing", "wireframes", "figma-flow-annotations"],
   "homepage": "https://github.com/ChinaCarlos/designer-skills",
   "license": "MIT"
 }
