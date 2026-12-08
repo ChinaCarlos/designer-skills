@@ -49,6 +49,10 @@ When UI UX Pro Max is available, read its body and use its actual design data to
 For visual generation, read [references/visual-quality.md](references/visual-quality.md) when defining the visual contract and reviewing the first rendered screen.
 
 Keep structural planning internal or brief unless a separate wireframe deliverable was requested. `wireframe-spec` conventions apply to the wireframe stage only; do not carry its gray-only or placeholder rules into visual output. Verify the rendered result against the selected profile, inspect text clipping and icon legibility, and check transitions separately from screen appearance. With planning-only access, deliver the contract and transition plan without claiming rendered verification.
+## Validate the rendering contract
+
+Before canvas writes in either fidelity, read [references/rendering-contract.md](references/rendering-contract.md). Use the active tool's schema for color/alpha formats, IDs and byte limits; a visual specification is not automatically a valid tool payload. Preserve intended transparency, correct all reported invalid fields, and verify actual output after retries.
+
 ## Best Practices
 - Match fidelity to the question, not the deadline
 - Prototype the riskiest assumption first
