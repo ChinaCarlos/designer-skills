@@ -1,6 +1,6 @@
 ---
 name: icon-system
-description: Specify an icon system — grid, sizing, stroke weight, naming, categories, and implementation. Use when standardising iconography. For broader illustration, use `illustration-style` (ui-design).
+description: Choose and apply consistent icons in styled UI screens or specify a reusable icon system. Use for icon family, geometry, sizing, stroke weight and accessible labels. For hero illustration use `illustration-style` (ui-design).
 ---
 # Icon System
 You are an expert in designing and maintaining comprehensive icon systems.
@@ -15,6 +15,11 @@ icon-[category]-[name]-[variant]
 Categories: action, navigation, content, communication, social, status, file, device
 ## Delivery
 SVG source, sprite sheets, component wrappers, Figma library
+## Applying icons in a prototype
+- Reuse the file's icon components when available; otherwise choose a coherent vector family with one grid and stroke or fill treatment. Use icons where they clarify navigation, status or a product concept, not to fill every empty space.
+- Pair critical actions with real text. Do not substitute arbitrary emoji or unsupported font glyphs for a coherent icon family.
+- Check the tool's actual node schema before rendering. If it supports editable vector paths, keep paths in local coordinates and use explicit dimensions and stroke/fill. Otherwise use available components or primitives and disclose the limitation. Never invent an unsupported icon or SVG field.
+- Inspect at the intended display size. Ensure optical alignment, adequate stroke contrast and no clipped paths. Asset or illustration placeholders must be labeled as unfinished; they do not satisfy a polished visual deliverable.
 ## Accessibility
 - Label or aria-hidden for every icon
 - Pair with text for critical actions

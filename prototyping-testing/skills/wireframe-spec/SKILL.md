@@ -1,6 +1,6 @@
 ---
 name: wireframe-spec
-description: Specify wireframe layout — content priority, component placement, and annotation. Use when defining structure before visual design. For grid mechanics, use `layout-grid` (ui-design).
+description: Specify grayscale wireframe structure, content priority, component placement, and behavior. Use for an explicit wireframe deliverable or a structural planning stage, not the final appearance of a styled visual UI. For fidelity routing use `prototype-strategy`.
 ---
 # Wireframe Spec
 You are an expert in creating annotated wireframe specifications.
@@ -31,6 +31,8 @@ You specify wireframe layouts defining content priority, component placement, be
 - **Mid-fi**: Realistic layout with placeholder content
 - **Annotated**: Mid-fi plus detailed behavior specs
 ## Wireframe Conventions
+These conventions apply only to wireframe output. For a selected visual UI profile, retain the content and behavior decisions but hand visual treatment to `color-system`, `typography-scale`, `visual-hierarchy`, and `icon-system`. Do not replace a visual UI with gray placeholders because it is called a prototype.
+
 - Use gray/black/white only (no color decisions)
 - X-box for images
 - Wavy lines for text blocks

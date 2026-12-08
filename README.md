@@ -86,7 +86,7 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 | ux-strategy | 12 | 3 | 竞品分析、设计原则、体验地图、信息架构、内容策略和服务蓝图。 |
 | ui-design | 19 | 5 | 布局网格、色彩、字体排版、响应式、数据可视化、视觉感知原则和平台规范。 |
 | interaction-design | 22 | 5 | 微动效、状态机、手势、反馈、认知规律、表单、新手引导、导航、搜索和对话体验。 |
-| prototyping-testing | 11 | 5 | 原型策略、[Figma 交互流转标注](./docs/requirements/figma-flow-annotations.md)、可用性测试、启发式评估和 A/B 实验。 |
+| prototyping-testing | 11 | 5 | [原型保真度与技能编排](./docs/requirements/prototype-fidelity.md)、[Figma 交互流转标注](./docs/requirements/figma-flow-annotations.md)、可用性测试、启发式评估和 A/B 实验。 |
 | design-ops | 9 | 3 | 设计评审、交付规格、冲刺计划、团队流程、设计债务和成果汇报。 |
 | designer-toolkit | 7 | 4 | 设计依据、演示汇报、案例、界面文案、设计系统推广和设计协商。 |
 | visual-critique | 7 | 2 | 视觉层级、品牌一致性、构图、字体排版、色彩、操作暗示和信息密度评审。 |

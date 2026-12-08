@@ -26,6 +26,9 @@ You create flow diagrams showing how users move through a product to accomplish 
 5. Map error paths and recovery
 6. Mark exit points
 7. Note system actions happening in background
+8. Build a transition inventory: source screen/control, trigger, condition, destination and return state. Use it to check coverage independently of how many arrows are drawn.
+9. Arrange the primary path in reading order; place success, error and overlay branches in separate nearby rows or columns. Reserve gutters before drawing connectors. A fixed grid filled in creation order often creates unnecessary crossings.
+10. Show close/back/retry loops with paired, clearly labeled references when long return arrows would obscure the main path. Both ends must identify the same transition and destination; retain each distinct branch in the inventory. Split a dense flow into linked subflows instead of hiding errors or shrinking labels.
 ## Flow Annotations
 - Screen names and key content
 - Decision criteria at each branch
