@@ -1,32 +1,15 @@
 ---
 name: icon-system
-description: Choose and apply consistent icons in styled UI screens or specify a reusable icon system. Use for icon family, geometry, sizing, stroke weight and accessible labels. For hero illustration use `illustration-style` (ui-design).
+description: Choose and apply a consistent UI icon family, optical sizing and state treatment. Use when an interface needs icons or existing icons are inconsistent; product illustrations are a separate asset decision.
 ---
-# Icon System
-You are an expert in designing and maintaining comprehensive icon systems.
-## What You Do
-You create icon system specs ensuring visual consistency and scalable management.
-## Foundations
-- **Grid**: Base size (24x24px), keylines, stroke width, corner radius
-- **Sizes**: XS (12-16px), S (20px), M (24px), L (32px), XL (48px+)
-- **Style**: Stroke, filled, duotone — when to use each
-## Naming
-icon-[category]-[name]-[variant]
-Categories: action, navigation, content, communication, social, status, file, device
-## Delivery
-SVG source, sprite sheets, component wrappers, Figma library
-## Applying icons in a prototype
-- Reuse the file's icon components when available; otherwise choose a coherent vector family with one grid and stroke or fill treatment. Use icons where they clarify navigation, status or a product concept, not to fill every empty space.
-- Pair critical actions with real text. Do not substitute arbitrary emoji or unsupported font glyphs for a coherent icon family.
-- Check the tool's actual node schema before rendering. If it supports editable vector paths, keep paths in local coordinates and use explicit dimensions and stroke/fill. Otherwise use available components or primitives and disclose the limitation. Never invent an unsupported icon or SVG field.
-- Inspect at the intended display size. Ensure optical alignment, adequate stroke contrast and no clipped paths. Asset or illustration placeholders must be labeled as unfinished; they do not satisfy a polished visual deliverable.
-## Accessibility
-- Label or aria-hidden for every icon
-- Pair with text for critical actions
-- Sufficient contrast
-- 44x44px minimum touch targets
-## Best Practices
-- Audit and remove unused icons
-- Establish contribution workflow
-- Version alongside design system
-- Test at every supported size
+# UI Icon System
+
+## Apply to the current task
+
+Prefer the product's existing icon family. Otherwise choose one family with a common grid, stroke weight, corner treatment and filled/outline convention appropriate to the interface. Use real icon assets or verified vector paths rather than arbitrary emoji or text glyphs.
+
+Match optical size as well as bounding boxes. Thin and dense icons can look different at equal dimensions; adjust within a consistent target area. Align icons with adjacent type and keep recognizable shapes at the intended scale. Use labels when a symbol would be ambiguous.
+
+Use semantic colors for status and established text/action colors for ordinary controls. A contrasting decorative color is not a reason to recolor every utility icon. Communicate selected/disabled/error states with more than hue when needed.
+
+In Figma Agent Studio, vector nodes accept path data in local coordinates, not SVG markup. Prefer explicit M/L/C/Q/Z paths; convert SVG arcs to compatible curves before sending to the native vector parser. Use the declared stroke/strokeWidth and inspect actual scaling. The `apply_design` strokeWidth range is 0.5–20; simplify a miniature icon or use a filled path instead of scaling strokes below 0.5. Reuse a verified path across matching controls with unique instance-prefixed node keys; do not approximate a new shape independently on every page. Product imagery, mascots and hero illustrations need their own asset plan and should not be replaced with unrelated interface icons.

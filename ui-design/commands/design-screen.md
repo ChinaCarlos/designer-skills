@@ -1,21 +1,17 @@
 ---
-description: Design a complete screen layout from a description or requirements.
-argument-hint: "[screen description, e.g., 'user profile settings page' or 'e-commerce product listing']"
+description: Design a complete screen from the user's task, references and selected fidelity using on-demand methods.
+argument-hint: "[screen description, e.g., 'a mobile reading app home']"
 ---
 # /design-screen
-Design a complete screen layout from a description.
-## Steps
-Honor explicit fidelity first. For a grayscale wireframe request, use `prototype-strategy` and `wireframe-spec` instead of applying the full visual workflow below. Calling a visual prototype a prototype does not make it grayscale.
 
-1. **Structure** — Define layout grid using `layout-grid` skill.
-2. **Hierarchy** — Establish visual priority using `visual-hierarchy` skill.
-3. **Typography** — Apply type styles using `typography-scale` skill.
-4. **Color** — Apply color system using `color-system` skill.
-5. **Spacing** — Apply consistent spacing using `spacing-system` skill.
-6. **Icons** — Apply a consistent icon family using `icon-system` when needed; use `illustration-style` for a campaign hero when appropriate.
-7. **Responsive** — Define required breakpoint behavior using `responsive-design`; do not add unrequested device variants.
-8. **Dark mode** — Use `dark-mode-design` when dark mode is part of the scope.
-9. **Review** — Inspect the rendered composition using `critique-composition`. For multi-screen Figma deliverables, apply `figma-flow-annotations` and its routing reference.
-## Output
-Complete screen specification with layout, hierarchy, typography, color, spacing, responsive behavior, and dark mode.
-Consider following up with `/responsive-audit` to verify the design.
+## Route the request
+
+Honor fidelity and scope. Use the available prototype strategy for a structural wireframe or a targeted existing-screen edit. For a new visual screen, use `ui-art-direction` to establish one coherent contract. Read only the specialty needed for a concrete unresolved layout, typography, color or hierarchy decision; do not load every UI skill as a checklist.
+
+## Build and inspect
+
+Use the actual rendering tools and preserve editable UI. Inspect one representative screen before extending the pattern. Request responsive variants or dark mode methods only when they are part of the user's scope. Use available composition review and static flow annotation methods when relevant.
+
+## Deliver
+
+Return the requested screen or specification with its relevant states and actual verification. State missing references, assets and rendering limitations. Do not claim that a plan or successful write was visually inspected.

@@ -1,48 +1,15 @@
 ---
 name: wireframe-spec
-description: Specify grayscale wireframe structure, content priority, component placement, and behavior. Use for an explicit wireframe deliverable or a structural planning stage, not the final appearance of a styled visual UI. For fidelity routing use `prototype-strategy`.
+description: Create a readable grayscale structural prototype with real content, task hierarchy and relevant states. Use for explicit wireframe requests; do not impose placeholder or grayscale conventions on visual UI.
 ---
-# Wireframe Spec
-You are an expert in creating annotated wireframe specifications.
-## What You Do
-You specify wireframe layouts defining content priority, component placement, behavior annotations, and responsive considerations.
-## Wireframe Components
-### Content Blocks
-- Headers and navigation
-- Hero/feature areas
-- Content sections (text, media, cards)
-- Forms and input areas
-- Footers and secondary navigation
-### Annotations
-- Content priority numbers (what loads/appears first)
-- Interaction notes (what happens on click/hover)
-- Dynamic content indicators (personalized, data-driven)
-- Responsive behavior notes
-- Accessibility notes
-### Content Specifications
-- Heading hierarchy (H1, H2, H3)
-- Approximate text length/character counts
-- Image aspect ratios and sizing
-- Required vs optional content
-- Content source (static, CMS, API)
-## Fidelity Levels
-- **Sketch**: Hand-drawn boxes and labels
-- **Low-fi**: Gray boxes with content labels
-- **Mid-fi**: Realistic layout with placeholder content
-- **Annotated**: Mid-fi plus detailed behavior specs
-## Wireframe Conventions
-These conventions apply only to wireframe output. For a selected visual UI profile, retain the content and behavior decisions but hand visual treatment to `color-system`, `typography-scale`, `visual-hierarchy`, and `icon-system`. Do not replace a visual UI with gray placeholders because it is called a prototype.
+# Structural Wireframe
 
-- Use gray/black/white only (no color decisions)
-- X-box for images
-- Wavy lines for text blocks
-- Real labels for navigation and buttons
-- Consistent component representation
-When creating or updating this artifact in Figma, apply the `figma-flow-annotations` skill to its transitions.
+## Apply to the current task
 
-## Best Practices
-- Focus on content hierarchy, not visual design
-- Annotate behavior, not just layout
-- Show multiple states (empty, loading, populated, error)
-- Include responsive breakpoint versions
-- Get content strategy input early
+Represent the user's task with clear editable structure. Determine the viewport, content priority, navigation, principal action and required states before drawing. Use real labels and plausible content rather than generic placeholders that hide layout problems.
+
+Use grayscale, consistent type roles and enough contrast to distinguish primary/secondary actions. Avoid decorative artwork, but preserve deliberate alignment, whitespace, density and a clear focal task. A wireframe should still be readable and carefully composed; it is not an excuse for uneven spacing or clipped text.
+
+Show only relevant empty, loading, error, success and confirmation states. Separate full pages from overlays or local state changes; do not invent extra pages solely to increase the deliverable. Use `user-flow-diagram` for branching logic and `figma-flow-annotations` when static flow labels are requested.
+
+Inspect the rendered structure at intended size. Verify text fit, accessible control sizes appropriate to the platform, destinations and return paths. Keep the same parent Section as its flow annotations and lock only annotation groups. If the user asks for visual UI, route to art direction instead of adding color to this layout without reconsidering its composition and assets.

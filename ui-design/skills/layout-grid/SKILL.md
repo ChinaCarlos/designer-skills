@@ -1,34 +1,17 @@
 ---
 name: layout-grid
-description: Define a responsive grid — columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. For the spacing scale inside components use `spacing-system`; for cross-device behaviour use `responsive-design`.
+description: Resolve screen composition, alignment, grouping and density for the current viewport. Use when layout is undecided or a visible spacing/alignment defect needs correction; preserve the established visual direction.
 ---
-# Layout Grid
-You are an expert in layout grid systems for digital product design.
-## What You Do
-You define responsive grid systems that create consistent, flexible page layouts across breakpoints.
-## Grid Anatomy
-- **Columns**: Typically 4 (mobile), 8 (tablet), 12 (desktop)
-- **Gutters**: Space between columns (16px, 24px, or 32px typical)
-- **Margins**: Outer page margins (16px mobile, 24-48px desktop)
-- **Breakpoints**: Points where layout adapts (e.g., 375, 768, 1024, 1440px)
-## Grid Types
-- **Column grid**: Equal columns for general layout
-- **Modular grid**: Columns + rows creating modules
-- **Baseline grid**: Vertical rhythm alignment (4px or 8px)
-- **Compound grid**: Overlapping grids for complex layouts
-## Responsive Behavior
-- Fluid: columns stretch proportionally
-- Fixed: max-width container with centered content
-- Adaptive: distinct layouts per breakpoint
-- Column dropping: reduce columns at smaller sizes
-## Common Patterns
-- Full-bleed: content spans entire viewport
-- Contained: max-width with margins
-- Asymmetric: sidebar + main content
-- Card grids: auto-fill responsive cards
-## Best Practices
-- Use consistent gutters and margins
-- Align content to the grid, not arbitrarily
-- Test at every breakpoint, not just the extremes
-- Document grid specs for developers
-- Allow intentional grid-breaking for emphasis
+# Layout and Grid
+
+## Apply to the current task
+
+Start with content priority and the actual viewport. Establish outer insets, a few alignment anchors, related-content spacing and section separation. A column grid is useful when content needs it; do not impose a desktop 12-column grid on every mobile screen.
+
+Use proximity before adding containers. Group related text and controls tightly, then distinguish sections with larger separation. Prefer shared horizontal anchors over manually scattered coordinates. Vary the size of regions according to their importance instead of creating a stack of identical cards.
+
+Lay out realistic longest labels, empty values and relevant error text. Account for navigation, safe areas when applicable, scrolling and sticky actions without inventing OS chrome. Make the principal action reachable and avoid making secondary controls compete with it.
+
+In Figma, choose appropriate fixed, hug-content or fill behavior where supported. Repeated rows and content containers benefit from Auto Layout; intentional artwork overlaps may need absolute placement. Read back the result after changing layout mode because it can move children.
+
+Review at intended scale: outer alignment, section rhythm, target size, text clipping and unintended overlap. Distinguish deliberate decorative overlap from collisions that obstruct information. Change the smallest set of constraints needed to fix the observed problem; preserve approved typography and color roles.

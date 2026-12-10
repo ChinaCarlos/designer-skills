@@ -1,6 +1,6 @@
 # 技能索引
 
-共 **112 个技能**，按实际工作场景组织，方便选择。
+共 **115 个技能**，按实际工作场景组织，方便选择。
 
 知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
@@ -124,7 +124,7 @@ Use the form-design skill.
 | 体验涉及员工协作或后台运营 | `service-blueprint` | ux-strategy |
 | 需要协调不同相关方的目标 | `stakeholder-alignment` | ux-strategy |
 
-### 设计 (41)
+### 设计 (42)
 
 设计布局、交互、动效和文案。
 
@@ -168,6 +168,7 @@ Use the form-design skill.
 | 组件有多个相互关联且需穷尽的状态 | `state-machine` | interaction-design |
 | 需要决定由系统还是用户承担复杂性 | `teslers-law` | interaction-design |
 | 需要建立字体层级体系 | `typography-scale` | ui-design |
+| 新界面缺少统一视觉方向，或明确要求重新设计 | `ui-art-direction` | ui-design |
 | 需要组织新页面的视觉优先级 | `visual-hierarchy` | ui-design |
 | 需要突出一个主要操作 | `von-restorff-effect` | ui-design |
 | 需要设计进度、草稿保存或回访提示 | `zeigarnik-effect` | interaction-design |
@@ -190,7 +191,7 @@ Use the form-design skill.
 | 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
 | 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### 验证 (18)
+### 验证 (20)
 
 通过用户测试、启发式评估和视觉评审检查设计效果。
 
@@ -207,10 +208,12 @@ Use the form-design skill.
 | 页面信息过载，难以理解 | `critique-information-density` | visual-critique |
 | 需要检查页面字体排版 | `critique-typography` | visual-critique |
 | 用户注意力落在了错误位置 | `critique-visual-hierarchy` | visual-critique |
+| 已有 APP 规范或参考设计稿，需要用于后续设计 | `design-reference-intake` | prototyping-testing |
 | 绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转 | `figma-flow-annotations` | prototyping-testing |
+| 将已确定的设计方案绘制或精修到 Figma | `figma-native-ui` | prototyping-testing |
 | 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
 | 团队只有一个方向，正准备直接细化 | `parallel-concepts` | prototyping-testing |
-| 即将制作原型 | `prototype-strategy` | prototyping-testing |
+| 需要选择新建、局部修改、纯原型或彩色 UI 的工作流程 | `prototype-strategy` | prototyping-testing |
 | 已有研究计划，需要编写具体测试任务 | `test-scenario` | prototyping-testing |
 | 需要绘制页面级路径和分支 | `user-flow-diagram` | prototyping-testing |
 | 需要在视觉细化前明确页面结构 | `wireframe-spec` | prototyping-testing |

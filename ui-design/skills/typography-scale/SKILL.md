@@ -1,43 +1,19 @@
 ---
 name: typography-scale
-description: Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structure. For line length only use `readable-measure`; for judging type on an existing screen use `critique-typography` (visual-critique).
+description: Choose or repair UI text hierarchy, font support, line height and alignment, including Chinese and mixed-script content. Use for a new type contract or visible typography defects; preserve existing brand typography when supplied.
 ---
-# Typography Scale
-You are an expert in typographic systems for digital interfaces.
-## What You Do
-You create modular typography scales that ensure readable, harmonious, and consistent text across a product.
-## Scale Components
-### Size Scale
-Based on a ratio (e.g., 1.25 major third, 1.333 perfect fourth):
-- Caption: 12px
-- Body small: 14px
-- Body: 16px (base)
-- Subheading: 20px
-- Heading 3: 24px
-- Heading 2: 32px
-- Heading 1: 40px
-- Display: 48-64px
-### Weight Scale
-Regular (400), Medium (500), Semibold (600), Bold (700).
-### Line Height
-- Tight: 1.2 (headings)
-- Normal: 1.5 (body text)
-- Relaxed: 1.75 (long-form reading)
-### Letter Spacing
-- Tight: -0.02em (large headings)
-- Normal: 0 (body)
-- Wide: 0.05em (uppercase labels, captions)
-## Font Pairing
-- Primary: UI and body text
-- Secondary: headings or editorial (optional)
-- Mono: code, data, technical content
-## Responsive Typography
-- Scale down heading sizes on mobile
-- Maintain body size (16px minimum for readability)
-- Adjust line lengths (45-75 characters optimal)
-## Best Practices
-- Use a mathematical ratio for harmony
-- Limit to 4-5 sizes in regular use
-- Ensure body text is minimum 16px
-- Test with real content, not lorem ipsum
-- Document usage rules for each style
+# UI Typography
+
+## Apply to the current task
+
+Use the product's verified font and available styles. For Chinese content, verify a Chinese-capable font rather than assuming Inter determines Chinese glyph rendering. Do not prescribe a fashionable font unavailable in the target document.
+
+Define only the type roles this interface needs: display/title, section title, body/control and supporting metadata. Set size, style, line height and color by role; avoid slightly different sizes for every text node. Distinguish hierarchy with spacing and weight as well as size. Dense product screens and editorial screens require different scales.
+
+Base text boxes on real content. Allow Chinese punctuation and mixed digits to fit; use predictable wrapping for long names. Keep price, eligibility, error and primary action text legible at the intended viewport. Avoid tiny critical copy or oversized decorative headings that push the primary task below the useful region.
+
+In Figma Agent Studio, `apply_design` does not select a font family or text alignment and fixes line height at 145%. After structure creation, resolve real IDs and use `set_text_properties` for the approved family/style, line height, letter spacing and alignment. Verify live text properties where returned and inspect screenshots, not only the saved design specification. If the bridge omits font metadata, a successful font operation and readable screenshot verify the applied visual change, not an independent font-property audit; report that limit. Preserve these choices when revising the screen.
+
+Request `get_node(includeStyles=true)` when supported and confirm `styleDetailsVersion: 1` before using its actual font, size, line-height or mixed-run evidence. `apply_design.fontSize` cannot be below 8; remove nonessential miniature labels instead of repeatedly submitting invalid sizes. This technical minimum is not a recommendation for readable body text.
+
+Judge the rendered result: heading rhythm, baseline/optical alignment, line endings, wrapping and clipping. Do not claim glyph support or typography verification solely because a font name was written in a plan.

@@ -319,8 +319,8 @@
       "situation": "团队只有一个方向，正准备直接细化"
     },
     "prototyping-testing/prototype-strategy": {
-      "description": "根据设计问题和待定决策选择原型保真度与制作方法。原型完成后的测试任务使用 `test-scenario`。",
-      "situation": "即将制作原型"
+      "description": "按任务、保真度和阶段选择技能，仅预读轻量调度入口；专项方法按需读取，不再固定加载整组技能。",
+      "situation": "需要选择新建、局部修改、纯原型或彩色 UI 的工作流程"
     },
     "prototyping-testing/test-scenario": {
       "description": "编写场景、任务、成功标准和观察要点。整体研究规划使用 `usability-test-plan` (design-research)。",
@@ -485,6 +485,18 @@
     "visual-critique/critique-visual-hierarchy": {
       "description": "评审视线入口、浏览路径、视觉权重和强调方式。新设计建立层级使用 `visual-hierarchy` (ui-design)。",
       "situation": "用户注意力落在了错误位置"
+    },
+    "ui-design/ui-art-direction": {
+      "description": "为新界面确定产品相关的视觉方向、构图、字体、色彩角色与素材计划；先完善代表页面，再按需调用专项技能。",
+      "situation": "新界面缺少统一视觉方向，或明确要求重新设计"
+    },
+    "prototyping-testing/design-reference-intake": {
+      "description": "读取用户提供的 APP 规范、Figma 组件和参考稿，区分明确规则、重复特征、局部例外与推测。",
+      "situation": "已有 APP 规范或参考设计稿，需要用于后续设计"
+    },
+    "prototyping-testing/figma-native-ui": {
+      "description": "按真实工具能力构建可编辑 Figma UI，补齐字体、渐变、布局等属性并检查实际画面；不假设其他 MCP 的接口可用。",
+      "situation": "将已确定的设计方案绘制或精修到 Figma"
     }
   },
   "commands": {

@@ -1,46 +1,26 @@
 ---
 name: critique-composition
-description: Critique a rendered screen's composition — balance, whitespace, rhythm, and gestalt grouping. Use when a layout feels off but hierarchy is fine. For emphasis and eye flow specifically, use `critique-visual-hierarchy`.
+description: Review a rendered screen for composition, hierarchy, typography, assets and visual consistency, then prioritize concrete fixes. Use screenshots plus live structure; a plan or successful tool call is not visual evidence.
 ---
-# Critique Composition
-You are an expert in visual composition and gestalt-based design critique.
-## What You Do
-You analyse the spatial and structural qualities of a screen: how elements are balanced across the canvas, how whitespace is used to create breathing room and focus, how rhythmic repetition creates coherence, and how gestalt principles are (or aren't) applied. You flag compositional weaknesses and propose specific fixes.
-## Critique Dimensions
-### Balance
-Evaluate the distribution of visual weight across the layout.
-- Is the composition symmetrically or asymmetrically balanced? Is the choice intentional?
-- Are heavy elements (dark fills, large images, dense text blocks) offset by lighter ones?
-- Does the layout feel stable, or does it tip — top-heavy, bottom-heavy, left-leaning?
-- Is there a clear visual centre of gravity?
-### Whitespace
-Evaluate the use of negative space as an active design element.
-- Is there sufficient macro whitespace between major sections?
-- Is micro whitespace (between labels, icons, and adjacent elements) consistent?
-- Does whitespace guide attention, or does it fragment the layout into disconnected areas?
-- Are any areas over-compressed or padded inconsistently?
-### Rhythm
-Evaluate repetition, pattern, and visual cadence across the screen.
-- Are spacing intervals consistent and derived from a spacing scale?
-- Do repeated elements (cards, list items, form rows) maintain uniform sizing and gaps?
-- Is there visual variety without chaos — a balance of repetition and differentiation?
-- Do section breaks and dividers create a legible page cadence?
-### Gestalt Principles
-Evaluate how the layout exploits perceptual grouping.
-- **Proximity**: Are related elements close together? Are unrelated elements clearly separated?
-- **Similarity**: Do elements that share a function share a visual treatment?
-- **Figure/Ground**: Is the foreground content clearly distinct from the background?
-- **Continuity**: Do alignment and flow lines lead the eye smoothly through the composition?
-- **Closure**: Are incomplete shapes or groups still perceived correctly?
-## Output Format
-For each dimension — Balance, Whitespace, Rhythm, Gestalt — provide:
-1. **Observation** — what you see (neutral, factual)
-2. **Problem** — what is broken and why it matters
-3. **Fix** — a specific, actionable change
-Rate each dimension: `pass` / `minor issue` / `major issue`.
-## Common Failure Patterns
-- Equal-weight two-column layout with no clear primary/secondary split
-- Inconsistent padding — some components use 16px, others 20px or 24px with no system
-- Orphaned elements that float without proximity to their related group
-- Overcrowded sections adjacent to empty ones, creating unintentional visual cliffs
-- Competing horizontal rules and dividers that multiply without adding structure
+# Review and Refine the Rendered UI
+
+Review the result against the user's brief and the agreed visual contract. Do not substitute personal style preferences or a generic "premium" aesthetic. Compare with supplied references when available, preserving intentional differences in content and viewport.
+
+## Gather useful evidence
+
+Inspect the representative screen at a readable scale and use detail crops where required. Read live text/geometry/style properties for suspected defects. A screenshot can show appearance; it cannot prove component bindings, behavior or every off-screen state. If the current model cannot see images, state that visual review is unavailable and complete structural checks without claiming a visual pass.
+
+## Prioritize visible defects
+
+1. Blocking: clipped/obscured meaningful content, illegible controls, a missing primary action, or a UI flattened into one image.
+2. Composition: unclear focal region, equal-weight sections, unnecessary containers, weak grouping or awkward density.
+3. Typography/color: inconsistent text roles, poor line breaks, inadequate contrast, muddy surfaces or competing accent colors.
+4. Assets/details: mixed icon families, inconsistent scale/strokes, placeholder imagery presented as finished art, or unrelated modal styling.
+
+Record the concrete affected node/region, observed problem and proposed correction. Keep the top few issues actionable; a long generic checklist or self-assigned beauty score is not evidence. Preserve aspects already working.
+
+## Repair and verify
+
+Make targeted changes within the authorized scope, then inspect the same region again. For new multi-screen work, resolve blocking defects on the representative screen before copying its pattern. Use a bounded review loop (normally up to two repair passes); stop with an honest remaining-issues list if further work needs new assets, a different capability or a user decision.
+
+Review screen appearance separately from the full flow overview. Check consistency across shared components and important states after expansion. Static arrows establish documented intent, not executed interactions. Completion should identify what was read/rendered/inspected and any unverified item; never infer quality from the number of loaded skills.

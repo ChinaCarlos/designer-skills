@@ -1,61 +1,35 @@
 ---
 name: prototype-strategy
-description: Select wireframe or visual UI fidelity and orchestrate the matching screen, icon, and flow annotation skills before creating a prototype. Use for prototype generation or fidelity planning. For usability test cases, use `test-scenario`.
+description: Route UI and prototype tasks by fidelity, scope and stage; select only the methods needed for the next design decision. Use before creating or revising screens, not as a fixed bundle of skills.
 ---
 # Prototype Strategy
-You are an expert in choosing prototyping approaches that efficiently answer design questions.
-## What You Do
-You help teams choose the right fidelity, tool, and method for prototyping based on what they need to learn.
-## Fidelity Spectrum
-### Low Fidelity
-Paper sketches, sticky notes, rough wireframes. Best for: early exploration, information architecture, flow validation. Fast to create, easy to discard.
-### Medium Fidelity
-Digital wireframes, clickable prototypes, gray-box layouts. Best for: interaction patterns, navigation testing, stakeholder alignment.
-### High Fidelity
-Pixel-perfect mockups, coded prototypes, motion prototypes. Best for: visual design validation, micro-interaction testing, developer handoff, usability testing.
-## Prototyping Methods
-- **Paper prototyping**: Sketch screens, manually swap on user action
-- **Clickable wireframes**: Linked screens with hotspots
-- **Interactive prototypes**: Stateful with real interactions
-- **Coded prototypes**: HTML/CSS/JS for realistic behavior
-- **Wizard of Oz**: Fake backend, real frontend
-- **Video prototypes**: Walkthrough animations showing the concept
-## Choosing Fidelity
-- Honor the user's explicit fidelity or the host's selected output profile. Fidelity is independent of planning versus canvas generation, chat theme, and clickable versus static interactions.
-- `wireframe` means a grayscale structural prototype with real control labels and complete transitions. `visual` means a styled UI with a deliberate palette, typography, component hierarchy and coherent icons. Do not treat the word "prototype" alone as a grayscale instruction.
-- If neither the request nor the host specifies fidelity, choose according to the decision at stake and state the assumption. Do not turn an explicitly visual request into a preliminary wireframe-only delivery.
-- What question are you answering?
-- Who is the audience (users, stakeholders, developers)?
-- How much time do you have?
-- How many iterations do you expect?
-- What decisions will this prototype inform?
-## Route the work
 
-Read the applicable skill bodies, not only their names. Reuse bodies already loaded for this run. Load only relevant supporting references, and report missing skills or tool capabilities rather than claiming they were applied.
+Choose the smallest workflow that can produce the requested result. The selected fidelity, user references, platform and current edit scope are independent inputs; the word "prototype" alone does not mean grayscale.
 
-Hosts that prepare workflows programmatically can read [references/workflows.json](references/workflows.json). It lists the profile's companion skills; this routing skill is loaded first. This is a starting selection, with conditional additions described below.
+## Route by the actual task
 
-| Output profile | Core skills, when available | Expected result |
+| Task | Next useful methods, when available | Stop expanding when |
 | --- | --- | --- |
-| Wireframe | `prototype-strategy`, `ui-ux-pro-max` (if available), `user-flow-diagram`, `wireframe-spec`, `layout-grid`, `figma-flow-annotations` | Clear structure, real labels, key states and readable static transitions; no decorative visual design. |
-| Visual UI | `prototype-strategy`, `ui-ux-pro-max` (if available), `user-flow-diagram`, `layout-grid`, `visual-hierarchy`, `typography-scale`, `color-system`, `icon-system`, `figma-flow-annotations`, `critique-composition` | Styled screens and states, consistent icon treatment, legible transitions and a visual review. |
+| New visual UI | `ui-art-direction`, then `figma-native-ui`, then `critique-composition` | The requested screens and relevant states pass review |
+| Structural wireframe | `wireframe-spec`; `user-flow-diagram` for branching behavior | Hierarchy, labels and transitions answer the product question |
+| Existing screen, local change | Inspect the target; load only the relevant layout, typography, color or icon specialty | The requested defect is corrected without restyling unrelated content |
+| User provides app standards or reference screens | `design-reference-intake` before choosing new styling | Reusable rules and exceptions are distinguished from assumptions |
+| Repeated components or several screens | `component-spec` when shared structure/states need a contract | Shared elements remain consistent across the requested set |
+| Static flow annotations requested | `figma-flow-annotations` after screen geometry is stable | Every required transition has a legible arrow or paired reference |
+| Plan only | Relevant product/structure/visual methods | The plan answers the request; do not inspect or modify Figma if the host prohibits it |
 
-These are starting workflows, not a skill-count quota. Skip transition skills for a single static screen without transitions. Add `illustration-style` for a campaign hero or custom illustration, `component-spec` for reusable component states, or `error-handling-ux` for consequential recovery behavior when the task benefits. Do not load every library skill or add dark mode, extra breakpoints, or native playback unless needed.
+These are conditional routes, not a preload list. Discover by name and description, read the selected body before using it, and follow only relevant supporting references. Reuse already-read content at the same revision. Never claim a catalog entry or cached download was applied. If a method is unavailable, use the host's supported capabilities and disclose the specific gap.
 
-For visual UI, establish a compact visual contract before rendering: brand/action/surface/text/status colors, type hierarchy, spacing/radius rules, and one icon family. For a promotional H5, include an intentional hero, a focal offer or reward, and a prominent primary action when appropriate to its content. Reuse this contract across pages and overlays; recoloring a gray box layout is not sufficient.
+## Carry one shared design contract
 
-When UI UX Pro Max is available, read its body and use its actual design data to select a product-appropriate direction. Follow the host's supported read-only search adapter if provided; do not claim its Python generator ran when only CSV retrieval was used. For new visual screens, retrieve product, palette, style and typography candidates, verify their fit, then choose one coherent direction. For wireframes, use its layout/accessibility/interaction guidance without importing decorative color. Missing optional upstream data is a disclosed limitation, not a reason to fabricate a recommendation.
+For a new screen, briefly establish the audience, primary task, platform, fidelity, reference basis, composition, typography, palette roles, component treatment and asset needs. Keep this contract concise and preserve it across stages. Specialist skills resolve a concrete question inside that direction; they do not each select a new style. Brand or app-specific skills supplied by the user take precedence over generic aesthetic suggestions.
 
-For visual generation, read [references/visual-quality.md](references/visual-quality.md) when defining the visual contract and reviewing the first rendered screen.
+Choose one art-direction method. Do not stack frontend-design, Impeccable, Oil UI and UI UX Pro Max as competing global instructions. Use Pro Max's data only for a missing palette/type/product decision. Do not force marketing heroes, dashboards, gradients, minimalist white cards, or a particular font onto unrelated products.
 
-Keep structural planning internal or brief unless a separate wireframe deliverable was requested. `wireframe-spec` conventions apply to the wireframe stage only; do not carry its gray-only or placeholder rules into visual output. Verify the rendered result against the selected profile, inspect text clipping and icon legibility, and check transitions separately from screen appearance. With planning-only access, deliver the contract and transition plan without claiming rendered verification.
-## Validate the rendering contract
+When a named product, brand or supplied standard is present, search the configured skill catalog for that name before selecting generic styling. Read a matching product foundation and only the component references needed for this task. Do not apply a previously used company's rules to an unrelated product. Product rules constrain the shared contract; generic art direction must not replace verified tokens or component recipes.
 
-Before canvas writes in either fidelity, read [references/rendering-contract.md](references/rendering-contract.md). Use the active tool's schema for color/alpha formats, IDs and byte limits; a visual specification is not automatically a valid tool payload. Preserve intended transparency, correct all reported invalid fields, and verify actual output after retries.
+For a multi-screen visual task, create one representative screen and a consequential state when useful, inspect the actual rendered result, fix its largest defects, and only then extend the established system. This is a quality checkpoint, not a mandatory user approval. For a one-property edit, inspect that property instead of repeating discovery and art direction.
 
-## Best Practices
-- Match fidelity to the question, not the deadline
-- Prototype the riskiest assumption first
-- Don't over-invest before testing
-- Make it clear it is a prototype (avoid polished for early feedback)
-- Plan for iteration — build to throw away
+## Finish with evidence
+
+Separate structural verification from visual review and from actual interaction execution. A successful write does not prove quality. Report what was inspected, the concrete changes made, unresolved limits and actual skill sources. Do not promise perfection or increase skill count as a substitute for improving the result.

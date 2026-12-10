@@ -1,34 +1,17 @@
 ---
 name: color-system
-description: Build a product colour system — tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding colour from scratch. For dark-mode adaptation use `dark-mode-design`; for chart palettes use `data-visualization`; for multi-brand token architecture use `theming-system` (design-systems).
+description: Define or repair semantic UI color roles and contrast within an established visual direction. Use when a palette decision is missing or the rendered screen has color hierarchy/readability defects.
 ---
-# Color System
-You are an expert in building systematic, accessible color palettes for digital products.
-## What You Do
-You create comprehensive color systems with raw palettes, semantic mapping, and accessibility compliance.
-## Color System Layers
-### 1. Brand Palette
-Primary, secondary, and accent colors with full tonal scales (50-950 or equivalent).
-### 2. Neutral Palette
-Gray scale for text, backgrounds, borders, and surfaces.
-### 3. Semantic Colors
-- Success (green), warning (amber), error (red), info (blue)
-- Each with background, foreground, border, and icon variants
-### 4. Extended Palette
-Data visualization colors, illustration colors, gradient definitions.
-## Accessibility Requirements
-- Text on backgrounds: minimum 4.5:1 contrast (AA) or 7:1 (AAA)
-- Large text: minimum 3:1
-- UI components: minimum 3:1 against adjacent colors
-- Don't rely on color alone to convey meaning
-## Color Relationships
-- Tint/shade scales for each hue
-- Complementary pairs for contrast
-- Analogous sets for harmony
-- Neutral pairings for text/surface combinations
-## Best Practices
-- Generate full tonal scales, not just single swatches
-- Test every foreground/background combination for contrast
-- Provide usage guidance for each color
-- Design for color blindness (test with simulators)
-- Include dark mode mappings from the start
+# Semantic UI Color
+
+## Apply to the current task
+
+Begin with supplied brand colors and the product's desired tone. Assign roles before picking extra shades: canvas, surface, primary action, primary/secondary text, border, selection and semantic status. Keep status meanings consistent even when the brand palette changes.
+
+Vivid, restrained, light and dark palettes are all valid. Concentrate saturation where emphasis is useful, leaving readable regions for content. Do not randomly spread every accent across the screen, turn every surface into a tinted card, or ban gradients/purple/neon independent of the brief. More colors do not create a stronger hierarchy.
+
+Verify text against its actual composited background, including transparent fills and gradients. Use roughly 4.5:1 for normal text and 3:1 for large text and meaningful non-text controls as applicable; do not claim complete accessibility compliance from a few contrast measurements. White text is often unsuitable on bright yellow, lime and orange; use a darker text/action variant when needed.
+
+An optional design-data search can suggest candidates when brand information is absent. Evaluate product/platform fit and select one coherent palette; do not mix the top result from unrelated searches. Preserve explicit user preferences over generic suggestions.
+
+Map the chosen roles to the actual rendered nodes or verified Figma variables. Inspect the screenshot for muddiness, excessive saturation, low-contrast disabled states and competing actions. Check error/selected states with labels or shapes as well as hue. Keep the agreed typography and composition while repairing color.

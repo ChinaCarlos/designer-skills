@@ -2,7 +2,7 @@
 
 把设计知识、判断方法和工作流程写成 AI 智能体可以使用的技能，覆盖从用户研究到界面、交互、评审和交付的设计过程。
 
-本项目的技能市场汇集五个系列，合计 **274 个技能、76 个命令、33 个插件**，支持以下工具：
+本项目的技能市场汇集五个系列，合计 **279 个技能、76 个命令、33 个插件**（2026-12-10 按市场索引核对，包含外部集合），支持以下工具：
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli)
@@ -75,7 +75,7 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 
 ## 设计实践（本仓库）
 
-覆盖研究、策略、UI、交互、设计系统和交付。**本仓库包含 112 个技能、34 个命令，分属 9 个插件。**
+覆盖研究、策略、UI、交互、设计系统和交付。**本仓库包含 115 个技能、34 个命令，分属 9 个插件。**
 
 ### 插件列表
 
@@ -84,9 +84,9 @@ cp -r /tmp/designer-skills/.gemini/extensions/. .gemini/extensions/
 | design-research | 14 | 4 | 定性与定量用户研究，包括画像、同理心地图、旅程、访谈、可用性测试、卡片分类、问卷、行为分析与交叉验证。 |
 | design-systems | 11 | 3 | 设计变量（Token）、组件、无障碍、主题、动效、治理和本地化。 |
 | ux-strategy | 12 | 3 | 竞品分析、设计原则、体验地图、信息架构、内容策略和服务蓝图。 |
-| ui-design | 19 | 5 | 布局网格、色彩、字体排版、响应式、数据可视化、视觉感知原则和平台规范。 |
+| ui-design | 20 | 5 | 布局网格、色彩、字体排版、响应式、数据可视化、视觉感知原则和平台规范。 |
 | interaction-design | 22 | 5 | 微动效、状态机、手势、反馈、认知规律、表单、新手引导、导航、搜索和对话体验。 |
-| prototyping-testing | 11 | 5 | [原型保真度与技能编排](./docs/requirements/prototype-fidelity.md)、[Figma 交互流转标注](./docs/requirements/figma-flow-annotations.md)、可用性测试、启发式评估和 A/B 实验。 |
+| prototyping-testing | 13 | 5 | [原型保真度与技能编排](./docs/requirements/prototype-fidelity.md)、[Figma 交互流转标注](./docs/requirements/figma-flow-annotations.md)、可用性测试、启发式评估和 A/B 实验。 |
 | design-ops | 9 | 3 | 设计评审、交付规格、冲刺计划、团队流程、设计债务和成果汇报。 |
 | designer-toolkit | 7 | 4 | 设计依据、演示汇报、案例、界面文案、设计系统推广和设计协商。 |
 | visual-critique | 7 | 2 | 视觉层级、品牌一致性、构图、字体排版、色彩、操作暗示和信息密度评审。 |
