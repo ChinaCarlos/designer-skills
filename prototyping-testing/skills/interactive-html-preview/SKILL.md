@@ -13,6 +13,8 @@ Choose this skill when the goal is a usable browser demo, including tasks descri
 
 ## Workflow
 
+When a project design system is available, use the same resolved tokens and actual source geometry in the browser. For a combined delivery apply a changed contract to the managed Figma design before saving HTML. Re-read the source and validate the requested controls. For saved-only changes use read_preview and its preview version for base. Leave the saved theme untouched for a data-only change. Preview versions and design revisions can differ. Record font fallback and asset differences. A static validation result only confirms bindings.
+
 - **Studio preview tools available and requested** — read [Studio rules](references/studio-rules.md). Preserve the original Figma file and page. A read-only preview task never authorizes a canvas edit. For admin workflows discover op-html-preview.
 - **Coding agent with file access** — read [standalone HTML rules](references/html-rules.md). Deliver a working local preview in the requested project or a separate self-contained file. Do not require Figma when a complete brief is enough.
 - **Planning or review only** — supply the interaction map, proposed state and evidence gaps. Respect the requested scope.

@@ -32,6 +32,8 @@ Use one coherent icon family. Use verified assets or a deliberate simple vector 
 
 ## Establish one screen before extending
 
+For a Studio project use the resolved designSystem as a baseline. In the absence of brand rules pick a single direction that suits the audience and task. Check a dense desktop list and modal together or a mobile page with its longest content. Adjust spacing, contrast and type scale only where the example shows a need. Stage evidence with update_design_contract when offered. Keep generated choices marked inferred. Retain a neutral palette for wireframes and preserve the same content hierarchy when moving to a visual rendition. An optional palette library may supply a missing value only if it is available.
+
 Build the representative screen at its intended viewport size. Inspect a readable screenshot, then check focal hierarchy, content density, typography, icon alignment and the primary action. Fix the largest visible issue before multiplying the pattern across pages. Ask the user to choose directions only when their choice materially changes the project or when they requested alternatives.
 
 Apply `layout-grid`, `typography-scale`, `color-system` or `icon-system` only for a concrete unresolved issue. Use `critique-composition` for the result review. These specialties preserve this contract; they do not each invent a new visual direction.

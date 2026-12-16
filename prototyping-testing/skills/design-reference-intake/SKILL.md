@@ -31,6 +31,10 @@ For a design-quality deliverable, record which visual assets materially define t
 
 ## Handoff to generation
 
+When provided by Studio, use inspect_design_styles on the bound source to identify repeated values. A common color is only a candidate. Compare its role in a heading, selected item and disabled control before choosing a token. Check live text runs if the selected layers contain multiple weights. A saved source supplies a snapshot only. Do not query the canvas in a saved-only task. A new empty project has no canvas evidence to inspect.
+
+Stage a small layer of confirmed values with update_design_contract. Use source reference for measured node values. Mark screenshot estimates and inferred substitutions separately. Keep unobserved states at the existing project value or a consistent fallback. When the host lacks these tools, pass the same evidence and uncertainty to the next step in context.
+
 Provide the small subset of rules and assets needed for the requested screen, with explicit exceptions and missing evidence. Existing native components/styles should be reused when the active bridge supports them; otherwise report the limitation and reproduce the verified structure with editable nodes. An empty file does not require a published component library before any useful design can begin.
 
 Do not persist a new company-wide skill merely because reference material was read. Distill a reusable brand/app skill when the user asks, retaining evidence and confidence instead of asserting guessed values as facts.

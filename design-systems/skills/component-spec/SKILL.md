@@ -9,6 +9,8 @@ metadata:
 
 ## Apply to the current task
 
+When the bound host exposes get_component_specs, inspect the resolved role defaults. Give containers and their labels separate roles such as button and buttonLabel. Keep variant and state consistent on both. Use the project controlHeight for geometry when appropriate. Explicit fill and radius values override future role changes. Reserve literals for local exceptions. Keep each layer key stable and unique within its screen. A role does not create a native component, instance or variable binding.
+
 Identify repeated elements in the requested scope. Reuse verified existing components and variants when available. Otherwise define a compact contract for each important family: purpose, content slots, layout rules, visual roles, supported states and interaction outcomes.
 
 Keep components proportional to the task. A three-screen UI may need one button family, one row/card family and one modal family; it does not require a complete published library. Distinguish content variants from state variants. Define only relevant loading, disabled, selected, empty, success and error behavior.

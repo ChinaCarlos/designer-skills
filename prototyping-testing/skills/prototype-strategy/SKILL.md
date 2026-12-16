@@ -37,6 +37,10 @@ These are conditional routes, not a preload list. Discover by name and descripti
 
 ## Carry one shared design contract
 
+On Studio hosts with project tools, bind the task once. Reuse the returned designSystem. Use get_design_contract for the current revision, sources and available history. Keep the contract revision separate from the HTML preview version. For a new project choose an appropriate platform (op, web, app, h5). Read just enough evidence to close real gaps. Stage only needed overrides with update_design_contract using the returned base. For a restore, send base and restore alone. The returned revision remains a draft until the requested output is written. For other hosts keep a concise equivalent in context.
+
+Use explicit instructions for user values, verified standards for skill values, inspected source nodes for reference values, image estimates for screenshot values and generated choices for inferred values. Only cite a skill using the exact name read this turn. A prior project choice stays in force until superseded by clear instructions. When values conflict, inspect the resolved field, flag meaningful differences and avoid relabeling an estimate as user intent. Skip style changes entirely on data-only turns.
+
 For a new screen, briefly establish the audience, primary task, platform, fidelity, reference basis, composition, typography, palette roles, component treatment and asset needs. Keep this contract concise and preserve it across stages. Specialist skills resolve a concrete question inside that direction; they do not each select a new style. Brand or app-specific skills supplied by the user take precedence over generic aesthetic suggestions.
 
 Choose one art-direction method. Do not stack frontend-design, Impeccable, Oil UI and UI UX Pro Max as competing global instructions. Use Pro Max's data only for a missing palette/type/product decision. Do not force marketing heroes, dashboards, gradients, minimalist white cards, or a particular font onto unrelated products.
