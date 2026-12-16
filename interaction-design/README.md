@@ -2,7 +2,7 @@
 
 设计微动效、状态机、手势、错误处理和反馈，让交互清晰、连贯且易于理解。
 
-## 技能（22）
+## 技能（23）
 
 - **animation-principles** — 运用缓动、分阶段呈现及跟随动作等动画原则。全产品动效变量使用 `motion-system` (design-systems)；完整交互规格使用 `micro-interaction-spec`。
 - **conversational-ux** — 设计对话流程、错误恢复和角色风格。图形界面的信息输入使用 `form-design`。
@@ -18,6 +18,7 @@
 - **loading-states** — 设计加载指示、骨架屏、乐观更新和逐步呈现。延迟预算使用 `doherty-threshold`；成功确认使用 `feedback-patterns`。
 - **micro-interaction-spec** — 完整说明触发条件、规则、反馈、循环和模式。纯动画表现使用 `animation-principles`；多状态组件使用 `state-machine`。
 - **millers-law** — 运用米勒定律，将信息组织为约四项一组，以适应工作记忆。减少可选项使用 `hicks-law`。
+- **mobile-app-overlays** — 设计确认框、底部面板、抽屉、遮罩和关闭返回行为。
 - **navigation-patterns** — 根据产品结构和用户任务选择标签页、抽屉、层级或枢纽导航。底层内容结构使用 `information-architecture` (ux-strategy)。
 - **onboarding-design** — 规划激活路径、渐进式展示和首次获得价值的时机。注册表单本身使用 `form-design`。
 - **peak-end-rule** — 运用峰终定律，关注最强烈的体验节点和结束时刻。维持流程中的参与感使用 `zeigarnik-effect`。

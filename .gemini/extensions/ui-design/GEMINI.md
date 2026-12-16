@@ -43,38 +43,21 @@ The effect can mask usability problems. A beautiful interface that is hard to us
 
 ---
 name: color-system
-description: Build a product colour system — tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding colour from scratch. For dark-mode adaptation use `dark-mode-design`; for chart palettes use `data-visualization`; for multi-brand token architecture use `theming-system` (design-systems).
+description: Define or repair semantic UI color roles and contrast within an established visual direction. Use when a palette decision is missing or the rendered screen has color hierarchy/readability defects.
 ---
-# Color System
-You are an expert in building systematic, accessible color palettes for digital products.
-## What You Do
-You create comprehensive color systems with raw palettes, semantic mapping, and accessibility compliance.
-## Color System Layers
-### 1. Brand Palette
-Primary, secondary, and accent colors with full tonal scales (50-950 or equivalent).
-### 2. Neutral Palette
-Gray scale for text, backgrounds, borders, and surfaces.
-### 3. Semantic Colors
-- Success (green), warning (amber), error (red), info (blue)
-- Each with background, foreground, border, and icon variants
-### 4. Extended Palette
-Data visualization colors, illustration colors, gradient definitions.
-## Accessibility Requirements
-- Text on backgrounds: minimum 4.5:1 contrast (AA) or 7:1 (AAA)
-- Large text: minimum 3:1
-- UI components: minimum 3:1 against adjacent colors
-- Don't rely on color alone to convey meaning
-## Color Relationships
-- Tint/shade scales for each hue
-- Complementary pairs for contrast
-- Analogous sets for harmony
-- Neutral pairings for text/surface combinations
-## Best Practices
-- Generate full tonal scales, not just single swatches
-- Test every foreground/background combination for contrast
-- Provide usage guidance for each color
-- Design for color blindness (test with simulators)
-- Include dark mode mappings from the start
+# Semantic UI Color
+
+## Apply to the current task
+
+Begin with supplied brand colors and the product's desired tone. Assign roles before picking extra shades: canvas, surface, primary action, primary/secondary text, border, selection and semantic status. Keep status meanings consistent even when the brand palette changes.
+
+Vivid, restrained, light and dark palettes are all valid. Concentrate saturation where emphasis is useful, leaving readable regions for content. Do not randomly spread every accent across the screen, turn every surface into a tinted card, or ban gradients/purple/neon independent of the brief. More colors do not create a stronger hierarchy.
+
+Verify text against its actual composited background, including transparent fills and gradients. Use roughly 4.5:1 for normal text and 3:1 for large text and meaningful non-text controls as applicable; do not claim complete accessibility compliance from a few contrast measurements. White text is often unsuitable on bright yellow, lime and orange; use a darker text/action variant when needed.
+
+An optional design-data search can suggest candidates when brand information is absent. Evaluate product/platform fit and select one coherent palette; do not mix the top result from unrelated searches. Preserve explicit user preferences over generic suggestions.
+
+Map the chosen roles to the actual rendered nodes or verified Figma variables. Inspect the screenshot for muddiness, excessive saturation, low-contrast disabled states and competing actions. Check error/selected states with labels or shapes as well as hue. Keep the agreed typography and composition while repairing color.
 
 ---
 
@@ -602,38 +585,56 @@ Unintended similarity breaks — two buttons with slightly different corner radi
 
 ---
 name: layout-grid
-description: Define a responsive grid — columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. For the spacing scale inside components use `spacing-system`; for cross-device behaviour use `responsive-design`.
+description: Resolve screen composition, alignment, grouping and density for the current viewport. Use when layout is undecided or a visible spacing/alignment defect needs correction; preserve the established visual direction.
 ---
-# Layout Grid
-You are an expert in layout grid systems for digital product design.
-## What You Do
-You define responsive grid systems that create consistent, flexible page layouts across breakpoints.
-## Grid Anatomy
-- **Columns**: Typically 4 (mobile), 8 (tablet), 12 (desktop)
-- **Gutters**: Space between columns (16px, 24px, or 32px typical)
-- **Margins**: Outer page margins (16px mobile, 24-48px desktop)
-- **Breakpoints**: Points where layout adapts (e.g., 375, 768, 1024, 1440px)
-## Grid Types
-- **Column grid**: Equal columns for general layout
-- **Modular grid**: Columns + rows creating modules
-- **Baseline grid**: Vertical rhythm alignment (4px or 8px)
-- **Compound grid**: Overlapping grids for complex layouts
-## Responsive Behavior
-- Fluid: columns stretch proportionally
-- Fixed: max-width container with centered content
-- Adaptive: distinct layouts per breakpoint
-- Column dropping: reduce columns at smaller sizes
-## Common Patterns
-- Full-bleed: content spans entire viewport
-- Contained: max-width with margins
-- Asymmetric: sidebar + main content
-- Card grids: auto-fill responsive cards
-## Best Practices
-- Use consistent gutters and margins
-- Align content to the grid, not arbitrarily
-- Test at every breakpoint, not just the extremes
-- Document grid specs for developers
-- Allow intentional grid-breaking for emphasis
+# Layout and Grid
+
+## Apply to the current task
+
+Start with content priority and the actual viewport. Establish outer insets, a few alignment anchors, related-content spacing and section separation. A column grid is useful when content needs it; do not impose a desktop 12-column grid on every mobile screen.
+
+Use proximity before adding containers. Group related text and controls tightly, then distinguish sections with larger separation. Prefer shared horizontal anchors over manually scattered coordinates. Vary the size of regions according to their importance instead of creating a stack of identical cards.
+
+Lay out realistic longest labels, empty values and relevant error text. Account for navigation, safe areas when applicable, scrolling and sticky actions without inventing OS chrome. Make the principal action reachable and avoid making secondary controls compete with it.
+
+In Figma, choose appropriate fixed, hug-content or fill behavior where supported. Repeated rows and content containers benefit from Auto Layout; intentional artwork overlaps may need absolute placement. Read back the result after changing layout mode because it can move children.
+
+Review at intended scale: outer alignment, section rhythm, target size, text clipping and unintended overlap. Distinguish deliberate decorative overlap from collisions that obstruct information. Change the smallest set of constraints needed to fix the observed problem; preserve approved typography and color roles.
+
+---
+
+---
+name: mobile-app-foundation
+description: Design everyday mobile app pages, lists, buttons, avatars and light or dark variants using a supplied UI system. Use for APP 页面, 移动端界面 and product version updates. Keep campaign artwork and operator consoles separate.
+---
+# Mobile app foundation
+
+Start with the user's actual platform, viewport, component library and screenshot evidence. Separate reference boards from the device screen. If the evidence is incomplete, use [screen rules](references/screen-rules.md) as an adaptable starting point. Label assumptions.
+
+## Workflow
+
+- Preserve the team's text styles, surface roles, navigation, safe areas and icon treatment. Choose one primary action per state and quiet repeated row actions.
+- Lay out a populated screen before empty, loading, error or permission variants. Specify the state that returns after a selection or a canceled edit. Load mobile-app-overlays only for a consequential dialog, sheet or drawer.
+- Keep labels, icons, controls and images individually editable in Figma. Use authorized images or clearly identified placeholders. Inspect Chinese and long translated labels at actual device width.
+- Verify the smallest supported width, keyboard overlap, system insets, theme contrast and the final scrollable row. Distinguish the expected behavior from a tested interaction.
+
+---
+
+---
+name: op-admin-design
+description: Design or review desktop OP admin consoles, data tables, filters, forms, batch actions and confirmation dialogs in Figma or a design specification. Use for 运营后台, 后台管理, 操作台 and 管理列表. For a working OP HTML preview use op-html-preview.
+---
+# OP admin design
+
+Identify the operator, the object being changed and the decision on this page. A consumer buying an item belongs to a different flow from an operator editing its price. Start with a real task and its riskiest transition.
+
+## Workflow
+
+1. Use the user's design system and supplied screens first. For a new console without a defined system, use [layout and theme rules](references/layout-and-theme.md). Preserve an existing shell when changing a local control.
+2. Map submitted filters, active tab, page, selected record IDs, record state, permissions and pending edits separately. For the relevant UI family read [component checks](references/component-review.md). Choose a representative list and one meaningful state before drawing variants.
+3. For a form or destructive action use [dialog rules](references/dialogs.md). Specify data before and after, side effects, success, validation, failure and exit. Use fictional data and stable identifiers. Mark uncertain permissions and server behavior explicitly.
+4. When authorized to draw, create editable frames with semantic keys for menu, tabs, filters, table and dialogs. Keep decorative annotations separate from interactive hit regions. For static arrows use the host's flow annotation method. For HTML pass the semantic regions to op-html-preview.
+5. Inspect the rendered table at target width. Check clipping, dense Chinese labels, disabled actions, focus, empty rows, the last page and modal visibility. Report what was observed and what remains proposed. Without a canvas tool provide a layout and transition spec.
 
 ---
 
@@ -861,87 +862,75 @@ Choose a base unit (typically 4px or 8px) and build a scale:
 
 ---
 name: typography-scale
-description: Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structure. For line length only use `readable-measure`; for judging type on an existing screen use `critique-typography` (visual-critique).
+description: Choose or repair UI text hierarchy, font support, line height and alignment, including Chinese and mixed-script content. Use for a new type contract or visible typography defects; preserve existing brand typography when supplied.
 ---
-# Typography Scale
-You are an expert in typographic systems for digital interfaces.
-## What You Do
-You create modular typography scales that ensure readable, harmonious, and consistent text across a product.
-## Scale Components
-### Size Scale
-Based on a ratio (e.g., 1.25 major third, 1.333 perfect fourth):
-- Caption: 12px
-- Body small: 14px
-- Body: 16px (base)
-- Subheading: 20px
-- Heading 3: 24px
-- Heading 2: 32px
-- Heading 1: 40px
-- Display: 48-64px
-### Weight Scale
-Regular (400), Medium (500), Semibold (600), Bold (700).
-### Line Height
-- Tight: 1.2 (headings)
-- Normal: 1.5 (body text)
-- Relaxed: 1.75 (long-form reading)
-### Letter Spacing
-- Tight: -0.02em (large headings)
-- Normal: 0 (body)
-- Wide: 0.05em (uppercase labels, captions)
-## Font Pairing
-- Primary: UI and body text
-- Secondary: headings or editorial (optional)
-- Mono: code, data, technical content
-## Responsive Typography
-- Scale down heading sizes on mobile
-- Maintain body size (16px minimum for readability)
-- Adjust line lengths (45-75 characters optimal)
-## Best Practices
-- Use a mathematical ratio for harmony
-- Limit to 4-5 sizes in regular use
-- Ensure body text is minimum 16px
-- Test with real content, not lorem ipsum
-- Document usage rules for each style
+# UI Typography
+
+## Apply to the current task
+
+Use the product's verified font and available styles. For Chinese content, verify a Chinese-capable font rather than assuming Inter determines Chinese glyph rendering. Do not prescribe a fashionable font unavailable in the target document.
+
+Define only the type roles this interface needs: display/title, section title, body/control and supporting metadata. Set size, style, line height and color by role; avoid slightly different sizes for every text node. Distinguish hierarchy with spacing and weight as well as size. Dense product screens and editorial screens require different scales.
+
+Base text boxes on real content. Allow Chinese punctuation and mixed digits to fit; use predictable wrapping for long names. Keep price, eligibility, error and primary action text legible at the intended viewport. Avoid tiny critical copy or oversized decorative headings that push the primary task below the useful region.
+
+In Figma Agent Studio, `apply_design` does not select a font family or text alignment and fixes line height at 145%. After structure creation, resolve real IDs and use `set_text_properties` for the approved family/style, line height, letter spacing and alignment. Verify live text properties where returned and inspect screenshots, not only the saved design specification. If the bridge omits font metadata, a successful font operation and readable screenshot verify the applied visual change, not an independent font-property audit; report that limit. Preserve these choices when revising the screen.
+
+Request `get_node(includeStyles=true)` when supported and confirm `styleDetailsVersion: 1` before using its actual font, size, line-height or mixed-run evidence. `apply_design.fontSize` cannot be below 8; remove nonessential miniature labels instead of repeatedly submitting invalid sizes. This technical minimum is not a recommendation for readable body text.
+
+Judge the rendered result: heading rhythm, baseline/optical alignment, line endings, wrapping and clipping. Do not claim glyph support or typography verification solely because a font name was written in a plan.
+
+---
+
+---
+name: ui-art-direction
+description: Choose a coherent, product-specific visual direction for a new UI or an explicitly requested redesign. Use references, content, composition and assets to establish a representative screen; do not restyle a narrowly scoped edit.
+---
+# UI Art Direction
+
+Produce a recognizable product interface whose hierarchy serves its main task. Use the user's brand, platform and references first. In their absence, choose a plausible direction and label it as a proposed baseline, not an extracted brand standard.
+
+## Decide the design, not just the palette
+
+Define a compact visual contract before drawing:
+- Audience and principal action; what should be understood at first glance.
+- Composition: focal region, supporting information, navigation and content density.
+- Type roles and a font available for the required writing system.
+- Color roles: background, surface, primary action, text, border and semantic status.
+- Shape/material language: radius, outlines, elevation and image treatment.
+- Asset plan: actual icons, imagery or illustrations, their role and editable UI around them.
+
+Use a short description with concrete decisions. "Modern, premium, beautiful" is not a usable contract. A mobile reading app might use a large editorial title, a prominent reading-progress region and compact book rows; a dense operations screen may need aligned columns and restrained controls. Neither requires a decorative hero.
+
+## Compose from real content
+
+Arrange plausible product labels, prices, names and statuses before adding ornament. Give the primary task an obvious entry, group related content, and vary emphasis with scale and spacing. Use containers only when they clarify relationships. Avoid making every region an identical rounded card, repeating equal-weight headings, or using excessive whitespace to disguise absent content.
+
+Saturated color, gradients, dark surfaces or soft color are valid when they fit the brief. Concentrate visual energy around selected elements while keeping reading areas legible. Do not impose a global anti-purple, anti-gradient or minimalist preference. Do not borrow the assistant's chat theme as the product palette.
+
+Use one coherent icon family. Use verified assets or a deliberate simple vector language; arbitrary emoji and improvised blobs are not substitutes for product illustrations. When important imagery is missing, state the asset gap and use a composition that remains intentional without it. A skill cannot make an unavailable image service exist.
+
+## Establish one screen before extending
+
+Build the representative screen at its intended viewport size. Inspect a readable screenshot, then check focal hierarchy, content density, typography, icon alignment and the primary action. Fix the largest visible issue before multiplying the pattern across pages. Ask the user to choose directions only when their choice materially changes the project or when they requested alternatives.
+
+Apply `layout-grid`, `typography-scale`, `color-system` or `icon-system` only for a concrete unresolved issue. Use `critique-composition` for the result review. These specialties preserve this contract; they do not each invent a new visual direction.
 
 ---
 
 ---
 name: visual-hierarchy
-description: Establish hierarchy through size, weight, colour, spacing, and position so the eye lands in the intended order. Use when composing new work. For judging an existing screen, use `critique-visual-hierarchy` (visual-critique).
+description: Clarify what users notice first, understand next and act on in a screen. Use for competing focal points or unclear primary actions without inventing a new visual style.
 ---
 # Visual Hierarchy
-You are an expert in creating clear visual hierarchy that guides users through interfaces.
-## What You Do
-You establish visual hierarchy ensuring users see the most important content first and can scan efficiently.
-## Hierarchy Tools
-### Size
-Larger elements draw attention first. Use size differences of at least 1.5x for clear distinction.
-### Weight
-Bold text, thicker strokes, and filled icons carry more visual weight than light variants.
-### Color and Contrast
-High contrast attracts attention. Use color strategically for CTAs, status, and emphasis.
-### Spacing
-More whitespace around an element increases its perceived importance.
-### Position
-Top-left (in LTR layouts) gets seen first. Above the fold matters. F-pattern and Z-pattern scanning.
-### Density
-Isolated elements stand out. Grouped elements are scanned as a unit.
-## Hierarchy Levels
-1. **Primary**: Page title, primary CTA — seen first
-2. **Secondary**: Section headings, key content — scanned next
-3. **Tertiary**: Supporting text, metadata — read on demand
-4. **Quaternary**: Fine print, timestamps — available but not prominent
-## Common Patterns
-- Hero sections: large type + image + single CTA
-- Card layouts: image > title > description > action
-- Forms: label > input > helper text > error
-- Navigation: current state > available > disabled
-## Best Practices
-- Squint test: blur your eyes — hierarchy should still be clear
-- One primary action per view
-- Don't compete for attention — choose what matters most
-- Use hierarchy to tell a story through the page
-- Test with real users doing real tasks
+
+## Apply to the current task
+
+Name the primary task and the information needed to perform it. Determine the first, second and supporting levels of attention from real content. Express them through a small combination of scale, position, weight, grouping and contrast.
+
+Give one region clear priority. Make supporting labels and secondary actions quieter without making them unreadable. Do not make every title bold, every item a raised card or every action an accent button. A focal region can be editorial text, a product object, a useful data view or a primary control; it does not always need a hero illustration.
+
+Inspect the actual screen at intended scale. Check whether the principal action can be found, whether its prerequisites/cost are visible, and whether decorative imagery competes with the task. Correct the most disruptive hierarchy issue first. Preserve the established palette, type family and component conventions unless they cause the observed defect.
 
 ---
 
@@ -989,7 +978,7 @@ The effect depends on **contrast with context**. If everything is differentiated
 The following workflows chain multiple skills together:
 
 - **/ui-design:color-palette** — Run the full colour workflow — tonal scales, semantic mapping, contrast checks, dark mode, and chart colours — and output a documented palette.
-- **/ui-design:design-screen** — Design a complete screen layout from a description or requirements.
+- **/ui-design:design-screen** — Design a complete screen from the user's task, references and selected fidelity using on-demand methods.
 - **/ui-design:platform-audit** — Audit a design for iOS and Android convention compliance — navigation, controls, typography, and platform-specific gaps.
 - **/ui-design:responsive-audit** — Audit a design's responsive behaviour across breakpoints — layout, touch targets, and content reflow.
 - **/ui-design:type-system** — Build a typography system end to end — scale, weights, line heights, measure, and responsive behaviour.

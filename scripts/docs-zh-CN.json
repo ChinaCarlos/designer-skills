@@ -497,6 +497,26 @@
     "prototyping-testing/figma-native-ui": {
       "description": "按真实工具能力构建可编辑 Figma UI，补齐字体、渐变、布局等属性并检查实际画面；不假设其他 MCP 的接口可用。",
       "situation": "将已确定的设计方案绘制或精修到 Figma"
+    },
+    "ui-design/op-admin-design": {
+      "description": "规划 OP 后台的菜单、筛选、表格、权限和弹窗，检查组件布局与状态。",
+      "situation": "需要把后台管理需求画成可编辑的页面与确认弹窗"
+    },
+    "ui-design/mobile-app-foundation": {
+      "description": "把移动端规范应用到页面、列表、按钮、头像及明暗主题。",
+      "situation": "需要按已有设计规范画 App 页面或调整列表细节"
+    },
+    "interaction-design/mobile-app-overlays": {
+      "description": "设计确认框、底部面板、抽屉、遮罩和关闭返回行为。",
+      "situation": "需要确定移动端弹层的尺寸、焦点、键盘和返回状态"
+    },
+    "prototyping-testing/op-html-preview": {
+      "description": "为后台 HTML 预览绑定表格、筛选、表单和批量操作，使用模拟数据验证交互。",
+      "situation": "需要可查询、编辑和批量移除的 OP 后台交互预览"
+    },
+    "prototyping-testing/interactive-html-preview": {
+      "description": "从需求或 Figma 选区生成可操作的 HTML 预览，区分 Studio 工具和独立网页交付。",
+      "situation": "需要在浏览器体验 H5、移动网页或已有原型，并核对状态变化"
     }
   },
   "commands": {

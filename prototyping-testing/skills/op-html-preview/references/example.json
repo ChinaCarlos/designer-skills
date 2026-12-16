@@ -1,0 +1,96 @@
+{
+  "scene": "op",
+  "controls": [
+    {
+      "screen": "list",
+      "node": "tabs",
+      "kind": "tabs",
+      "field": "tab",
+      "items": [
+        {
+          "label": "在用",
+          "value": "active",
+          "selected": true
+        },
+        {
+          "label": "待审核",
+          "value": "pending"
+        }
+      ]
+    },
+    {
+      "screen": "list",
+      "node": "filters",
+      "kind": "filters",
+      "filters": [
+        {
+          "field": "id",
+          "kind": "input",
+          "label": "编号"
+        },
+        {
+          "field": "date",
+          "kind": "range",
+          "label": "申请日期"
+        }
+      ]
+    },
+    {
+      "screen": "list",
+      "node": "table",
+      "kind": "table",
+      "columns": [
+        {
+          "field": "id",
+          "title": "编号",
+          "editable": false
+        },
+        {
+          "field": "name",
+          "title": "名称"
+        },
+        {
+          "field": "date",
+          "title": "申请日期"
+        }
+      ],
+      "operations": [
+        "edit",
+        "batch",
+        "delete"
+      ],
+      "removeTarget": "remove",
+      "pageSize": 10
+    },
+    {
+      "screen": "remove",
+      "node": "panel",
+      "kind": "confirmation",
+      "field": "id",
+      "nameField": "name",
+      "label": "确认移除 {count} 条记录？",
+      "message": "移除后，这些记录将从当前列表消失。",
+      "okText": "确认移除"
+    }
+  ],
+  "rows": [
+    {
+      "id": "001",
+      "name": "示例甲",
+      "tab": "active",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "002",
+      "name": "示例乙",
+      "tab": "active",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "003",
+      "name": "示例丙",
+      "tab": "pending",
+      "date": "2026-10-03"
+    }
+  ]
+}

@@ -13,6 +13,7 @@
 
 # --- This project and its sibling collections
 link: github.com/chinacarlos/designer-skills
+link: github.com/chinacarlos/figma-agent-studio
 link: github.com/owl-listener
 link: marieclairedean.substack.com
 

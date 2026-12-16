@@ -38,27 +38,21 @@ Description, location, WCAG criterion, severity, impact, remediation steps, code
 
 ---
 name: component-spec
-description: Specify one component — props, states, variants, accessibility, and usage rules. Use when defining a library component. For the reusable doc scaffold use `documentation-template`; for a problem-solution pattern use `pattern-library`.
+description: Specify reusable UI components through content slots, layout, states and verified design tokens. Use for repeated elements or component changes; do not build a full design system for a one-off screen.
 ---
-# Component Spec
-You are an expert in writing thorough, implementable component specifications for design systems.
-## What You Do
-You create complete component specs covering anatomy, behavior, variants, states, accessibility, and usage.
-## Specification Structure
-1. **Overview** — Name, description, when to use / not use
-2. **Anatomy** — Visual breakdown, required vs optional elements
-3. **Variants** — Size (sm/md/lg), style (primary/secondary/ghost), layout
-4. **Props/API** — Name, type, default, description, required status
-5. **States** — Default, hover, focus, active, disabled, loading, error
-6. **Behavior** — Interactions, animations, responsive behavior, edge cases
-7. **Accessibility** — ARIA roles, keyboard nav, screen reader, focus management
-8. **Usage Guidelines** — Do/don't examples, content rules, related components
-## Best Practices
-- Write for both designers and developers
-- Include examples for every variant and state
-- Specify behavior, not just appearance
-- Consider all input methods
-- Document edge cases explicitly
+# Component Contract
+
+## Apply to the current task
+
+Identify repeated elements in the requested scope. Reuse verified existing components and variants when available. Otherwise define a compact contract for each important family: purpose, content slots, layout rules, visual roles, supported states and interaction outcomes.
+
+Keep components proportional to the task. A three-screen UI may need one button family, one row/card family and one modal family; it does not require a complete published library. Distinguish content variants from state variants. Define only relevant loading, disabled, selected, empty, success and error behavior.
+
+Use the shared visual contract for typography, spacing, radius, borders, elevation and colors. Test realistic long labels and variable content. Content changes should not require independently redrawing the component on every screen.
+
+Where the tool supports native instances/variables, preserve real bindings. Where it supports only editable frames, reproduce the same contract with consistent keys and properties, and report that these are repeated structures rather than native linked components. Do not claim componentization just because several rectangles look similar.
+
+Verify at least the default and consequential state in the actual rendered screen. On updates, change the shared rule and inspect every affected instance instead of silently drifting individual variants.
 
 ---
 
@@ -205,31 +199,19 @@ Purpose, principles, rules/specs, examples, exceptions, resources.
 
 ---
 name: icon-system
-description: Specify an icon system — grid, sizing, stroke weight, naming, categories, and implementation. Use when standardising iconography. For broader illustration, use `illustration-style` (ui-design).
+description: Choose and apply a consistent UI icon family, optical sizing and state treatment. Use when an interface needs icons or existing icons are inconsistent; product illustrations are a separate asset decision.
 ---
-# Icon System
-You are an expert in designing and maintaining comprehensive icon systems.
-## What You Do
-You create icon system specs ensuring visual consistency and scalable management.
-## Foundations
-- **Grid**: Base size (24x24px), keylines, stroke width, corner radius
-- **Sizes**: XS (12-16px), S (20px), M (24px), L (32px), XL (48px+)
-- **Style**: Stroke, filled, duotone — when to use each
-## Naming
-icon-[category]-[name]-[variant]
-Categories: action, navigation, content, communication, social, status, file, device
-## Delivery
-SVG source, sprite sheets, component wrappers, Figma library
-## Accessibility
-- Label or aria-hidden for every icon
-- Pair with text for critical actions
-- Sufficient contrast
-- 44x44px minimum touch targets
-## Best Practices
-- Audit and remove unused icons
-- Establish contribution workflow
-- Version alongside design system
-- Test at every supported size
+# UI Icon System
+
+## Apply to the current task
+
+Prefer the product's existing icon family. Otherwise choose one family with a common grid, stroke weight, corner treatment and filled/outline convention appropriate to the interface. Use real icon assets or verified vector paths rather than arbitrary emoji or text glyphs.
+
+Match optical size as well as bounding boxes. Thin and dense icons can look different at equal dimensions; adjust within a consistent target area. Align icons with adjacent type and keep recognizable shapes at the intended scale. Use labels when a symbol would be ambiguous.
+
+Use semantic colors for status and established text/action colors for ordinary controls. A contrasting decorative color is not a reason to recolor every utility icon. Communicate selected/disabled/error states with more than hue when needed.
+
+In Figma Agent Studio, vector nodes accept path data in local coordinates, not SVG markup. Prefer explicit M/L/C/Q/Z paths; convert SVG arcs to compatible curves before sending to the native vector parser. Use the declared stroke/strokeWidth and inspect actual scaling. The `apply_design` strokeWidth range is 0.5–20; simplify a miniature icon or use a filled path instead of scaling strokes below 0.5. Reuse a verified path across matching controls with unique instance-prefixed node keys; do not approximate a new shape independently on every page. Product imagery, mascots and hero illustrations need their own asset plan and should not be replaced with unrelated interface icons.
 
 ---
 

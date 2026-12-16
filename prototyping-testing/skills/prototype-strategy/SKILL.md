@@ -16,7 +16,12 @@ Choose the smallest workflow that can produce the requested result. The selected
 | User provides app standards or reference screens | `design-reference-intake` before choosing new styling | Reusable rules and exceptions are distinguished from assumptions |
 | Repeated components or several screens | `component-spec` when shared structure/states need a contract | Shared elements remain consistent across the requested set |
 | Static flow annotations requested | `figma-flow-annotations` after screen geometry is stable | Every required transition has a legible arrow or paired reference |
+| OP admin page or form | Discover the team-specific console rules first, then `op-admin-design` for uncovered decisions | The list, action states and dialogs follow one system |
+| Mobile app page or overlay | `mobile-app-foundation` for everyday pages, `mobile-app-overlays` for sheets and dialogs | Screen and return states are clear |
+| Interactive HTML requested | `op-html-preview` for operating consoles, `interactive-html-preview` for general web or mobile workflows | The delivered preview has verifiable state changes |
 | Plan only | Relevant product/structure/visual methods | The plan answers the request; do not inspect or modify Figma if the host prohibits it |
+
+For a pinned preview, prioritize the selected frames over the originating conversation and leave the canvas unchanged. Preview-only edits use the saved project. Treat UI UX Pro Max as an optional extension only when enabled and relevant.
 
 These are conditional routes, not a preload list. Discover by name and description, read the selected body before using it, and follow only relevant supporting references. Reuse already-read content at the same revision. Never claim a catalog entry or cached download was applied. If a method is unavailable, use the host's supported capabilities and disclose the specific gap.
 

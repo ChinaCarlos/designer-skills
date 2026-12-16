@@ -1,10 +1,12 @@
 # 技能索引
 
-共 **115 个技能**，按实际工作场景组织，方便选择。
+共 **120 个技能**，按实际工作场景组织，方便选择。
 
 知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
-还可以直接运行 `/designer-toolkit:start-here`，让向导推荐一个起始命令、后续两个命令和可以跳过的阶段。
+在 Figma 中制作原型、开发 OP 管理界面或用 AI Agent 生成可交互网页时，先看[场景指南](./README.md#按任务选技能)。
+
+在 Claude Code 中安装 designer-toolkit 后，还可以直接运行 `/designer-toolkit:start-here`，让向导推荐一个起始命令、后续两个命令和可以跳过的阶段。
 
 技能是领域知识，由 AI 按任务调用；命令是可输入的工作流，格式为“斜杠 + 插件名 + 冒号 + 命令名”，例如 `/design-research:discover`。也可以在提示词中直接指定技能：
 
@@ -124,7 +126,7 @@ Use the form-design skill.
 | 体验涉及员工协作或后台运营 | `service-blueprint` | ux-strategy |
 | 需要协调不同相关方的目标 | `stakeholder-alignment` | ux-strategy |
 
-### 设计 (42)
+### 设计 (45)
 
 设计布局、交互、动效和文案。
 
@@ -156,8 +158,11 @@ Use the form-design skill.
 | 内容或操作结果需要等待 | `loading-states` | interaction-design |
 | 需要向研发交付单项交互 | `micro-interaction-spec` | interaction-design |
 | 需要给字段、菜单或步骤分组 | `millers-law` | interaction-design |
+| 需要按已有设计规范画 App 页面或调整列表细节 | `mobile-app-foundation` | ui-design |
+| 需要确定移动端弹层的尺寸、焦点、键盘和返回状态 | `mobile-app-overlays` | interaction-design |
 | 需要决定用户如何在各部分之间移动 | `navigation-patterns` | interaction-design |
 | 需要设计用户首次使用体验 | `onboarding-design` | interaction-design |
+| 需要把后台管理需求画成可编辑的页面与确认弹窗 | `op-admin-design` | ui-design |
 | 需要设计完成、庆祝或取消的时刻 | `peak-end-rule` | interaction-design |
 | 需要交付原生移动应用 | `platform-conventions` | ui-design |
 | 需要调整正文行长和阅读舒适度 | `readable-measure` | ui-design |
@@ -191,7 +196,7 @@ Use the form-design skill.
 | 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
 | 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### 验证 (20)
+### 验证 (22)
 
 通过用户测试、启发式评估和视觉评审检查设计效果。
 
@@ -212,6 +217,8 @@ Use the form-design skill.
 | 绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转 | `figma-flow-annotations` | prototyping-testing |
 | 将已确定的设计方案绘制或精修到 Figma | `figma-native-ui` | prototyping-testing |
 | 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
+| 需要在浏览器体验 H5、移动网页或已有原型，并核对状态变化 | `interactive-html-preview` | prototyping-testing |
+| 需要可查询、编辑和批量移除的 OP 后台交互预览 | `op-html-preview` | prototyping-testing |
 | 团队只有一个方向，正准备直接细化 | `parallel-concepts` | prototyping-testing |
 | 需要选择新建、局部修改、纯原型或彩色 UI 的工作流程 | `prototype-strategy` | prototyping-testing |
 | 已有研究计划，需要编写具体测试任务 | `test-scenario` | prototyping-testing |
