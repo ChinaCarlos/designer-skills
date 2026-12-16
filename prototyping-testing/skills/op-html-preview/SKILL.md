@@ -6,6 +6,8 @@ description: Build and review an OP HTML preview with interactive admin tables, 
 
 Use for operator-facing workflows. Prefer verified project rules over example tokens. If a team-specific OP skill is present, use its theme and feature exceptions. Preserve the supplied design. Avoid changing a pinned canvas.
 
+In a conversation with several projects, match the requested feature to its name, source and latest version. For a new independent admin feature, keep previous previews intact. For a combined design and demo, verify Figma before binding the new screens. Use this skill only for the interactive stage.
+
 ## Workflow
 
 - For Figma Agent Studio, read [binding rules](references/bindings.md) and compare the [sample patch](references/example.json) against the current tool schema. Use real keys. For standalone code use the existing stack, or semantic HTML and local state if none is present. The interactive-html-preview skill has general HTML and verification rules when available.

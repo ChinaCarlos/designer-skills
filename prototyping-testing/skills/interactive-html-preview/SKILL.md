@@ -6,6 +6,8 @@ description: Turn a brief or selected Figma screens into an interactive HTML pro
 
 First identify the user action that proves the prototype works. For each requested path specify trigger, starting data, visible response, mutation, exit and failure. Choose the delivery environment before creating anything.
 
+Choose this skill when the goal is a usable browser demo, including tasks described through actual form entry, validation and retry. Skip it for visual-only deliverables, static arrows and planning. Existing preview history alone does not request another preview.
+
 ## Workflow
 
 - **Studio preview tools available and requested** — read [Studio rules](references/studio-rules.md). Preserve the original Figma file and page. A read-only preview task never authorizes a canvas edit. For admin workflows discover op-html-preview.

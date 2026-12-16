@@ -335,6 +335,8 @@ description: Turn a brief or selected Figma screens into an interactive HTML pro
 
 First identify the user action that proves the prototype works. For each requested path specify trigger, starting data, visible response, mutation, exit and failure. Choose the delivery environment before creating anything.
 
+Choose this skill when the goal is a usable browser demo, including tasks described through actual form entry, validation and retry. Skip it for visual-only deliverables, static arrows and planning. Existing preview history alone does not request another preview.
+
 ## Workflow
 
 - **Studio preview tools available and requested** — read [Studio rules](references/studio-rules.md). Preserve the original Figma file and page. A read-only preview task never authorizes a canvas edit. For admin workflows discover op-html-preview.
@@ -352,6 +354,8 @@ description: Build and review an OP HTML preview with interactive admin tables, 
 # OP HTML preview
 
 Use for operator-facing workflows. Prefer verified project rules over example tokens. If a team-specific OP skill is present, use its theme and feature exceptions. Preserve the supplied design. Avoid changing a pinned canvas.
+
+In a conversation with several projects, match the requested feature to its name, source and latest version. For a new independent admin feature, keep previous previews intact. For a combined design and demo, verify Figma before binding the new screens. Use this skill only for the interactive stage.
 
 ## Workflow
 
@@ -417,8 +421,14 @@ Choose the smallest workflow that can produce the requested result. The selected
 | Static flow annotations requested | `figma-flow-annotations` after screen geometry is stable | Every required transition has a legible arrow or paired reference |
 | OP admin page or form | Discover the team-specific console rules first, then `op-admin-design` for uncovered decisions | The list, action states and dialogs follow one system |
 | Mobile app page or overlay | `mobile-app-foundation` for everyday pages, `mobile-app-overlays` for sheets and dialogs | Screen and return states are clear |
-| Interactive HTML requested | `op-html-preview` for operating consoles, `interactive-html-preview` for general web or mobile workflows | The delivered preview has verifiable state changes |
+| A hands-on browser demo is useful or requested | `op-html-preview` for operating consoles, `interactive-html-preview` for general web or mobile workflows | The delivered preview has verifiable state changes |
 | Plan only | Relevant product/structure/visual methods | The plan answers the request; do not inspect or modify Figma if the host prohibits it |
+
+## Decide the deliverable for this turn
+
+For Figma writes select style wireframe for structural review or visual for a finished UI. Explicit user intent takes precedence, then the reference design, then a general preference. With automatic style, choose based on the design goal. Never require the user to pick a mode. Infer the outcome from the user's goal, current attachments and relevant prior work. Advice or planning needs no mutations. Static flow arrows alone do not imply a browser demo. A request to try a search, submit a form or demonstrate a failure in a browser may call for a working preview even without the word HTML. Honor exclusions and avoid unrelated work.
+
+In Studio when begin_design_task is available, first list projects with get_preview_status. Choose exactly once before mutations. Use source new for an independent feature, design plus its projectId to continue a managed project, selection for attached frames, or saved plus its projectId for preview-only edits. Use output figma, figma_and_html or html. Creating a new membership dashboard after previewing a whitelist requires a new project. The earlier selection does not restrict the new dashboard. For both outputs verify the actual design write before binding controls. Do not request an enable switch. If only one target fits, continue with it. Ask a short question when several match equally well.
 
 For a pinned preview, prioritize the selected frames over the originating conversation and leave the canvas unchanged. Preview-only edits use the saved project. Treat UI UX Pro Max as an optional extension only when enabled and relevant.
 
