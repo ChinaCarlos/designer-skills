@@ -1,6 +1,10 @@
 ---
 name: wireframe-spec
 description: Create a readable grayscale structural prototype with real content, task hierarchy and relevant states. Use for explicit wireframe requests; do not impose placeholder or grayscale conventions on visual UI.
+metadata:
+  studio-stages: "structure, figma"
+  studio-keywords: "灰度, 线框, 原型, wireframe"
+  studio-recommends: "layout-grid"
 ---
 # Structural Wireframe
 

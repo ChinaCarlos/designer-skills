@@ -1,6 +1,9 @@
 ---
 name: typography-scale
 description: Choose or repair UI text hierarchy, font support, line height and alignment, including Chinese and mixed-script content. Use for a new type contract or visible typography defects; preserve existing brand typography when supplied.
+metadata:
+  studio-stages: "visual, review"
+  studio-keywords: "字号, 字体, 行高, typography"
 ---
 # UI Typography
 

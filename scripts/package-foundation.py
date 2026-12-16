@@ -6,6 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = {
+    "op-html-preview", "interactive-html-preview",
     "prototype-strategy", "ui-art-direction", "design-reference-intake",
     "figma-native-ui", "wireframe-spec", "layout-grid", "visual-hierarchy",
     "typography-scale", "color-system", "icon-system", "component-spec",

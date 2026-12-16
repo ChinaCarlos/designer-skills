@@ -1,6 +1,9 @@
 ---
 name: component-spec
 description: Specify reusable UI components through content slots, layout, states and verified design tokens. Use for repeated elements or component changes; do not build a full design system for a one-off screen.
+metadata:
+  studio-stages: "structure, interaction, figma"
+  studio-keywords: "按钮, 弹窗, 组件, 确认按钮, button, dialog, components"
 ---
 # Component Contract
 

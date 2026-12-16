@@ -1,6 +1,9 @@
 ---
 name: critique-composition
 description: Review a rendered screen for composition, hierarchy, typography, assets and visual consistency, then prioritize concrete fixes. Use screenshots plus live structure; a plan or successful tool call is not visual evidence.
+metadata:
+  studio-stages: "review"
+  studio-keywords: "评审, 截图, 视觉检查, composition, review"
 ---
 # Review and Refine the Rendered UI
 

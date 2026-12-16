@@ -1,6 +1,9 @@
 ---
 name: mobile-app-overlays
 description: Specify mobile dialogs, bottom sheets, drawers, search pickers and dismissal behavior including 中心弹窗, 底部弹层 and 选择列表. Use for mobile overlay geometry, focus, keyboard, return states and static Figma transitions.
+metadata:
+  studio-stages: "interaction, figma"
+  studio-keywords: "弹窗, 对话框, 头像弹窗, 弹层, dialog, modal"
 ---
 # Mobile app overlays
 

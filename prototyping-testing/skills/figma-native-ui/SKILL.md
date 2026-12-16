@@ -1,6 +1,10 @@
 ---
 name: figma-native-ui
 description: Construct and refine editable Figma UI using the actual connected tool capabilities, typography, layout and targeted property edits. Use at the canvas-building stage, including precise edits to existing screens.
+metadata:
+  studio-stages: "figma"
+  studio-keywords: "可编辑, 画布, native, auto layout"
+  studio-recommends: "component-spec"
 ---
 # Figma Native UI
 
@@ -36,3 +40,9 @@ Keep batches small and within the live schema limits. In this bridge, both the p
 After a rejected payload, correct all invalid fields. After a timeout or partial write, read actual state before retrying; do not assume atomic rollback. Use readback for parentage, geometry and properties, then screenshot the representative screen at a readable scale. For an existing screen, preserve its existing direction and verify the targeted difference.
 
 Keep flow annotations outside screen interiors. Load the flow-annotation method only when required and after the layout is stable; use the shared Section and lock only the annotation group.
+
+
+## Acceptance evidence
+
+- Keep data-only edits scoped to the existing preview. Skip unrelated visual and canvas methods.
+- Compare the requested content and actions with the actual readback. Derive character counters and table totals from displayed data. Separate canvas readback, static bindings, and observed browser interactions in the final summary.

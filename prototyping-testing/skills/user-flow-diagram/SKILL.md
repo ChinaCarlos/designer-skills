@@ -1,6 +1,9 @@
 ---
 name: user-flow-diagram
 description: Diagram screen-level paths, decision points, and branch logic. Use when specifying how a feature is traversed. For the emotional end-to-end arc, use `journey-map` (design-research).
+metadata:
+  studio-stages: "structure, interaction"
+  studio-keywords: "用户流程, 注册流程, 交互问题, 任务路径, journey"
 ---
 # User Flow Diagram
 You are an expert in creating clear user flow diagrams that map paths through a product.

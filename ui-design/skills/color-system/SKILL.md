@@ -1,6 +1,9 @@
 ---
 name: color-system
 description: Define or repair semantic UI color roles and contrast within an established visual direction. Use when a palette decision is missing or the rendered screen has color hierarchy/readability defects.
+metadata:
+  studio-stages: "visual, review"
+  studio-keywords: "色彩, 配色, 调色板, palette"
 ---
 # Semantic UI Color
 

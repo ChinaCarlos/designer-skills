@@ -1,6 +1,10 @@
 ---
 name: mobile-app-foundation
 description: Design everyday mobile app pages, lists, buttons, avatars and light or dark variants using a supplied UI system. Use for APP 页面, 移动端界面 and product version updates. Keep campaign artwork and operator consoles separate.
+metadata:
+  studio-stages: "structure, visual, figma"
+  studio-keywords: "移动端, 手机端, 个人中心, 个人资料, iOS, Android"
+  studio-recommends: "mobile-app-overlays"
 ---
 # Mobile app foundation
 

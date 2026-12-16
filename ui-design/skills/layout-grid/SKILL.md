@@ -1,6 +1,10 @@
 ---
 name: layout-grid
 description: Resolve screen composition, alignment, grouping and density for the current viewport. Use when layout is undecided or a visible spacing/alignment defect needs correction; preserve the established visual direction.
+metadata:
+  studio-stages: "structure"
+  studio-keywords: "栅格, 间距, 布局, layout, spacing"
+  studio-recommends: "visual-hierarchy"
 ---
 # Layout and Grid
 

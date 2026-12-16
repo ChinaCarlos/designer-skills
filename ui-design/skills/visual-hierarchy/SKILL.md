@@ -1,6 +1,9 @@
 ---
 name: visual-hierarchy
 description: Clarify what users notice first, understand next and act on in a screen. Use for competing focal points or unclear primary actions without inventing a new visual style.
+metadata:
+  studio-stages: "structure, visual"
+  studio-keywords: "信息层级, 内容主次, hierarchy"
 ---
 # Visual Hierarchy
 

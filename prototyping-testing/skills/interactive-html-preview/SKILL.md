@@ -1,6 +1,9 @@
 ---
 name: interactive-html-preview
 description: Turn a brief or selected Figma screens into an interactive HTML prototype with mock data. Use for HTML 交互预览, clickable pages, browser demos, H5 or mobile web flows, form behavior and local data changes. Supports standalone coding agents and Figma Agent Studio.
+metadata:
+  studio-stages: "preview"
+  studio-keywords: "HTML, H5, 模拟数据, 假数据, 网页预览, 可点击, mock, preview"
 ---
 # Interactive HTML preview
 
@@ -15,3 +18,10 @@ Choose this skill when the goal is a usable browser demo, including tasks descri
 - **Planning or review only** — supply the interaction map, proposed state and evidence gaps. Respect the requested scope.
 
 Use fictional data, display the important states, and separate a working mock from real integration. Preserve supplied tokens and assets where authorized. Follow [verification rules](references/verification.md) before reporting results. A static flow annotation explains navigation in a design and only executable controls implement it in a browser.
+
+
+## Delivery checks
+
+- List the requested actions in the public plan. For Studio HTML deliveries set plan.requiredActions to the requested supported interactions. Compare the binding report with every action, including actions inside aggregate controls. Fix missing bindings before saving.
+- Filter reset clears input, selection, date range and pagination while preserving saved rows. Treat it separately from resetting all demo data. Check it with results, no matches and after adding a row.
+- A validated binding is static evidence only. Claim browser verification only after exercising controls and checking resulting values. Report anything not tested.

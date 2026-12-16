@@ -1,6 +1,10 @@
 ---
 name: ui-art-direction
 description: Choose a coherent, product-specific visual direction for a new UI or an explicitly requested redesign. Use references, content, composition and assets to establish a representative screen; do not restyle a narrowly scoped edit.
+metadata:
+  studio-stages: "visual"
+  studio-keywords: "彩色, 视觉方向, 风格, visual design"
+  studio-recommends: "typography-scale, color-system"
 ---
 # UI Art Direction
 

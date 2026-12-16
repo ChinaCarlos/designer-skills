@@ -1,6 +1,10 @@
 ---
 name: prototype-strategy
 description: Route UI and prototype tasks by fidelity, scope and stage; select only the methods needed for the next design decision. Use before creating or revising screens, not as a fixed bundle of skills.
+metadata:
+  studio-stages: "plan"
+  studio-keywords: "需求梳理, 任务拆解, fidelity, scope"
+  studio-recommends: "design-reference-intake"
 ---
 # Prototype Strategy
 
@@ -44,3 +48,9 @@ For a multi-screen visual task, create one representative screen and a consequen
 ## Finish with evidence
 
 Separate structural verification from visual review and from actual interaction execution. A successful write does not prove quality. Report what was inspected, the concrete changes made, unresolved limits and actual skill sources. Do not promise perfection or increase skill count as a substitute for improving the result.
+
+
+## Acceptance evidence
+
+- Keep data-only edits scoped to the existing preview. Skip unrelated visual and canvas methods.
+- Compare the requested content and actions with the actual readback. Derive character counters and table totals from displayed data. Separate canvas readback, static bindings, and observed browser interactions in the final summary.

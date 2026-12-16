@@ -1,6 +1,9 @@
 ---
 name: icon-system
 description: Choose and apply a consistent UI icon family, optical sizing and state treatment. Use when an interface needs icons or existing icons are inconsistent; product illustrations are a separate asset decision.
+metadata:
+  studio-stages: "visual, figma"
+  studio-keywords: "图标, 图形, pictogram, icon"
 ---
 # UI Icon System
 

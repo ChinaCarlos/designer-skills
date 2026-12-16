@@ -1,6 +1,9 @@
 ---
 name: design-reference-intake
 description: Read supplied app standards, Figma components and reference screens to identify reusable visual rules and scope-specific exceptions. Use when references exist; do not fabricate a brand system from a single screenshot.
+metadata:
+  studio-stages: "plan, visual"
+  studio-keywords: "品牌规范, 参考稿, design reference"
 ---
 # Design Reference Intake
 

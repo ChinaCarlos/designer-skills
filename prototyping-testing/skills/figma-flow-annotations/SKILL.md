@@ -1,6 +1,10 @@
 ---
 name: figma-flow-annotations
 description: Add editable, labeled transition arrows when creating or updating a Figma prototype or user flow diagram. Use when a control or decision leads to a screen, overlay, return path, or state change. For mapping the logical paths first, use `user-flow-diagram`.
+metadata:
+  studio-stages: "figma, interaction"
+  studio-keywords: "流程箭头, 跳转, 文字标注, 流转, connector"
+  studio-recommends: "user-flow-diagram"
 ---
 # Figma Flow Annotations
 
