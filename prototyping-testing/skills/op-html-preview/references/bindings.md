@@ -22,3 +22,19 @@ Studio supplies the UI libraries. For live OP previews it can load the full Ant 
 - Connect filters to a table and bind form fields, save and close to real actions. Keep loading, no matches, failure, retry and success inside that workflow. Preserve the original list on a failed mutation and keep the typed draft open. Each retry must commit at most once.
 - If a three-state comparison page already exists, preserve its keys. Bind the waiting, empty and failure controls back to the appropriate list, using query for retry. Keep menu and filters visible during normal searches. Retain modal and mask animations until exit completes, respecting reduced motion.
 - Check a known match, an unmatched ID and clear filters. Choose the next-request failure scenario before querying or opening an edit dialog. Verify the submitted filter or draft survives failure, retry and confirm the visible result. Change page and check the direct edit and removal dialogs against a record on that page. Cancel removal without mutating the data. Verify both transitions separately. Reload to discard transient test changes.
+
+## Query feedback and review links
+
+For an existing three-card comparison screen, preserve its three real panel keys. Bind one tap per panel, never a wide button on a one-line hint, spinner dot, icon or title. Use one common target that contains the actual table. If the live schema exposes feedbackState use the following roles, with the real screen, node and target keys.
+
+```json
+[
+  {"screen":"states","node":"waiting","kind":"tap","feedbackState":"loading","action":"navigate","target":"list","label":"返回列表"},
+  {"screen":"states","node":"empty","kind":"tap","feedbackState":"empty","action":"reset","target":"list","label":"清空筛选并返回"},
+  {"screen":"states","node":"failed","kind":"tap","feedbackState":"error","action":"query","target":"list","label":"重新查询","icon":"ReloadOutlined"}
+]
+```
+
+When the live schema lacks feedbackState omit that property and keep the same three roles and list destination. Do not rename an existing design to fit an example. Let the renderer align the three status icons, descriptions and content-sized 32 px actions. Verify that clearing filters leaves the dataset intact, that retry reuses the submitted criteria, and that returning selects the correct menu item. Confirm the true button dimensions in the browser when available. Distinguish binding validation from actual browser tests.
+
+For follow-up work on this preview, read the current project first. Update it using its current base version and verify the returned version. Do not create a new project or restore an old revision to make a change. The runtime provides the active local address. Do not paste its access path into persistent chat messages.
