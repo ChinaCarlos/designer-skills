@@ -16,7 +16,7 @@ For custom overlays set createTarget, editTarget or removeTarget on the table. B
 
 ## OP preview checks
 
-Studio supplies the UI libraries. For live OP previews it can load the full Ant Design 4 bundle and matching icons from a pinned CDN with integrity checks. Use only controls in the live schema. Where supported, add an icon name such as SearchOutlined to a button and keep a text label for offline use. Never put script tags, remote resources or URLs into bindings.
+Studio supplies the UI libraries. For live OP previews it can load the full Ant Design 6 bundle and matching icons from a pinned CDN with integrity checks. Use only controls in the live schema. Where supported, add an icon name such as SearchOutlined to a button and keep a text label for offline use. Never put script tags, remote resources or URLs into bindings.
 
 - Use the host's page and scenario selectors for direct inspection. Do not recreate these controls on the design. Keep the preview free of layer editing tools. Retain business form editing.
 - Connect filters to a table and bind form fields, save and close to real actions. Keep loading, no matches, failure, retry and success inside that workflow. Preserve the original list on a failed mutation and keep the typed draft open. Each retry must commit at most once.

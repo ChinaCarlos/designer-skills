@@ -1,24 +1,14 @@
-# Layout and theme rules
+# Ant Design desktop prototypes
 
-Use these desktop defaults when the brief leaves the system open. Adapt to the team's components and tokens. Preserve structure in grayscale.
+Follow [For Agents](https://ant.design/docs/react/for-agents.md), the [official antd skill](https://github.com/ant-design/ant-design-cli/blob/main/skills/antd/SKILL.md) and [Ant Design language and tokens](https://ant.design/design.md). Use version-matched props, demos, semantic slots and defaults. If the CLI is already available, look up the specific component with `antd info Table --format json`, `antd demo Table basic --format json` and `antd token Table --format json`. In a drawing-only environment use the host's component specs and the guidance below. Never require a CLI install to draw a prototype.
 
-## Dimension the actual page
+## Figma
+- Start with the operator's job and records. Use Layout, an inline Menu only when hierarchy matters, Tabs for alternate collections, a Form for submitted filters, a toolbar, and Table with Pagination for datasets. Skip irrelevant furniture. Use stable editable keys and semantic roles such as menu, tab, input, button, buttonLabel, tableHeader and tableRow. Keep navigation and selected state consistent across frames.
+- Use the supplied viewport or start at 1440 px. Fit a 24-column grid into the remaining content width. Use 16 or 24 px gutters, 8 px action gaps and 24 px page padding as starting points. Measure labels and leave room for the pager and horizontal scroll. Wrap a field together with its label. Keep one primary action per action group.
+- Inherit host tokens. Default light reference values are primary #1677FF, hover #4096FF, pressed #0958D9, selection surface #E6F4FF, layout #F5F5F5, surface #FFFFFF, border #D9D9D9 and danger #FF4D4F. Use 14/22 px text, 32 px controls and 6 px control radius. Use default Ant Design Icons such as SearchOutlined, PlusOutlined and DeleteOutlined with accessible names. Treat explicit grayscale requests as wireframes.
+- Keep data and interaction decisions legible. Show real field names, a representative record, form errors, recovery and exits. Keep feedback associated with the affected view. Avoid drawing a second copy of the entire screen for every small state. Bind live behavior separately in HTML.
 
-At 1440 px reserve a 210 px rail and 24 px main insets. The content width is 1182 px. Keep one outer inset and 16 px between tab, filter and table regions. Avoid placing extra headings or summary cards above a routine list. Let long menus scroll independently. Use 40–44 px rows, aligned labels, a visible caret for groups, a pale current background and a 3 px active indicator.
-
-Use 16 px tab labels and a clear active rule. Keep the query action last in the filter row, right aligned with the table toolbar. Start with 14 px vertical and 16 px horizontal filter padding. Keep each label and input together with a 6 px gap. Reserve 88 px for search, about 176 px for short inputs and 260 px for a date range. Allow full pairs to wrap and move the table down when the filter grows.
-
-Use a 12 px top and 16 px side inset in the table card. Place primary creation and batch actions at the upper right. Reserve the rightmost column for actions on one line. Allow horizontal scrolling when needed. Use 24 px vertical and 16 px horizontal cell padding in a spacious list. Only tighten density where the product requires it. Put record total and pagination together at bottom left.
-
-## Sample Ant Design 4 roles
-
-| Role | Default | Interaction |
-| --- | --- | --- |
-| Navigation, links and field focus | #F85515 | #FF6B2E hover, single warm focus ring |
-| Solid primary action | #6366F1 | #818CF8 hover, #4F46E5 pressed, white label |
-| Selection | #FF8F45 | #FFA05C hover, #F07A30 active |
-| Text and support | #1F2937 and #6B7280 | 14 px body, 21 px line, 13 px helper |
-| Page, cards and lines | #F5F7FA, #FFFFFF, #E5E7EB | 8 px card corners, light shadow |
-| Success, warning, danger | #52C41A, #FAAD14, #FF4D4F | Pair color with explicit text and icons |
-
-Measure text contrast against its actual background. Darken foreground variants when needed. Keep controls 32 px high with 2 px corners and a visible neutral outline. Preserve native error and disabled semantics. Verify focused, hovered, selected and disabled states in the portal as well as the page.
+## Verify the actual canvas
+- For default-size controls check 32 px height, 6 px radius, 14/22 text and visible 1 px borders. Use the divider role for horizontal rules, the selected tab underline and row separators. Check the selected menu background and error stroke. Reuse the matching Ant Design vector icons when available.
+- Show a detached white dialog on a neutral surround with enough room for its shadow. In a full-page modal state place the mask behind the panel. Keep field errors inline with a reserved line of space. Describe transient success via a flow note when it does not need its own frame.
+- Read the generated nodes and inspect a screenshot at target width. Compare measured values to the default tokens. Review intentional overrides separately from unintentional drift. Verify that the annotation group is locked and the editable controls remain accessible. Correct deviations before creating further variants.

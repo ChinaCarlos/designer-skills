@@ -13,7 +13,7 @@
 - **figma-native-ui** — 按真实工具能力构建可编辑 Figma UI，补齐字体、渐变、布局等属性并检查实际画面；不假设其他 MCP 的接口可用。
 - **heuristic-evaluation** — 根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。
 - **interactive-html-preview** — 从需求或 Figma 选区生成可操作的 HTML 预览，区分 Studio 工具和独立网页交付。
-- **op-html-preview** — 为后台 HTML 预览绑定表格、筛选、表单和批量操作，使用模拟数据验证交互。
+- **op-html-preview** — 用 Ant Design 6、配套图标和 Day.js 实现后台 HTML 交互，验证筛选、编辑和批量操作。
 - **parallel-concepts** — 针对同一问题并行探索多种方案，让差异体现在用户行动而非仅换视觉风格。后续方案选择使用 `concept-selection`。
 - **prototype-strategy** — 按任务、保真度和阶段选择技能，仅预读轻量调度入口；专项方法按需读取，不再固定加载整组技能。
 - **test-scenario** — 编写场景、任务、成功标准和观察要点。整体研究规划使用 `usability-test-plan` (design-research)。

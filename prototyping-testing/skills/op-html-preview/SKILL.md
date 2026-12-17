@@ -9,15 +9,15 @@ metadata:
 ---
 # OP HTML preview
 
-Use for operator-facing workflows. Prefer verified project rules over example tokens. If a team-specific OP skill is present, use its theme and feature exceptions. Preserve the supplied design. Avoid changing a pinned canvas.
+Use for operator-facing workflows. Use Ant Design 6 default light controls and Ant Design Icons for every admin prototype. Project names never activate custom palettes. Preserve the supplied design. Avoid changing a pinned canvas.
 
 In a conversation with several projects, match the requested feature to its name, source and latest version. For a new independent admin feature, keep previous previews intact. For a combined design and demo, verify Figma before binding the new screens. Use this skill only for the interactive stage.
 
 ## Workflow
 
-Use the resolved project tokens for the actual Ant Design controls when the preview host supports them. Compare primary and hover colors, menu selection, input focus, body font and line height, table header, row height, disabled controls, danger actions, modal corners and mask with the rendered design. Check portals outside the main page container. Explicit local exceptions stay local. Verify target controls with browser computed styles where available and report any untested states separately.
+Follow [Ant Design for Agents](https://ant.design/docs/react/for-agents.md). Check the current component API and [design defaults](https://ant.design/design.md) before generating code. Use native defaults for components and popups. Compare primary and hover colors, menu selection, input focus, body font and line height, table header, row height, disabled controls, danger actions, modal corners and mask with the rendered design. Check portals outside the main page container. Explicit local exceptions stay local. Verify target controls with browser computed styles where available and report any untested states separately.
 
-- For Figma Agent Studio, read [binding rules](references/bindings.md) and compare the [sample patch](references/example.json) against the current tool schema. Use real keys. For standalone code use the existing stack, or semantic HTML and local state if none is present. The interactive-html-preview skill has general HTML and verification rules when available.
+- For Figma Agent Studio, read [binding rules](references/bindings.md) and compare the [sample patch](references/example.json) against the current tool schema. Use real keys. For standalone React prototypes use antd 6, @ant-design/icons 6 and Day.js. Use Menu and Tabs items, Select options, Table pagination.placement, Modal open and destroyOnHidden, and Alert title. Avoid legacy selector overrides. The interactive-html-preview skill has general HTML and verification rules when available.
 - Apply [component rules](references/components.md) to the requested controls. Keep layout geometry consistent with the design. Confirm that menus, options and dates use the same theme in floating layers.
 - Start with the normal list. Check one known ID, no matches, tab and filter reset, invalid input, cancel and commit. Test removal with one and multiple records. Prove that the right IDs changed. State whether the result is a proposed binding, a saved preview or a browser-tested flow.
 

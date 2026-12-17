@@ -17,7 +17,7 @@
 - **law-of-similarity** — 运用相似原则，通过色彩、形状和大小表示同类元素。间距分组使用 `law-of-proximity`。
 - **layout-grid** — 定义列数、栏间距、外边距及断点行为。组件内部间距使用 `spacing-system`；跨设备适配使用 `responsive-design`。
 - **mobile-app-foundation** — 把移动端规范应用到页面、列表、按钮、头像及明暗主题。
-- **op-admin-design** — 规划 OP 后台的菜单、筛选、表格、权限和弹窗，检查组件布局与状态。
+- **op-admin-design** — 用 Ant Design 6 默认主题制作可编辑的后台原型，检查菜单、筛选、表格和弹窗。
 - **platform-conventions** — 遵循 iOS 与 Android 的平台规范，明确差异及可统一之处。断点适配使用 `responsive-design`；沿用熟悉的产品模式使用 `jakobs-law` (interaction-design)。
 - **readable-measure** — 规划适合阅读的文本行长与容器宽度。字体大小和行高体系使用 `typography-scale`。
 - **responsive-design** — 设计适应不同屏幕尺寸和输入方式的布局与交互。列网格使用 `layout-grid`；平台专属模式使用 `platform-conventions`。

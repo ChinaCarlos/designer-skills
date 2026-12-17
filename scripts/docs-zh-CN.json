@@ -499,7 +499,7 @@
       "situation": "将已确定的设计方案绘制或精修到 Figma"
     },
     "ui-design/op-admin-design": {
-      "description": "规划 OP 后台的菜单、筛选、表格、权限和弹窗，检查组件布局与状态。",
+      "description": "用 Ant Design 6 默认主题制作可编辑的后台原型，检查菜单、筛选、表格和弹窗。",
       "situation": "需要把后台管理需求画成可编辑的页面与确认弹窗"
     },
     "ui-design/mobile-app-foundation": {
@@ -511,7 +511,7 @@
       "situation": "需要确定移动端弹层的尺寸、焦点、键盘和返回状态"
     },
     "prototyping-testing/op-html-preview": {
-      "description": "为后台 HTML 预览绑定表格、筛选、表单和批量操作，使用模拟数据验证交互。",
+      "description": "用 Ant Design 6、配套图标和 Day.js 实现后台 HTML 交互，验证筛选、编辑和批量操作。",
       "situation": "需要可查询、编辑和批量移除的 OP 后台交互预览"
     },
     "prototyping-testing/interactive-html-preview": {

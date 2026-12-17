@@ -11,7 +11,7 @@
 | 先把产品想法画清楚 | [prototype-strategy](prototyping-testing/skills/prototype-strategy/SKILL.md)、[wireframe-spec](prototyping-testing/skills/wireframe-spec/SKILL.md) | 页面结构、主要操作与异常分支 |
 | 生成彩色 UI | [ui-art-direction](ui-design/skills/ui-art-direction/SKILL.md)、[figma-native-ui](prototyping-testing/skills/figma-native-ui/SKILL.md) | 带真实文案、组件状态和图标的可编辑画板 |
 | 在画板旁标注交互 | [figma-flow-annotations](prototyping-testing/skills/figma-flow-annotations/SKILL.md) | 触发条件、方向箭头和返回路径 |
-| 设计运营后台 | [op-admin-design](ui-design/skills/op-admin-design/SKILL.md) | 导航、筛选、表格、批量操作、确认弹窗 |
+| 设计运营后台 | [op-admin-design](ui-design/skills/op-admin-design/SKILL.md) | Ant Design 6 默认主题、导航、筛选、表格和弹窗 |
 | 演示后台实际操作 | [op-html-preview](prototyping-testing/skills/op-html-preview/SKILL.md) | 可查询、分页、编辑、取消、移除的模拟数据 |
 | 设计日常 App 页面 | [mobile-app-foundation](ui-design/skills/mobile-app-foundation/SKILL.md)、[mobile-app-overlays](interaction-design/skills/mobile-app-overlays/SKILL.md) | 明暗主题、列表、底部面板、弹窗与返回状态 |
 | 开发可点击的 H5 或移动网页 | [interactive-html-preview](prototyping-testing/skills/interactive-html-preview/SKILL.md) | 可运行 HTML、模拟状态和[交互验收清单](prototyping-testing/skills/interactive-html-preview/references/verification.md) |
@@ -98,7 +98,7 @@ Gemini CLI 可以使用 [.gemini/extensions](.gemini/extensions) 中对应的扩
 
 ## 团队规范与规则
 
-- [后台布局与主题](ui-design/skills/op-admin-design/references/layout-and-theme.md) · [组件检查表](ui-design/skills/op-admin-design/references/component-review.md) · [弹窗规则](ui-design/skills/op-admin-design/references/dialogs.md)
+- [后台原型与 Ant Design 规范](ui-design/skills/op-admin-design/references/layout-and-theme.md) · [组件检查表](ui-design/skills/op-admin-design/references/component-review.md) · [弹窗规则](ui-design/skills/op-admin-design/references/dialogs.md)
 - [移动端页面](ui-design/skills/mobile-app-foundation/references/screen-rules.md) · [弹层与返回](interaction-design/skills/mobile-app-overlays/references/overlay-rules.md)
 - [OP 交互绑定](prototyping-testing/skills/op-html-preview/references/bindings.md) · [组件实现](prototyping-testing/skills/op-html-preview/references/components.md) · [网页开发](prototyping-testing/skills/interactive-html-preview/references/html-rules.md)
 
