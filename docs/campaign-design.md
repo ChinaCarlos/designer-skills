@@ -12,6 +12,6 @@
 
 ## 复用和验收
 
-使用项目内的基础包脚本可打包全部推荐方法。仅更新 H5 时运行 `python3 scripts/package-foundation.py --campaign-only --output h5-skills.zip`。将 ZIP 导入 Studio 设置中的 Skills。用户指定的方法和安装的专业技能优先，UI UX Pro Max 仍为可选扩展。候选清单表示可用的方法，读取记录才能证明正文被加载。
+Studio 的内置基础技能已覆盖移动与活动 H5。调试未发布的 H5 修改时可运行 `python3 scripts/package-foundation.py --campaign-only --output h5-skills.zip`。将 ZIP 导入 Studio 设置中的 Skills，调试完成后卸载临时包。用户指定的方法和安装的专业技能优先，UI UX Pro Max 仍为可选扩展。候选清单表示可用的方法，读取记录才能证明正文被加载。
 
 建议用音乐节集章与限时商城作为两个不同题材。前者验证任务、舞台和纪念票联动，后者验证库存、优惠、余额和背包联动。检查仅改数据、预约列表、后台和精确复刻是否保持原设计。多次独立生成并记录真实预览和未通过项，避免将一个成功样稿当成稳定性证明。

@@ -1,0 +1,39 @@
+{
+  "general": [
+    "design-systems/skills/component-spec",
+    "design-systems/skills/icon-system",
+    "prototyping-testing/skills/design-reference-intake",
+    "prototyping-testing/skills/figma-flow-annotations",
+    "prototyping-testing/skills/figma-native-ui",
+    "prototyping-testing/skills/interactive-html-preview",
+    "prototyping-testing/skills/prototype-strategy",
+    "prototyping-testing/skills/user-flow-diagram",
+    "prototyping-testing/skills/wireframe-spec",
+    "ui-design/skills/color-system",
+    "ui-design/skills/layout-grid",
+    "ui-design/skills/typography-scale",
+    "ui-design/skills/ui-art-direction",
+    "ui-design/skills/visual-hierarchy",
+    "visual-critique/skills/critique-composition"
+  ],
+  "op": [
+    "prototyping-testing/skills/op-html-preview",
+    "ui-design/skills/op-admin-design"
+  ],
+  "h5": [
+    "prototyping-testing/skills/business-logic-design",
+    "prototyping-testing/skills/campaign-asset-planning",
+    "prototyping-testing/skills/campaign-creative-concept",
+    "prototyping-testing/skills/campaign-h5-art-direction",
+    "prototyping-testing/skills/campaign-interaction-feel",
+    "prototyping-testing/skills/campaign-key-visual",
+    "prototyping-testing/skills/campaign-motion-design",
+    "prototyping-testing/skills/campaign-visual-review",
+    "prototyping-testing/skills/interaction-verification",
+    "prototyping-testing/skills/interactive-web-implementation",
+    "prototyping-testing/skills/mobile-web-art-direction",
+    "prototyping-testing/skills/mock-data-design",
+    "prototyping-testing/skills/prototype-to-ui",
+    "prototyping-testing/skills/visual-quality-review"
+  ]
+}

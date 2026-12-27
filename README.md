@@ -19,7 +19,7 @@
 ## 在 Figma Agent Studio 中使用
 
 1. 按 [Studio 快速开始](https://github.com/ChinaCarlos/figma-agent-studio/blob/main/docs/quick-start.md) 启动本地服务并打开插件。写入 Figma 前确认 Bridge 已连接。
-2. 打开「设置 → Skills 技能库」。如果已经有本仓库，点「更新索引」。首次添加时填入 `https://github.com/ChinaCarlos/designer-skills`，选择主分支 `main` 并建立索引。
+2. 打开「设置 → Skills 技能库」。看到「内置基础技能」就可以直接使用通用、OP 和 H5 方法。需要扩展时，已有仓库点「更新索引」，首次添加填入 `https://github.com/ChinaCarlos/designer-skills`，选择主分支 `main` 并建立索引。
 3. 在需求里说明交付物，例如“只画 App 灰度线框，不需要 HTML”或“给运营后台增加可点击的 HTML 预览，支持查询、重置和新增”。Studio 根据任务选择步骤，具体能力取决于所安装的版本和可用工具。
 4. 查看任务里的技能读取记录。Studio 先读取轻量入口，再根据需要检索正文和参考文件。可以手动下载或更新。已经启动的任务继续使用原版本。市场还包含[外部集合](docs/collections.md)，界面的总数可能高于本仓库数量。
 
@@ -36,9 +36,11 @@
 
 在同一个项目里，可以先要求“设计一页会员列表和新增弹窗，主色用紫色”，接着要求“只把新增按钮改为创建会员”，再要求“恢复上一版配色，保留新文案”。恢复设计规范只涉及对应参数。网页预览有自己的版本号。没有项目工具的助手可以在上下文中传递相同约定，无法据此承诺已写入或恢复文件。
 
-### 本地导入基础包
+### Studio 内置库与本地调试
 
-想先试用常用方法时，在本仓库根目录运行 `python3 scripts/package-foundation.py --output designer-foundation-skills.zip`。在 Studio 的 Skills 设置里上传 ZIP。基础包包含 31 项，涵盖原型、视觉、Figma、流程标注、评审、通用 HTML 和 OP 预览。营销 H5 的 7 项专项方法按需检索，覆盖创意、主视觉、素材、反馈、动效与评审。详细流程见 [营销活动设计](docs/campaign-design.md)。
+[基础清单](foundation.json)由 Studio 固定到一个公开提交。通用设计 15 项，OP / Ant Design 6 共 2 项，移动与营销 H5 共 14 项。内置正文随 Runtime 更新，普通使用无需导入 ZIP。同名技能优先采用最近导入的本地版本，其次使用内置版本，最后按 GitHub 来源顺序选择。
+
+旧版 Studio 或试验未发布修改时，在本仓库根目录运行 `python3 scripts/package-foundation.py --output designer-foundation-skills.zip`。在 Studio 的 Skills 设置里上传 ZIP。测试结束后卸载该副本，避免覆盖后续内置更新。营销 H5 的 7 项专项方法按需检索，覆盖创意、主视觉、素材、反馈、动效与评审。详细流程见 [营销活动设计](docs/campaign-design.md)。
 
 基础技能通过 `studio-keywords` 和 `studio-stages` 提示常见说法与适用阶段，部分技能还声明可搭配或替代的方法。自定义技能仍可只提供名称、描述和正文。更新 GitHub 来源后重新建立索引，本地包则上传新版本。可先停用旧包，在「技能匹配测试」中核对来源和版本。只有实际读取才会出现在任务的技能读取记录里。
 
