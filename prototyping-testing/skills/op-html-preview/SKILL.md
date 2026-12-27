@@ -13,6 +13,10 @@ Use for operator-facing workflows. Use Ant Design 6 default light controls and A
 
 In a conversation with several projects, match the requested feature to its name, source and latest version. For a new independent admin feature, keep previous previews intact. For a combined design and demo, verify Figma before binding the new screens. Use this skill only for the interactive stage.
 
+## Responsive layout
+
+Apply [responsive layout rules](references/responsive-layout.md) to list screens. Keep filters and tables in natural page flow. Default to 10 records per page. Preserve the source prototype and any explicit page size.
+
 ## Workflow
 
 Follow Ant Design for Agents. Check the current component API and design defaults before generating code. Use native defaults for components and popups. Compare primary and hover colors, menu selection, input focus, body font and line height, table header, row height, disabled controls, danger actions, modal corners and mask with the rendered design. Check portals outside the main page container. Explicit local exceptions stay local. Verify target controls with browser computed styles where available and report any untested states separately.
@@ -27,3 +31,7 @@ Follow Ant Design for Agents. Check the current component API and design default
 - List the requested actions in the public plan. For Studio HTML deliveries set plan.requiredActions to the requested supported interactions. Compare the binding report with every action, including actions inside aggregate controls. Fix missing bindings before saving.
 - Filter reset clears input, selection, date range and pagination while preserving saved rows. Treat it separately from resetting all demo data. Check it with results, no matches and after adding a row.
 - A validated binding is static evidence only. Claim browser verification only after exercising controls and checking resulting values. Report anything not tested.
+
+## Required admin preview review
+
+Use the component reference to compare each bound region with the source. Render each title and each inset once. Keep ordinary form labels including units on one line. Verify prefill, validation, cancel, failure and retry on actual mock data. Distinguish schema validation, DOM tests and browser observations.

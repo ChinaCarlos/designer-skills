@@ -1,6 +1,6 @@
 # 技能索引
 
-共 **134 个技能**，按实际工作场景组织，方便选择。
+共 **135 个技能**，按实际工作场景组织，方便选择。
 
 知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
@@ -196,7 +196,7 @@ Use the form-design skill.
 | 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
 | 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### 验证 (36)
+### 验证 (37)
 
 通过用户测试、启发式评估和视觉评审检查设计效果。
 
@@ -224,6 +224,7 @@ Use the form-design skill.
 | 已有 APP 规范或参考设计稿，需要用于后续设计 | `design-reference-intake` | prototyping-testing |
 | 绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转 | `figma-flow-annotations` | prototyping-testing |
 | 将已确定的设计方案绘制或精修到 Figma | `figma-native-ui` | prototyping-testing |
+| 新建 Figma 原型，或为现有原型补充需求背景、需求文档与评审说明 | `figma-prototype-documentation` | prototyping-testing |
 | 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
 | 可点击的网页需要逐条验证操作结果 | `interaction-verification` | prototyping-testing |
 | 需要在浏览器体验 H5、移动网页或已有原型，并核对状态变化 | `interactive-html-preview` | prototyping-testing |

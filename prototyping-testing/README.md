@@ -2,7 +2,7 @@
 
 通过原型策略、可用性测试、启发式评估和 A/B 实验，规划并验证设计方案。
 
-## 技能（29）
+## 技能（30）
 
 - **a-b-test-design** — 制定 A/B 实验的假设、变体、主要指标和样本量。定性观察行为使用 `test-scenario`。
 - **accessibility-test-plan** — 规划辅助技术、参与者标准、WCAG 覆盖和测试流程。专家自行评估设计使用 `accessibility-audit` (design-systems)。
@@ -19,6 +19,7 @@
 - **design-reference-intake** — 读取用户提供的 APP 规范、Figma 组件和参考稿，区分明确规则、重复特征、局部例外与推测。
 - **figma-flow-annotations** — 在 Figma 原型和流程图上，用可编辑箭头和文字标明控件、触发条件与目标页面或弹窗。优先与原型同组，独立标注组需锁定。
 - **figma-native-ui** — 按真实工具能力构建可编辑 Figma UI，补齐字体、渐变、布局等属性并检查实际画面；不假设其他 MCP 的接口可用。
+- **figma-prototype-documentation** — 在 Figma 总原型上方先写需求背景，说明要解决的问题，再列出需求文档。下方写备注、待确认问题与注意事项。文字可编辑，与页面和流程箭头放在同一分区。
 - **heuristic-evaluation** — 根据启发式原则评估设计，标注问题严重程度并给出建议。团队讨论式评审使用 `design-critique` (design-ops)。
 - **interaction-verification** — 用操作和可见结果验证主链路、反馈、异常与重试。
 - **interactive-html-preview** — 从需求或 Figma 选区生成可操作的 HTML 预览，区分 Studio 工具和独立网页交付。

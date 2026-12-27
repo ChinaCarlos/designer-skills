@@ -2,7 +2,7 @@
 
 给产品、运营、设计师和开发者使用的 AI 设计方法库。你可以在 [Figma Agent Studio](https://github.com/ChinaCarlos/figma-agent-studio) 里从需求生成可编辑原型，也可以让日常使用的 AI Agent 写交互规格、制作 HTML 演示或检查现有界面。
 
-**本仓库包含 134 个技能、34 个命令，分属 9 个插件。** [按任务查找全部技能](INDEX.md) · [Figma 插件与本地服务](https://github.com/ChinaCarlos/figma-agent-studio) · [独立 HTML 开发规则](prototyping-testing/skills/interactive-html-preview/references/html-rules.md)
+**本仓库包含 135 个技能、34 个命令，分属 9 个插件。** [按任务查找全部技能](INDEX.md) · [Figma 插件与本地服务](https://github.com/ChinaCarlos/figma-agent-studio) · [独立 HTML 开发规则](prototyping-testing/skills/interactive-html-preview/references/html-rules.md)
 
 ## 按任务选技能
 
@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 先把产品想法画清楚 | [prototype-strategy](prototyping-testing/skills/prototype-strategy/SKILL.md)、[wireframe-spec](prototyping-testing/skills/wireframe-spec/SKILL.md) | 页面结构、主要操作与异常分支 |
 | 生成彩色 UI | [ui-art-direction](ui-design/skills/ui-art-direction/SKILL.md)、[figma-native-ui](prototyping-testing/skills/figma-native-ui/SKILL.md) | 带真实文案、组件状态和图标的可编辑画板 |
+| 给总原型补充产品说明 | [figma-prototype-documentation](prototyping-testing/skills/figma-prototype-documentation/SKILL.md) | 上方的需求背景与需求文档，下方的备注、待确认问题和注意事项 |
 | 在画板旁标注交互 | [figma-flow-annotations](prototyping-testing/skills/figma-flow-annotations/SKILL.md) | 触发条件、方向箭头和返回路径 |
 | 设计运营后台 | [op-admin-design](ui-design/skills/op-admin-design/SKILL.md) | Ant Design 6 默认主题、导航、筛选、表格和弹窗 |
 | 演示后台实际操作 | [op-html-preview](prototyping-testing/skills/op-html-preview/SKILL.md) | 可查询、分页、编辑、取消、移除的模拟数据 |
@@ -117,7 +118,7 @@ Gemini CLI 可以使用 [.gemini/extensions](.gemini/extensions) 中对应的扩
 | ui-design | 22 | 5 | 视觉方向、后台和移动端布局 |
 | interaction-design | 23 | 5 | 表单、交互状态与移动弹层 |
 | design-systems | 11 | 3 | 组件、图标、主题和变量 |
-| prototyping-testing | 29 | 5 | Figma 原型、流程标注和 HTML 演示 |
+| prototyping-testing | 30 | 5 | Figma 原型、流程标注和 HTML 演示 |
 | visual-critique | 7 | 2 | 视觉评审和问题定位 |
 | design-ops | 9 | 3 | 协作、交付规格与评审 |
 | designer-toolkit | 7 | 4 | 任务选择、文案与沟通 |

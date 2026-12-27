@@ -10,7 +10,7 @@ Check tool availability before calling. If the user requested Studio and the hos
 
 ## Control choices
 
-Use menu items with group, selected and target where destinations exist. Tabs need a destination or a field and per-item value matching data. Filters use fields present on the same screen's table. Do not add a redundant table search. Use add, edit, delete, batch, filter or toggle operations as needed. A toggle requires a boolean field. Prefer built-in table dialogs when separate screens do not exist.
+Use menu items with group, selected and target where destinations exist. Tabs need a destination or a field and per-item value matching data. Default to table.pageSize 10 unless explicitly configured. Show at least one additional row for a pagination test. Do not infer page size from sample rows on a static canvas. Filters use fields present on the same screen's table. Do not add a redundant table search. Use add, edit, delete, batch, filter or toggle operations as needed. A toggle requires a boolean field. Prefer built-in table dialogs when separate screens do not exist.
 
 For custom overlays set createTarget, editTarget or removeTarget on the table. Bind save and close actions for a form. Use required fields, a matching row key and disabled for immutable fields. An identity control needs the ID field and nameField. For a removal overlay with a single root bind confirmation to that panel with a {count} label, impact message and record fields. It provides cancel and confirm itself. Otherwise map individual confirmRemove and close actions and display a live count. Avoid nesting two confirmations. Check the live schema before using newer control types.
 

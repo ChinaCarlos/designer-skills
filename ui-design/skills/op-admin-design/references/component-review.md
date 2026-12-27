@@ -15,3 +15,19 @@ Inspect only the families used by this task. Separate visual inspection from exe
 | Tag, badge, progress, card, descriptions | Express meaning with text and semantic color. Avoid repeated cards. Use unbordered key/value content for read-only facts. Identity uses a separate presentation. | Long names wrap. Numeric progress agrees with the field. |
 | Popover, tooltip, popconfirm, collapse | Tooltip is short, supports focus. Popover may hold longer help. Collapse retains a readable header. A destructive action uses a full confirmation with affected scope. | Never put the only explanation inside hover. Check close and cancel without mutation. |
 | Layout, divider, icons, space, typography | Use actual vectors, editable labels, restrained neutral separators and consistent alignment. Keep unrelated controls out of the page. | Inspect at actual size and reduced width. Check the right edge and popup clipping. |
+
+## Figma and HTML comparison at 1x
+
+| Family | Prototype geometry | Verify in the preview |
+| --- | --- | --- |
+| Menu, tabs, breadcrumb | 40 px menu row, selected background, one heading, tab ink aligned to label | Correct active destination and keyboard focus, all tab clears filter |
+| Buttons and links | 24/32/40 px heights, 4/6/8 radii, default 16 px horizontal inset including border, 8 px action gap | Distinct neutral, primary and danger. Disable repeat submits |
+| Input, number, autocomplete, select | 32 px tall, text starts 12 px inside, 14/22 type, reserve clear and suffix icons | Input validation, options, numeric bounds, clear, long values |
+| Text area, multi-select, upload | Grow for content, reserve room for chips, names and errors | Clearing, selection overflow, removal, no actual upload |
+| Date, time and ranges | 152 px date, 200 px date-time, 260 px range as starting widths | Calendar opens unclipped, valid order, reset clears both bounds |
+| Checkbox, radio, switch, slider | 16 px choices, 44 × 22 switch, group spacing 8–16 px | Keyboard, selection, disabled state, meaningful limits |
+| Table, pagination | Normal single line 55 px with 16 px cell padding. Middle 47 px with 12 px vertical and 8 px horizontal. Pager 32 px with 8 px gaps | Match density, page reset, selection, long cells, counts and empty results |
+| Tag, badge, progress | Short labels with text and stable status colors | Include state in text and handle zero |
+| Tooltip, dropdown, popover, collapse | Anchor to visible controls and allow space to expand | Hover, click, focus, escape and scrolling |
+| Form, modal, confirmation | Use dialog rules, one mask, aligned footer and full row for inline validation | Focus the first invalid field, prefill selected record, cancel without mutation, retry retains draft |
+| Message, Alert, Result, Spin, Empty | Keep feedback local to the affected region | One transient message, persistent recovery action, no duplicate notifications |
