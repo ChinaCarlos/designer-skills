@@ -1,6 +1,6 @@
 # 技能索引
 
-共 **120 个技能**，按实际工作场景组织，方便选择。
+共 **134 个技能**，按实际工作场景组织，方便选择。
 
 知道要做什么但不了解技能名称时，先看“从这里开始”；两个技能看起来相近时，查看“容易混淆的技能”；也可以使用 Ctrl-F 搜索下方完整表格。
 
@@ -196,7 +196,7 @@ Use the form-design skill.
 | 需要记录反复出现的解决方案 | `pattern-library` | design-systems |
 | 同一设计系统需要支持多个主题 | `theming-system` | design-systems |
 
-### 验证 (22)
+### 验证 (36)
 
 通过用户测试、启发式评估和视觉评审检查设计效果。
 
@@ -204,6 +204,14 @@ Use the form-design skill.
 | --- | --- | --- |
 | 改动可以通过较大规模的定量数据衡量 | `a-b-test-design` | prototyping-testing |
 | 需要邀请真实辅助技术用户参与测试 | `accessibility-test-plan` | prototyping-testing |
+| 玩法没有现成模板，需要按规则实现交互 | `business-logic-design` | prototyping-testing |
+| 营销 H5 需要素材规划 | `campaign-asset-planning` | prototyping-testing |
+| 营销 H5 需要创意方向 | `campaign-creative-concept` | prototyping-testing |
+| 活动原型需要升级为商业化 H5 体验 | `campaign-h5-art-direction` | prototyping-testing |
+| 营销 H5 需要操作反馈 | `campaign-interaction-feel` | prototyping-testing |
+| 营销 H5 需要活动主视觉 | `campaign-key-visual` | prototyping-testing |
+| 营销 H5 需要活动动效 | `campaign-motion-design` | prototyping-testing |
+| 营销 H5 需要营销视觉验收 | `campaign-visual-review` | prototyping-testing |
 | 需要验证用户是否能找到入口 | `click-test-plan` | prototyping-testing |
 | 需要在同一问题的多个方案中做选择 | `concept-selection` | prototyping-testing |
 | 需要检查现有页面的操作是否易发现 | `critique-affordance` | visual-critique |
@@ -217,12 +225,18 @@ Use the form-design skill.
 | 绘制或更新 Figma 原型，需要说明按钮、弹窗和页面如何流转 | `figma-flow-annotations` | prototyping-testing |
 | 将已确定的设计方案绘制或精修到 Figma | `figma-native-ui` | prototyping-testing |
 | 需要专家依据通用原则评估界面 | `heuristic-evaluation` | prototyping-testing |
+| 可点击的网页需要逐条验证操作结果 | `interaction-verification` | prototyping-testing |
 | 需要在浏览器体验 H5、移动网页或已有原型，并核对状态变化 | `interactive-html-preview` | prototyping-testing |
+| 要把原型和业务规则实现成可运行的独立网页 | `interactive-web-implementation` | prototyping-testing |
+| 原型只有信息结构，预览需要重新设计视觉层次 | `mobile-web-art-direction` | prototyping-testing |
+| 需演示跨页数据联动、边界条件或失败重试 | `mock-data-design` | prototyping-testing |
 | 需要可查询、编辑和批量移除的 OP 后台交互预览 | `op-html-preview` | prototyping-testing |
 | 团队只有一个方向，正准备直接细化 | `parallel-concepts` | prototyping-testing |
 | 需要选择新建、局部修改、纯原型或彩色 UI 的工作流程 | `prototype-strategy` | prototyping-testing |
+| 需要将已有原型转为可交互的移动页面 | `prototype-to-ui` | prototyping-testing |
 | 已有研究计划，需要编写具体测试任务 | `test-scenario` | prototyping-testing |
 | 需要绘制页面级路径和分支 | `user-flow-diagram` | prototyping-testing |
+| 需要检查移动网页是否达到设计图效果 | `visual-quality-review` | prototyping-testing |
 | 需要在视觉细化前明确页面结构 | `wireframe-spec` | prototyping-testing |
 
 ### 交付与沟通 (16)

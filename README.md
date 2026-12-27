@@ -2,7 +2,7 @@
 
 给产品、运营、设计师和开发者使用的 AI 设计方法库。你可以在 [Figma Agent Studio](https://github.com/ChinaCarlos/figma-agent-studio) 里从需求生成可编辑原型，也可以让日常使用的 AI Agent 写交互规格、制作 HTML 演示或检查现有界面。
 
-**本仓库包含 120 个技能、34 个命令，分属 9 个插件。** [按任务查找全部技能](INDEX.md) · [Figma 插件与本地服务](https://github.com/ChinaCarlos/figma-agent-studio) · [独立 HTML 开发规则](prototyping-testing/skills/interactive-html-preview/references/html-rules.md)
+**本仓库包含 134 个技能、34 个命令，分属 9 个插件。** [按任务查找全部技能](INDEX.md) · [Figma 插件与本地服务](https://github.com/ChinaCarlos/figma-agent-studio) · [独立 HTML 开发规则](prototyping-testing/skills/interactive-html-preview/references/html-rules.md)
 
 ## 按任务选技能
 
@@ -38,11 +38,13 @@
 
 ### 本地导入基础包
 
-想先试用常用方法时，在本仓库根目录运行 `python3 scripts/package-foundation.py --output designer-foundation-skills.zip`。在 Studio 的 Skills 设置里上传 ZIP。基础包包含 16 项，涵盖原型、视觉、Figma、流程标注、评审、通用 HTML 和 OP 预览。移动端专用规范可从完整索引按需读取。
+想先试用常用方法时，在本仓库根目录运行 `python3 scripts/package-foundation.py --output designer-foundation-skills.zip`。在 Studio 的 Skills 设置里上传 ZIP。基础包包含 31 项，涵盖原型、视觉、Figma、流程标注、评审、通用 HTML 和 OP 预览。营销 H5 的 7 项专项方法按需检索，覆盖创意、主视觉、素材、反馈、动效与评审。详细流程见 [营销活动设计](docs/campaign-design.md)。
 
 基础技能通过 `studio-keywords` 和 `studio-stages` 提示常见说法与适用阶段，部分技能还声明可搭配或替代的方法。自定义技能仍可只提供名称、描述和正文。更新 GitHub 来源后重新建立索引，本地包则上传新版本。可先停用旧包，在「技能匹配测试」中核对来源和版本。只有实际读取才会出现在任务的技能读取记录里。
 
 ### 已经有一套 Figma 原型
+
+移动预览按需组合 `prototype-to-ui`、`mobile-web-art-direction`、`business-logic-design`、`mock-data-design`、`interactive-web-implementation`、`interaction-verification` 和 `visual-quality-review`。需要动效时可参考已有的 `motion-system`。UI UX Pro Max 是可选扩展。要求精确还原时保留布局，需要美化时提取原型逻辑，重新组织视觉。
 
 在原文件里选中一个 Section，或同时选择列表、表单和弹窗等多个 Frame。点「添加当前 Figma 选区」后检查引用。在支持选区预览的 Studio 版本中，新对话也可复用其他对话的画板。首次生成 HTML，后续如果只希望修改网页，在提示中写明「仅修改预览」。
 
@@ -113,7 +115,7 @@ Gemini CLI 可以使用 [.gemini/extensions](.gemini/extensions) 中对应的扩
 | ui-design | 22 | 5 | 视觉方向、后台和移动端布局 |
 | interaction-design | 23 | 5 | 表单、交互状态与移动弹层 |
 | design-systems | 11 | 3 | 组件、图标、主题和变量 |
-| prototyping-testing | 15 | 5 | Figma 原型、流程标注和 HTML 演示 |
+| prototyping-testing | 29 | 5 | Figma 原型、流程标注和 HTML 演示 |
 | visual-critique | 7 | 2 | 视觉评审和问题定位 |
 | design-ops | 9 | 3 | 协作、交付规格与评审 |
 | designer-toolkit | 7 | 4 | 任务选择、文案与沟通 |

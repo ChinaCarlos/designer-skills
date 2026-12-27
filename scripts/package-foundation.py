@@ -6,6 +6,20 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = {
+    "campaign-creative-concept",
+    "campaign-asset-planning",
+    "campaign-key-visual",
+    "campaign-interaction-feel",
+    "campaign-motion-design",
+    "campaign-visual-review",
+    "campaign-h5-art-direction",
+    "prototype-to-ui",
+    "mobile-web-art-direction",
+    "business-logic-design",
+    "mock-data-design",
+    "interactive-web-implementation",
+    "interaction-verification",
+    "visual-quality-review",
     "op-admin-design", "op-html-preview", "interactive-html-preview",
     "prototype-strategy", "ui-art-direction", "design-reference-intake",
     "figma-native-ui", "wireframe-spec", "layout-grid", "visual-hierarchy",
@@ -16,9 +30,14 @@ SKILLS = {
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--campaign-only", action="store_true", help="Package mobile foundations and campaign specialists only")
     args = parser.parse_args()
-    folders = [p.parent for p in ROOT.glob("*/skills/*/SKILL.md") if p.parent.name in SKILLS]
-    if {p.name for p in folders} != SKILLS:
+    selected = SKILLS if not args.campaign_only else {name for name in SKILLS if name.startswith("campaign-")} | {
+        "prototype-to-ui", "mobile-web-art-direction", "business-logic-design",
+        "mock-data-design", "interactive-web-implementation", "interaction-verification", "visual-quality-review",
+    }
+    folders = [p.parent for p in ROOT.glob("*/skills/*/SKILL.md") if p.parent.name in selected]
+    if {p.name for p in folders} != selected:
         raise SystemExit("Missing foundation skill")
     files = sorted({p for folder in folders for p in folder.rglob("*") if p.is_file()} | {ROOT / "LICENSE"})
     output = args.output.resolve()

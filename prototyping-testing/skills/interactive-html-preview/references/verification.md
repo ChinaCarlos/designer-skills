@@ -12,3 +12,5 @@ Choose checks that can disprove the behavior. Record the initial value, action a
 | Export | Reopen the exported artifact, confirm assets and interactions work and no private identifiers or live service links were included. |
 
 Use an authorized browser when available. A screenshot supports visual findings only. State which actions ran, which checks were structural and which flows remain untested. When browser execution is unavailable, give the exact artifact and a short reproducible checklist.
+
+For app previews run each path from a clean fixture. Compare distinct resource balances and inventory across screens. Check cancel, double submission, recovery and a second visit. Confirm the first screen and modal at 375px. The built-in flow test reports executed DOM assertions only. Record visual evidence separately.

@@ -517,6 +517,62 @@
     "prototyping-testing/interactive-html-preview": {
       "description": "从需求或 Figma 选区生成可操作的 HTML 预览，区分 Studio 工具和独立网页交付。",
       "situation": "需要在浏览器体验 H5、移动网页或已有原型，并核对状态变化"
+    },
+    "prototyping-testing/prototype-to-ui": {
+      "description": "移动原型转 UI，拆解页面、弹窗和说明板，识别应保留的产品逻辑。",
+      "situation": "需要将已有原型转为可交互的移动页面"
+    },
+    "prototyping-testing/campaign-h5-art-direction": {
+      "description": "从营销原型设计可玩的活动首屏，统一画风、动效和领奖反馈。",
+      "situation": "活动原型需要升级为商业化 H5 体验"
+    },
+    "prototyping-testing/campaign-creative-concept": {
+      "description": "将营销目标、原型事实转成可参与的活动概念。",
+      "situation": "营销 H5 需要创意方向"
+    },
+    "prototyping-testing/campaign-asset-planning": {
+      "description": "拆解主视觉、奖励素材与可动图层，选择可用素材来源。",
+      "situation": "营销 H5 需要素材规划"
+    },
+    "prototyping-testing/campaign-key-visual": {
+      "description": "为首屏设计有辨识度的构图、中文标题及可交互主体。",
+      "situation": "营销 H5 需要活动主视觉"
+    },
+    "prototyping-testing/campaign-interaction-feel": {
+      "description": "让核心操作改变活动场景、资产和后续页面状态。",
+      "situation": "营销 H5 需要操作反馈"
+    },
+    "prototyping-testing/campaign-motion-design": {
+      "description": "规划场景、揭晓、弹窗与页面切换的动效节奏。",
+      "situation": "营销 H5 需要活动动效"
+    },
+    "prototyping-testing/campaign-visual-review": {
+      "description": "对比首屏、关键结果和返回页，检查视觉品质与真实玩法。",
+      "situation": "营销 H5 需要营销视觉验收"
+    },
+    "prototyping-testing/mobile-web-art-direction": {
+      "description": "为移动端网页建立构图、字体、色彩、图形和动效方向。",
+      "situation": "原型只有信息结构，预览需要重新设计视觉层次"
+    },
+    "prototyping-testing/business-logic-design": {
+      "description": "从需求定义业务状态、操作前提、跨页变化和失败恢复。",
+      "situation": "玩法没有现成模板，需要按规则实现交互"
+    },
+    "prototyping-testing/mock-data-design": {
+      "description": "设计可复现的模拟数据和异常场景，保持多种资产与记录一致。",
+      "situation": "需演示跨页数据联动、边界条件或失败重试"
+    },
+    "prototyping-testing/interactive-web-implementation": {
+      "description": "按需求编写移动网页、组件、样式和模拟交互，支持按文件续改。",
+      "situation": "要把原型和业务规则实现成可运行的独立网页"
+    },
+    "prototyping-testing/interaction-verification": {
+      "description": "用操作和可见结果验证主链路、反馈、异常与重试。",
+      "situation": "可点击的网页需要逐条验证操作结果"
+    },
+    "prototyping-testing/visual-quality-review": {
+      "description": "从最终预览检查首屏层次、品牌一致性、遮挡和可读性。",
+      "situation": "需要检查移动网页是否达到设计图效果"
     }
   },
   "commands": {

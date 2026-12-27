@@ -44,6 +44,9 @@ The effect can mask usability problems. A beautiful interface that is hard to us
 ---
 name: color-system
 description: Define or repair semantic UI color roles and contrast within an established visual direction. Use when a palette decision is missing or the rendered screen has color hierarchy/readability defects.
+metadata:
+  studio-stages: "visual, review"
+  studio-keywords: "色彩, 配色, 调色板, palette"
 ---
 # Semantic UI Color
 
@@ -586,6 +589,10 @@ Unintended similarity breaks — two buttons with slightly different corner radi
 ---
 name: layout-grid
 description: Resolve screen composition, alignment, grouping and density for the current viewport. Use when layout is undecided or a visible spacing/alignment defect needs correction; preserve the established visual direction.
+metadata:
+  studio-stages: "structure"
+  studio-keywords: "栅格, 间距, 布局, layout, spacing"
+  studio-recommends: "visual-hierarchy"
 ---
 # Layout and Grid
 
@@ -606,6 +613,10 @@ Review at intended scale: outer alignment, section rhythm, target size, text cli
 ---
 name: mobile-app-foundation
 description: Design everyday mobile app pages, lists, buttons, avatars and light or dark variants using a supplied UI system. Use for APP 页面, 移动端界面 and product version updates. Keep campaign artwork and operator consoles separate.
+metadata:
+  studio-stages: "structure, visual, figma"
+  studio-keywords: "移动端, 手机端, 个人中心, 个人资料, iOS, Android"
+  studio-recommends: "mobile-app-overlays"
 ---
 # Mobile app foundation
 
@@ -622,15 +633,18 @@ Start with the user's actual platform, viewport, component library and screensho
 
 ---
 name: op-admin-design
-description: Design or review desktop OP admin consoles, data tables, filters, forms, batch actions and confirmation dialogs in Figma or a design specification. Use for 运营后台, 后台管理, 操作台 and 管理列表. For a working OP HTML preview use op-html-preview.
+description: Plan editable Ant Design 6 desktop admin prototypes and review operational flows in Figma. Use for OP, 后台管理, 管理列表, 运营后台, backoffice and admin CRUD. Use op-html-preview for live browser interaction.
+metadata:
+  studio-stages: "structure, figma, review"
+  studio-keywords: "OP, 后台, 后台原型, 运营后台, 管理系统, 管理台, admin, backoffice, Ant Design"
 ---
-# OP admin design
+# Ant Design admin prototype
 
 Identify the operator, the object being changed and the decision on this page. A consumer buying an item belongs to a different flow from an operator editing its price. Start with a real task and its riskiest transition.
 
 ## Workflow
 
-1. Use the user's design system and supplied screens first. For a new console without a defined system, use [layout and theme rules](references/layout-and-theme.md). Preserve an existing shell when changing a local control.
+1. Use Ant Design 6 default light components and matching Ant Design icons across all consoles. Treat product names as context for vocabulary and workflows. Skip branding and high-fidelity art direction. For sizing, states and official API guidance read [layout and theme rules](references/layout-and-theme.md). Preserve an existing shell when changing a local control.
 2. Map submitted filters, active tab, page, selected record IDs, record state, permissions and pending edits separately. For the relevant UI family read [component checks](references/component-review.md). Choose a representative list and one meaningful state before drawing variants.
 3. For a form or destructive action use [dialog rules](references/dialogs.md). Specify data before and after, side effects, success, validation, failure and exit. Use fictional data and stable identifiers. Mark uncertain permissions and server behavior explicitly.
 4. When authorized to draw, create editable frames with semantic keys for menu, tabs, filters, table and dialogs. Keep decorative annotations separate from interactive hit regions. For static arrows use the host's flow annotation method. For HTML pass the semantic regions to op-html-preview.
@@ -863,6 +877,9 @@ Choose a base unit (typically 4px or 8px) and build a scale:
 ---
 name: typography-scale
 description: Choose or repair UI text hierarchy, font support, line height and alignment, including Chinese and mixed-script content. Use for a new type contract or visible typography defects; preserve existing brand typography when supplied.
+metadata:
+  studio-stages: "visual, review"
+  studio-keywords: "字号, 字体, 行高, typography"
 ---
 # UI Typography
 
@@ -874,7 +891,7 @@ Define only the type roles this interface needs: display/title, section title, b
 
 Base text boxes on real content. Allow Chinese punctuation and mixed digits to fit; use predictable wrapping for long names. Keep price, eligibility, error and primary action text legible at the intended viewport. Avoid tiny critical copy or oversized decorative headings that push the primary task below the useful region.
 
-In Figma Agent Studio, `apply_design` does not select a font family or text alignment and fixes line height at 145%. After structure creation, resolve real IDs and use `set_text_properties` for the approved family/style, line height, letter spacing and alignment. Verify live text properties where returned and inspect screenshots, not only the saved design specification. If the bridge omits font metadata, a successful font operation and readable screenshot verify the applied visual change, not an independent font-property audit; report that limit. Preserve these choices when revising the screen.
+In Figma Agent Studio use semantic text roles when supported. Verify the chosen fontFamily, numeric fontWeight, lineHeight, letterSpacing, align and verticalAlign against the project system. Keep repeated roles token-driven. Check returned fontFallbacks. On a legacy bridge use supported fields, resolve real IDs and apply `set_text_properties` for the remaining typography. Verify live text properties where returned and inspect screenshots, not only the saved design specification. If the bridge omits font metadata, a successful font operation and readable screenshot verify the applied visual change, not an independent font-property audit; report that limit. Preserve these choices when revising the screen.
 
 Request `get_node(includeStyles=true)` when supported and confirm `styleDetailsVersion: 1` before using its actual font, size, line-height or mixed-run evidence. `apply_design.fontSize` cannot be below 8; remove nonessential miniature labels instead of repeatedly submitting invalid sizes. This technical minimum is not a recommendation for readable body text.
 
@@ -885,6 +902,10 @@ Judge the rendered result: heading rhythm, baseline/optical alignment, line endi
 ---
 name: ui-art-direction
 description: Choose a coherent, product-specific visual direction for a new UI or an explicitly requested redesign. Use references, content, composition and assets to establish a representative screen; do not restyle a narrowly scoped edit.
+metadata:
+  studio-stages: "visual"
+  studio-keywords: "彩色, 视觉方向, 风格, visual design"
+  studio-recommends: "typography-scale, color-system"
 ---
 # UI Art Direction
 
@@ -912,6 +933,8 @@ Use one coherent icon family. Use verified assets or a deliberate simple vector 
 
 ## Establish one screen before extending
 
+For a Studio project use the resolved designSystem as a baseline. In the absence of brand rules pick a single direction that suits the audience and task. Check a dense desktop list and modal together or a mobile page with its longest content. Adjust spacing, contrast and type scale only where the example shows a need. Stage evidence with update_design_contract when offered. Keep generated choices marked inferred. Retain a neutral palette for wireframes and preserve the same content hierarchy when moving to a visual rendition. An optional palette library may supply a missing value only if it is available.
+
 Build the representative screen at its intended viewport size. Inspect a readable screenshot, then check focal hierarchy, content density, typography, icon alignment and the primary action. Fix the largest visible issue before multiplying the pattern across pages. Ask the user to choose directions only when their choice materially changes the project or when they requested alternatives.
 
 Apply `layout-grid`, `typography-scale`, `color-system` or `icon-system` only for a concrete unresolved issue. Use `critique-composition` for the result review. These specialties preserve this contract; they do not each invent a new visual direction.
@@ -921,6 +944,9 @@ Apply `layout-grid`, `typography-scale`, `color-system` or `icon-system` only fo
 ---
 name: visual-hierarchy
 description: Clarify what users notice first, understand next and act on in a screen. Use for competing focal points or unclear primary actions without inventing a new visual style.
+metadata:
+  studio-stages: "structure, visual"
+  studio-keywords: "信息层级, 内容主次, hierarchy"
 ---
 # Visual Hierarchy
 

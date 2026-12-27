@@ -39,10 +39,15 @@ Description, location, WCAG criterion, severity, impact, remediation steps, code
 ---
 name: component-spec
 description: Specify reusable UI components through content slots, layout, states and verified design tokens. Use for repeated elements or component changes; do not build a full design system for a one-off screen.
+metadata:
+  studio-stages: "structure, interaction, figma"
+  studio-keywords: "按钮, 弹窗, 组件, 确认按钮, button, dialog, components"
 ---
 # Component Contract
 
 ## Apply to the current task
+
+When the bound host exposes get_component_specs, inspect the resolved role defaults. Give containers and their labels separate roles such as button and buttonLabel. Keep variant and state consistent on both. Use the project controlHeight for geometry when appropriate. Explicit fill and radius values override future role changes. Reserve literals for local exceptions. Keep each layer key stable and unique within its screen. A role does not create a native component, instance or variable binding.
 
 Identify repeated elements in the requested scope. Reuse verified existing components and variants when available. Otherwise define a compact contract for each important family: purpose, content slots, layout rules, visual roles, supported states and interaction outcomes.
 
@@ -200,6 +205,9 @@ Purpose, principles, rules/specs, examples, exceptions, resources.
 ---
 name: icon-system
 description: Choose and apply a consistent UI icon family, optical sizing and state treatment. Use when an interface needs icons or existing icons are inconsistent; product illustrations are a separate asset decision.
+metadata:
+  studio-stages: "visual, figma"
+  studio-keywords: "图标, 图形, pictogram, icon"
 ---
 # UI Icon System
 

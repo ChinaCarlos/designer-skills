@@ -25,7 +25,7 @@ What remains here is the question the linter does not ask — not "is this file
 correct?" but "will each runtime actually load it?" It checks:
 
   - the frontmatter block exists and parses as a YAML mapping
-  - every field value is a plain string, not a value YAML silently coerced
+  - scalar fields and skill metadata entries are plain strings, not values YAML silently coerced
     into a list, bool, number, null, or nested mapping
   - required fields are present for each file kind
   - every local plugin ships a valid Gemini extension manifest and a non-empty
@@ -130,6 +130,14 @@ def check_file(path: Path, kind: str, explain: bool) -> None:
         return
 
     for key, value in parsed.items():
+        # Agent Skills defines optional metadata as a string-to-string map.
+        if kind == "skill" and key == "metadata":
+            if not isinstance(value, dict) or not all(
+                isinstance(k, str) and isinstance(v, str) for k, v in value.items()
+            ):
+                _report(path, "skill metadata must map strings to strings",
+                        _line_of_key(path, key))
+            continue
         # The #27 class: YAML coerced the value into something else.
         if not isinstance(value, str):
             reason = _COERCION.get(type(value), f"a {type(value).__name__}")
